@@ -1,0 +1,33 @@
+1142243F: 注释列 Classification; 组织内且有计数的点 4784
+1160920F: 注释列 Classification; 组织内且有计数的点 4895
+CID4290: 注释列 Classification; 组织内且有计数的点 2426
+CID4465: 注释列 Classification; 组织内且有计数的点 1211
+CID44971: 注释列 Classification; 组织内且有计数的点 1160
+CID4535: 注释列 Classification; 组织内且有计数的点 1125
+
+全部词条 (按点数):
+                                    annotation          mapB  n_spots  patients  flagged
+        Invasive cancer + stroma + lymphocytes         Tumor     8119         4    False
+                      Invasive cancer + stroma         Tumor     2082         1    False
+                                        Stroma Stroma/Normal     2075         6    False
+                 Invasive cancer + lymphocytes         Tumor      678         2    False
+                                      Necrosis          Drop      568         1     True
+                               Invasive cancer         Tumor      418         1    False
+                                   Lymphocytes        Immune      351         4    False
+                                          DCIS         Tumor      285         2    False
+                   Normal glands + lymphocytes        Immune      278         1    False
+                 Normal + stroma + lymphocytes        Immune      240         1    False
+                                      Artefact          Drop      202         6     True
+                       Stroma + adipose tissue Stroma/Normal      114         1    False
+                                Adipose tissue Stroma/Normal       91         2    False
+                                     Uncertain          Drop       73         1     True
+                                           TLS        Immune       10         1    False
+      Cancer trapped in lymphocyte aggregation         Tumor        9         1    False
+Invasive cancer + adipose tissue + lymphocytes         Tumor        3         1    False
+                                   Normal duct Stroma/Normal        3         1    False
+                                           nan          Drop        2         2    False
+
+含坏死/伪影/不确定等词的词条: 3 个, 共 843 点; 其中被 mapB 归入三大类的 0 点:
+  (无)
+
+同时含肿瘤词与淋巴细胞/TLS 词 (归 Tumor) 的词条: 4 个, 共 8809 点

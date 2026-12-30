@@ -1,0 +1,6 @@
+null     n=3: 判为空间有用 4/100; 选 S/K = 0/4; 均值 g_info -0.011 g_use -0.005 g_smooth -0.064
+denoise  n=3: 判为空间有用 97/100; 选 S/K = 87/10; 均值 g_info +0.099 g_use +0.098 g_smooth +0.104
+context  n=3: 判为空间有用 80/100; 选 S/K = 0/80; 均值 g_info +0.068 g_use +0.068 g_smooth -0.029
+null     n=7: 判为空间有用 0/100; 选 S/K = 0/0; 均值 g_info -0.021 g_use -0.003 g_smooth -0.065
+denoise  n=7: 判为空间有用 100/100; 选 S/K = 91/9; 均值 g_info +0.104 g_use +0.106 g_smooth +0.110
+context  n=7: 判为空间有用 99/100; 选 S/K = 0/99; 均值 g_info +0.083 g_use +0.087 g_smooth -0.021

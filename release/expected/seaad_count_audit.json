@@ -1,0 +1,63 @@
+{
+ "cells": 341595,
+ "genes": 140,
+ "donors": 27,
+ "sections": 69,
+ "total_count_min": 30,
+ "all analyzed cells": {
+  "cells": 341595,
+  "distinct_vectors": 341595,
+  "exact_pairs": 0
+ },
+ ">=50 counts": {
+  "cells": 291703,
+  "distinct_vectors": 291703,
+  "exact_pairs": 0
+ },
+ "projection_screen_>=50": {
+  "0": {
+   "candidate_pairs": 255,
+   "cross_donor": 240,
+   "max_per_section_pair": 3,
+   "confirmed_identical": 0,
+   "min_genes_differing": 32,
+   "median_genes_differing": 66.0
+  },
+  "1": {
+   "candidate_pairs": 408,
+   "cross_donor": 385,
+   "max_per_section_pair": 3,
+   "confirmed_identical": 0,
+   "min_genes_differing": 34,
+   "median_genes_differing": 71.0
+  },
+  "1234": {
+   "candidate_pairs": 198,
+   "cross_donor": 188,
+   "max_per_section_pair": 3,
+   "confirmed_identical": 0,
+   "min_genes_differing": 27,
+   "median_genes_differing": 66.0
+  },
+  "42": {
+   "candidate_pairs": 346,
+   "cross_donor": 328,
+   "max_per_section_pair": 3,
+   "confirmed_identical": 0,
+   "min_genes_differing": 25,
+   "median_genes_differing": 71.0
+  }
+ },
+ "inclusion_step_sc_cohort_line32": {
+  "removed": 0,
+  "same_xy": 0,
+  "same_xy_and_exact_counts": 0
+ },
+ "file_sha256": "3e3dac22446a8ce66afd07c209cd74df260b2f3d7c4085ffe4732390d2054a24",
+ "env": {
+  "python": "3.10.12",
+  "numpy": "1.26.4",
+  "pandas": "1.5.2",
+  "sklearn": "1.2.0"
+ }
+}

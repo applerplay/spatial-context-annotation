@@ -1,0 +1,1342 @@
+{
+ "files": [
+  {
+   "path": "analysis/dlpfc_common.py",
+   "source": "scripts/dlpfc_common.py",
+   "bytes": 18090,
+   "md5": "7fc77eb714ac0bec3e43e6d419cec6ec"
+  },
+  {
+   "path": "analysis/uni_extract.py",
+   "source": "scripts/uni_extract.py",
+   "bytes": 3433,
+   "md5": "7a6ffc01fbb7f5b4983cf68573d36a9e"
+  },
+  {
+   "path": "analysis/01_wb_working_set.py",
+   "source": "scripts/06_leakage_baseline.py",
+   "bytes": 9919,
+   "md5": "7f51d090ad8191e20885be908a5d0b32"
+  },
+  {
+   "path": "analysis/03_wb_models.py",
+   "source": "scripts/12_full_experiment.py",
+   "bytes": 15152,
+   "md5": "2e21ce978681b2cb4cb80f2725b3ef59"
+  },
+  {
+   "path": "analysis/04_wb_liver_zonation.py",
+   "source": "scripts/10_boundary_vs_core.py",
+   "bytes": 11965,
+   "md5": "ade3dd3cc6d18d79f508c5e7697a914f"
+  },
+  {
+   "path": "analysis/05_wb_purity_subsampled.py",
+   "source": "scripts/82_wholebody_unified.py",
+   "bytes": 6275,
+   "md5": "7a6298b3defadd9ee6aa9773b8562886"
+  },
+  {
+   "path": "analysis/06_wb_purity_fullsection.py",
+   "source": "scripts/94_wholebody_purity_fullres.py",
+   "bytes": 9223,
+   "md5": "8a3447ed721ae3f8d55450a6d3c568cb"
+  },
+  {
+   "path": "analysis/07_wb_purity_bins.py",
+   "source": "scripts/94b_wholebody_bintable.py",
+   "bytes": 3602,
+   "md5": "7d836a326e80ee557eab6d6c2080290a"
+  },
+  {
+   "path": "analysis/08_wb_foldwise_hvg.py",
+   "source": "scripts/95_wholebody_foldwise_hvg.py",
+   "bytes": 20846,
+   "md5": "7769db26d054e5067167734f6c387b73"
+  },
+  {
+   "path": "analysis/09_heart_graph_controls.py",
+   "source": "scripts/67_kuppe_causal.py",
+   "bytes": 7529,
+   "md5": "9dca98179c88a2ca608e20744cbe5912"
+  },
+  {
+   "path": "analysis/10_heart_unified_control.py",
+   "source": "scripts/96_heart_unified_graph_control.py",
+   "bytes": 9431,
+   "md5": "6aa2f38b0a75ed2a32abca672c00ab9f"
+  },
+  {
+   "path": "analysis/11_heart_label_consistency.py",
+   "source": "scripts/68_heart_label_consistency.py",
+   "bytes": 3319,
+   "md5": "69c35404e82fa02e9638be26c18fa8c2"
+  },
+  {
+   "path": "analysis/13_dlpfc_graph_controls.py",
+   "source": "scripts/79_graph_controls.py",
+   "bytes": 13711,
+   "md5": "0deee1d63340749ad91e38d065b31d77"
+  },
+  {
+   "path": "analysis/14_dlpfc_multimodal_fusion.py",
+   "source": "scripts/80_multimodal_fairness.py",
+   "bytes": 16514,
+   "md5": "e71b478a8342f137fe62d8ffc2765918"
+  },
+  {
+   "path": "analysis/15_dlpfc_supervised_baselines.py",
+   "source": "scripts/42b.py",
+   "bytes": 12468,
+   "md5": "1c261b19e7a4076329b72a441c787937"
+  },
+  {
+   "path": "analysis/16_dlpfc_spagcn.py",
+   "source": "scripts/43_spagcn_baseline.py",
+   "bytes": 5513,
+   "md5": "93e8c45affa9f4a90dd82fe2c9545605"
+  },
+  {
+   "path": "analysis/17_dlpfc_morphology_by_purity.py",
+   "source": "scripts/44b.py",
+   "bytes": 9632,
+   "md5": "c015e5751556edc61125a72cd28ccc14"
+  },
+  {
+   "path": "analysis/18_dlpfc_mechanism.py",
+   "source": "scripts/66b_mechanism_loi.py",
+   "bytes": 7526,
+   "md5": "82383f6da7c475136e406ff028bac985"
+  },
+  {
+   "path": "analysis/19_dlpfc_label_consistency.py",
+   "source": "scripts/69_dlpfc_label_consistency.py",
+   "bytes": 4088,
+   "md5": "0ea60c8b63eb05480b98d2718a507697"
+  },
+  {
+   "path": "analysis/20_dlpfc_boundary_weighted_loss.py",
+   "source": "scripts/72_boundary_weighted_loss.py",
+   "bytes": 9349,
+   "md5": "4452dd4d9118b5b196a4705b2fe22772"
+  },
+  {
+   "path": "analysis/21_dlpfc_multiscale_gated.py",
+   "source": "scripts/73_methods23.py",
+   "bytes": 11190,
+   "md5": "4456cb79692d361c8499df7f3961b44d"
+  },
+  {
+   "path": "analysis/22_dlpfc_multiscale_grid.py",
+   "source": "scripts/74_multiscale_grid.py",
+   "bytes": 10288,
+   "md5": "236338fc1303f4fe175b7c20dbc02cf3"
+  },
+  {
+   "path": "analysis/23_dlpfc_label_transfer.py",
+   "source": "scripts/76_label_transfer_baselines.py",
+   "bytes": 11340,
+   "md5": "5d546386170735325db0a820791237f6"
+  },
+  {
+   "path": "analysis/24_dlpfc_scanvi.py",
+   "source": "scripts/76b_scanvi.py",
+   "bytes": 4737,
+   "md5": "a79cd77f8c84a791c5ff59b5dea2b781"
+  },
+  {
+   "path": "analysis/25_dlpfc_significance.py",
+   "source": "scripts/75_significance.py",
+   "bytes": 11877,
+   "md5": "6053588c345326f6170f22b51c1dd951"
+  },
+  {
+   "path": "analysis/26_dlpfc_baseline_summary.py",
+   "source": "scripts/77_summarize_v8.py",
+   "bytes": 7009,
+   "md5": "6ca266fecdad7d517286749238c3acd5"
+  },
+  {
+   "path": "analysis/27_dlpfc_donor_tables.py",
+   "source": "scripts/81_donor_table_and_tableS7.py",
+   "bytes": 7702,
+   "md5": "22c98de5e8e7346a224c3d70c444fd43"
+  },
+  {
+   "path": "analysis/28_spinal_replication.py",
+   "source": "scripts/85_spinalcord_replication.py",
+   "bytes": 21052,
+   "md5": "84a2562751197df382423f90cd07d735"
+  },
+  {
+   "path": "analysis/29_spinal_strict_within_section.py",
+   "source": "scripts/93_spinal_strict_within_section.py",
+   "bytes": 17976,
+   "md5": "038385bff384a63df9468838cd0bc763"
+  },
+  {
+   "path": "analysis/30_breast_download.py",
+   "source": "scripts/30_fetch_wu2021.py",
+   "bytes": 4507,
+   "md5": "2ddf61f8aeb76ab9b5902ce0dd03fe43"
+  },
+  {
+   "path": "analysis/31_breast_external.py",
+   "source": "scripts/78_breast_external.py",
+   "bytes": 17770,
+   "md5": "4bd453015d5ecc808b1bb732c1828dbd"
+  },
+  {
+   "path": "analysis/32_kidney_main.py",
+   "source": "scripts/39_kidney_platform_main.py",
+   "bytes": 13969,
+   "md5": "97efc5c5ef01367c153fe721bd3177b1"
+  },
+  {
+   "path": "analysis/33_kidney_clean_rerun.py",
+   "source": "scripts/40_kidney_clean_rerun.py",
+   "bytes": 9651,
+   "md5": "76277af6dfd48c6c6054acc61cfa90e3"
+  },
+  {
+   "path": "analysis/34_kidney_with_outlier.py",
+   "source": "scripts/40b_kidney_with_outlier.py",
+   "bytes": 9794,
+   "md5": "2ef5672cc8be1db19c6bdc8eef98ae9b"
+  },
+  {
+   "path": "analysis/35_context_vs_smoothing.py",
+   "source": "scripts/87_context_vs_smoothing.py",
+   "bytes": 9309,
+   "md5": "43a6e075f6fe67eba5382e7d7046d7cd"
+  },
+  {
+   "path": "analysis/36_gnn_architectures.py",
+   "source": "scripts/89_gnn_arch_controls.py",
+   "bytes": 21034,
+   "md5": "e0de4acf1cec1fd8da87a6f1aa6efefc"
+  },
+  {
+   "path": "analysis/37_adjusted_homophily.py",
+   "source": "scripts/84_adjusted_homophily.py",
+   "bytes": 3805,
+   "md5": "b6a7490e1e5bcd775e1f704318696471"
+  },
+  {
+   "path": "analysis/38_label_informativeness.py",
+   "source": "scripts/86_label_informativeness.py",
+   "bytes": 12875,
+   "md5": "8860851bf1897256cb1169e4cf32c973"
+  },
+  {
+   "path": "analysis/39_tissue_gain_label_stats.py",
+   "source": "scripts/97_tissue_gain_label_stats.py",
+   "bytes": 17296,
+   "md5": "73a5baf18b038e223299edfa78e9a426"
+  },
+  {
+   "path": "analysis/40_merfish_graph_controls.py",
+   "source": "scripts/90_merfish_hypothalamus.py",
+   "bytes": 21059,
+   "md5": "ee2ea3f6ab857d7f68e0828473b54b4e"
+  },
+  {
+   "path": "analysis/41_merfish_nicheformer_embeddings.py",
+   "source": "scripts/92_nicheformer_embeddings_merfish.py",
+   "bytes": 22626,
+   "md5": "44912496782e200f388646c3951e7abb"
+  },
+  {
+   "path": "analysis/42_merfish_foundation_models.py",
+   "source": "scripts/91_foundation_model_merfish.py",
+   "bytes": 14697,
+   "md5": "7b0f70a4c774735092e6c74e66dd755a"
+  },
+  {
+   "path": "analysis/43_paper_statistics.py",
+   "source": "scripts/98_paper_statistics.py",
+   "bytes": 10663,
+   "md5": "e43a8cdbe6fa0b327bd97c10809d7bb0"
+  },
+  {
+   "path": "analysis/44_data_checks.py",
+   "source": "scripts/99_data_checks.py",
+   "bytes": 2968,
+   "md5": "557e3352d9244c732d96811de079f4ef"
+  },
+  {
+   "path": "analysis/45_spinal_edge_overlap.py",
+   "source": "scripts/100_spinal_edge_overlap.py",
+   "bytes": 5061,
+   "md5": "75b7bb9f7f9d8f919ccf9b8abbe0206f"
+  },
+  {
+   "path": "analysis/46_breast_label_audit.py",
+   "source": "scripts/101_breast_label_audit.py",
+   "bytes": 4870,
+   "md5": "c3874f591a5e63dde64bffb4713377c7"
+  },
+  {
+   "path": "analysis/47_dlpfc_rerun_current_common.py",
+   "source": "scripts/102_rerun_v8_current_common.py",
+   "bytes": 5696,
+   "md5": "73c65cce6a83b4d3c7d837446e6f29cf"
+  },
+  {
+   "path": "analysis/48_dlpfc_rerun_compare.py",
+   "source": "scripts/103_compare_v8_rerun.py",
+   "bytes": 5442,
+   "md5": "f31fee4f76666d32da6bbc3f293aaa93"
+  },
+  {
+   "path": "analysis/49_dlpfc_rerun_variability.py",
+   "source": "scripts/104_rerun_variability.py",
+   "bytes": 2715,
+   "md5": "64989e5484114c833a7121867c77a48f"
+  },
+  {
+   "path": "analysis/50_fig5_tissue_summary.py",
+   "source": "scripts/105_fig5_tissue_summary.py",
+   "bytes": 2837,
+   "md5": "145a499ee15e0416ac252e9f4289b63a"
+  },
+  {
+   "path": "analysis/51_external_input_checksums.py",
+   "source": "scripts/106_external_input_checksums.py",
+   "bytes": 2052,
+   "md5": "ff01e5267d6377b6cf4ba7ee639a5f70"
+  },
+  {
+   "path": "analysis/provenance/15_dlpfc_uni_feasibility.py",
+   "source": "scripts/15_dlpfc_uni_feasibility.py",
+   "bytes": 6689,
+   "md5": "89e45190d652f83a8ca5f1a31302f2e1"
+  },
+  {
+   "path": "analysis/provenance/16_dlpfc_loocv.py",
+   "source": "scripts/16_dlpfc_loocv.py",
+   "bytes": 8926,
+   "md5": "cddf55a0d7871c1d0fcec4521eefab56"
+  },
+  {
+   "path": "analysis/provenance/24_dlpfc_allsubj_multimodal.py",
+   "source": "scripts/24_dlpfc_allsubj_multimodal.py",
+   "bytes": 15006,
+   "md5": "0e26f90bee0b223510a1304b633e339c"
+  },
+  {
+   "path": "results/12_results.csv",
+   "source": "outputs/12_results.csv",
+   "bytes": 8497,
+   "md5": "9eebc8a4cb73977cf9cb45a3638fbcbd"
+  },
+  {
+   "path": "results/82_wholebody_bins.csv",
+   "source": "outputs/82_wholebody_bins.csv",
+   "bytes": 26973,
+   "md5": "1507d6f16864f69d80bebc797f76d9fa"
+  },
+  {
+   "path": "results/82_wholebody_errorconc.csv",
+   "source": "outputs/82_wholebody_errorconc.csv",
+   "bytes": 19362,
+   "md5": "1b6baa290f37ff21cb50db3646cd9db5"
+  },
+  {
+   "path": "results/10_liver_zonation.csv",
+   "source": "outputs/10_liver_zonation.csv",
+   "bytes": 310476,
+   "md5": "cbced236ae3e5c1b7f6fee525b70a0a6"
+  },
+  {
+   "path": "results/94_wb_purity_fullres_spots_all.csv",
+   "source": "outputs/94_wb_purity_fullres_spots_all.csv",
+   "bytes": 1601,
+   "md5": "5df24465c41ad2436edb789a2709d2b7"
+  },
+  {
+   "path": "results/94_wb_purity_fullres_errorconc_all.csv",
+   "source": "outputs/94_wb_purity_fullres_errorconc_all.csv",
+   "bytes": 16193,
+   "md5": "5cf9906b77c205df777aa05fe9a94b7f"
+  },
+  {
+   "path": "results/94_wb_purity_fullres_bins_all.csv",
+   "source": "outputs/94_wb_purity_fullres_bins_all.csv",
+   "bytes": 41717,
+   "md5": "1302dbe07cab8cbcd20ad95f7d7515fa"
+  },
+  {
+   "path": "results/94b_wb_bins_bacc.csv",
+   "source": "outputs/94b_wb_bins_bacc.csv",
+   "bytes": 57628,
+   "md5": "ee4477e2cedf8042aefe078d10a1d4b3"
+  },
+  {
+   "path": "results/94b_wb_composition.csv",
+   "source": "outputs/94b_wb_composition.csv",
+   "bytes": 72407,
+   "md5": "dc54e5cc62931bc92ace9a7e671e3eae"
+  },
+  {
+   "path": "results/94_wb_purity_all_CTRL_1.npz",
+   "source": "outputs/94_wb_purity_all_CTRL_1.npz",
+   "bytes": 216088,
+   "md5": "0261cbbad50ebccab86cde0e6d3a822f"
+  },
+  {
+   "path": "results/94_wb_purity_all_CTRL_2.npz",
+   "source": "outputs/94_wb_purity_all_CTRL_2.npz",
+   "bytes": 217120,
+   "md5": "92e7ebb1c53581afb8f1aa66d6cddda0"
+  },
+  {
+   "path": "results/94_wb_purity_all_LPS_1.npz",
+   "source": "outputs/94_wb_purity_all_LPS_1.npz",
+   "bytes": 221575,
+   "md5": "9e8167ae3dcf27ed7e30723b794cd162"
+  },
+  {
+   "path": "results/94_wb_purity_all_LPS_2.npz",
+   "source": "outputs/94_wb_purity_all_LPS_2.npz",
+   "bytes": 222428,
+   "md5": "511404170ae4ab746710ac67654da6cd"
+  },
+  {
+   "path": "results/79_graph_controls_persection.csv",
+   "source": "outputs/79_graph_controls_persection.csv",
+   "bytes": 234444,
+   "md5": "034ec69713c7d67e806f2826460f50a3"
+  },
+  {
+   "path": "results/79_degree_check.csv",
+   "source": "outputs/79_degree_check.csv",
+   "bytes": 1914,
+   "md5": "b72bcbde7aef57f5e1319c63463c8b86"
+  },
+  {
+   "path": "results/79_threshold_curve.csv",
+   "source": "outputs/79_threshold_curve.csv",
+   "bytes": 21225,
+   "md5": "7d4ce987e165b1e9a366db85be6160c3"
+  },
+  {
+   "path": "results/79_donor_table.csv",
+   "source": "outputs/79_donor_table.csv",
+   "bytes": 2349,
+   "md5": "0b022ba6811f92fb0adf623eeff022e6"
+  },
+  {
+   "path": "results/81_donor_condition_table.csv",
+   "source": "outputs/81_donor_condition_table.csv",
+   "bytes": 904,
+   "md5": "c5f66b324b6a925449e7b2e6efcbd738"
+  },
+  {
+   "path": "results/81_donor_effects.csv",
+   "source": "outputs/81_donor_effects.csv",
+   "bytes": 1548,
+   "md5": "0a3787be0bf3e0f2197f4e983f44b17e"
+  },
+  {
+   "path": "results/81_tableS7_rebuilt.csv",
+   "source": "outputs/81_tableS7_rebuilt.csv",
+   "bytes": 7973,
+   "md5": "f28bacd35bc1679232ca69dfa2c7ad3c"
+  },
+  {
+   "path": "results/75_significance.csv",
+   "source": "outputs/75_significance.csv",
+   "bytes": 2946,
+   "md5": "bdbf162c315c87d723c3ca1de5df2c34"
+  },
+  {
+   "path": "results/75_dlpfc_persection.csv",
+   "source": "outputs/75_dlpfc_persection.csv",
+   "bytes": 14974,
+   "md5": "2e0e401fcd49abc3cc4443a8e0b15d8d"
+  },
+  {
+   "path": "results/75_consistency_vs_gain.csv",
+   "source": "outputs/75_consistency_vs_gain.csv",
+   "bytes": 1317,
+   "md5": "ec883c12beabc8e260d389e3bf4f31ce"
+  },
+  {
+   "path": "results/80_multimodal_summary.csv",
+   "source": "outputs/80_multimodal_summary.csv",
+   "bytes": 3563,
+   "md5": "dcb3872ca68f3ccdc3fe02803423e5aa"
+  },
+  {
+   "path": "results/80_multimodal_persection.csv",
+   "source": "outputs/80_multimodal_persection.csv",
+   "bytes": 67101,
+   "md5": "7f68552f098c449e65a02c1e004dbafe"
+  },
+  {
+   "path": "results/80_donor_predictability.csv",
+   "source": "outputs/80_donor_predictability.csv",
+   "bytes": 189,
+   "md5": "84f68fafad49350daf60633ae3f9485e"
+  },
+  {
+   "path": "results/80_fov.csv",
+   "source": "outputs/80_fov.csv",
+   "bytes": 794,
+   "md5": "57a7141ceda55f3115480ebd9c63ab1b"
+  },
+  {
+   "path": "results/42_baseline_supervised.csv",
+   "source": "outputs/42_baseline_supervised.csv",
+   "bytes": 304,
+   "md5": "bf9d80a381f7f18e2a8d88c354c1a84f"
+  },
+  {
+   "path": "results/43_spagcn_baseline.csv",
+   "source": "outputs/43_spagcn_baseline.csv",
+   "bytes": 160,
+   "md5": "29cbc5ba1d233348c48cd116965b0ecf"
+  },
+  {
+   "path": "results/44_morph_diagnosis.csv",
+   "source": "outputs/44_morph_diagnosis.csv",
+   "bytes": 173,
+   "md5": "a83d2ddd11aa923100669b83c4ca3e0c"
+  },
+  {
+   "path": "results/66b_mechanism.csv",
+   "source": "outputs/66b_mechanism.csv",
+   "bytes": 224,
+   "md5": "4a0aac39f3b9f443ad55306db70553a0"
+  },
+  {
+   "path": "results/66b_loi_perfold.csv",
+   "source": "outputs/66b_loi_perfold.csv",
+   "bytes": 247,
+   "md5": "2f29646594531f7f2c32dc0cb2393240"
+  },
+  {
+   "path": "results/68_heart_label_consistency.csv",
+   "source": "outputs/68_heart_label_consistency.csv",
+   "bytes": 766,
+   "md5": "e9c144270402ae2ec411624f69f1691a"
+  },
+  {
+   "path": "results/69_dlpfc_label_consistency.csv",
+   "source": "outputs/69_dlpfc_label_consistency.csv",
+   "bytes": 1162,
+   "md5": "c6757259217c4824616f3a7e48beef2f"
+  },
+  {
+   "path": "results/72_boundary_weighted.csv",
+   "source": "outputs/72_boundary_weighted.csv",
+   "bytes": 769,
+   "md5": "6d981ed3e6705565b513c20be9479270"
+  },
+  {
+   "path": "results/72_boundary_weighted_perfold.csv",
+   "source": "outputs/72_boundary_weighted_perfold.csv",
+   "bytes": 1419,
+   "md5": "c047e879b8c9324b27b03df0291e1ebe"
+  },
+  {
+   "path": "results/73_methods23.csv",
+   "source": "outputs/73_methods23.csv",
+   "bytes": 496,
+   "md5": "0556735294046e8f3338642b33443d88"
+  },
+  {
+   "path": "results/74_multiscale_grid.csv",
+   "source": "outputs/74_multiscale_grid.csv",
+   "bytes": 6659,
+   "md5": "cb7dfeeef6b802b99d0126687b25105d"
+  },
+  {
+   "path": "results/76_label_transfer_summary.csv",
+   "source": "outputs/76_label_transfer_summary.csv",
+   "bytes": 1921,
+   "md5": "893a36cac143220fab585db1ea9ba394"
+  },
+  {
+   "path": "results/76_label_transfer_persection.csv",
+   "source": "outputs/76_label_transfer_persection.csv",
+   "bytes": 20128,
+   "md5": "464f84b2c481ec73d573768feb47c8f9"
+  },
+  {
+   "path": "results/76b_scanvi_persection.csv",
+   "source": "outputs/76b_scanvi_persection.csv",
+   "bytes": 6554,
+   "md5": "72c9a9a3ce23f721623719ce811a5d78"
+  },
+  {
+   "path": "results/77_baselines_final.csv",
+   "source": "outputs/77_baselines_final.csv",
+   "bytes": 4125,
+   "md5": "662ccc46bc753a5a76f7860f30eed2ab"
+  },
+  {
+   "path": "results/77_consistency_variants.csv",
+   "source": "outputs/77_consistency_variants.csv",
+   "bytes": 1042,
+   "md5": "2d78624f9cd9b7b98bc6da3da52f94bd"
+  },
+  {
+   "path": "results/87_context_summary.csv",
+   "source": "outputs/87_context_summary.csv",
+   "bytes": 1685,
+   "md5": "9c4989ddb6bb8036086a265539b4d41c"
+  },
+  {
+   "path": "results/87_context_persection.csv",
+   "source": "outputs/87_context_persection.csv",
+   "bytes": 152363,
+   "md5": "7467314af0db277a52f4f48282b83d47"
+  },
+  {
+   "path": "results/85_sc_summary_full_all_k8.csv",
+   "source": "outputs/85_sc_summary_full_all_k8.csv",
+   "bytes": 3649,
+   "md5": "319803aaa021c404cb56132272d3210d"
+  },
+  {
+   "path": "results/85_sc_permouse_full_all_k8.csv",
+   "source": "outputs/85_sc_permouse_full_all_k8.csv",
+   "bytes": 123302,
+   "md5": "008c87c4a7255b93d36eac93833241e8"
+  },
+  {
+   "path": "results/85_sc_persection_full_all_k8.csv",
+   "source": "outputs/85_sc_persection_full_all_k8.csv",
+   "bytes": 3897790,
+   "md5": "72b82438a73698c779ee3e81730a65c7"
+  },
+  {
+   "path": "results/85_sc_summary_coarse_all_k8.csv",
+   "source": "outputs/85_sc_summary_coarse_all_k8.csv",
+   "bytes": 3708,
+   "md5": "f33ebc1e508a442dc973118454180a25"
+  },
+  {
+   "path": "results/85_sc_summary_full_wt_k8.csv",
+   "source": "outputs/85_sc_summary_full_wt_k8.csv",
+   "bytes": 3317,
+   "md5": "f023bd232b4f1d1dc63ea146f7e68aee"
+  },
+  {
+   "path": "results/85_sc_summary_full_all_k4.csv",
+   "source": "outputs/85_sc_summary_full_all_k4.csv",
+   "bytes": 3650,
+   "md5": "e0b7b6fbf41d5d4de41581bd8255c25a"
+  },
+  {
+   "path": "results/85_sc_summary_full_all_k15.csv",
+   "source": "outputs/85_sc_summary_full_all_k15.csv",
+   "bytes": 3652,
+   "md5": "419bae8948a3971992d4c1e2085190ff"
+  },
+  {
+   "path": "results/85_sc_homophily_full_all_k8.csv",
+   "source": "outputs/85_sc_homophily_full_all_k8.csv",
+   "bytes": 7634,
+   "md5": "707707689c0c00e1ac4907ffcd705c7e"
+  },
+  {
+   "path": "results/93_sc_summary_full_all_k8.csv",
+   "source": "outputs/93_sc_summary_full_all_k8.csv",
+   "bytes": 783,
+   "md5": "20ce3a39b8819573214ca336b16249f0"
+  },
+  {
+   "path": "results/93_sc_permouse_full_all_k8.csv",
+   "source": "outputs/93_sc_permouse_full_all_k8.csv",
+   "bytes": 8654,
+   "md5": "e4d83865c5d1fa7f1a94b476b656553d"
+  },
+  {
+   "path": "results/93_sc_diag_full_all_k8.csv",
+   "source": "outputs/93_sc_diag_full_all_k8.csv",
+   "bytes": 35200,
+   "md5": "e6c5a0f1f64cca33cf4c0cd98a66857a"
+  },
+  {
+   "path": "results/78_breast_summary_mapB.csv",
+   "source": "outputs/78_breast_summary_mapB.csv",
+   "bytes": 1609,
+   "md5": "450c457989f73e4b541c653c4b7f9b3c"
+  },
+  {
+   "path": "results/78_breast_persample_mapB.csv",
+   "source": "outputs/78_breast_persample_mapB.csv",
+   "bytes": 67918,
+   "md5": "2bd2ca4cf06ec6e34cdc9047d50a348f"
+  },
+  {
+   "path": "results/78_breast_homophily_mapB.csv",
+   "source": "outputs/78_breast_homophily_mapB.csv",
+   "bytes": 472,
+   "md5": "2e81596cd7189b4c84e75a3e6c7562f6"
+  },
+  {
+   "path": "results/78_breast_summary_raw.csv",
+   "source": "outputs/78_breast_summary_raw.csv",
+   "bytes": 1599,
+   "md5": "c00e03089b876f386cf9fa179367f439"
+  },
+  {
+   "path": "results/78_breast_persample_raw.csv",
+   "source": "outputs/78_breast_persample_raw.csv",
+   "bytes": 56391,
+   "md5": "0b709f29d66946ac70930b9cbc5ae3c2"
+  },
+  {
+   "path": "results/67_kuppe_paired.csv",
+   "source": "outputs/67_kuppe_paired.csv",
+   "bytes": 567,
+   "md5": "1fb0875fa410f3d5687eebb4874f4630"
+  },
+  {
+   "path": "results/84_adjusted_homophily.csv",
+   "source": "outputs/84_adjusted_homophily.csv",
+   "bytes": 2253,
+   "md5": "b5ecd60fb394f2a2678ba29aebf92581"
+  },
+  {
+   "path": "results/86_label_informativeness.csv",
+   "source": "outputs/86_label_informativeness.csv",
+   "bytes": 97916,
+   "md5": "ec089c94bdfc48538c86758951a477bf"
+  },
+  {
+   "path": "results/86_li_tissue_summary.csv",
+   "source": "outputs/86_li_tissue_summary.csv",
+   "bytes": 689,
+   "md5": "a3283ecc80ef0846d01f23a7b986bc7f"
+  },
+  {
+   "path": "results/39_kidney_results.csv",
+   "source": "outputs/39_kidney_results.csv",
+   "bytes": 274,
+   "md5": "1ad76065010a950dac78ebb101be54ec"
+  },
+  {
+   "path": "results/90_merfish_summary_class_k10.csv",
+   "source": "outputs/90_merfish_summary_class_k10.csv",
+   "bytes": 2767,
+   "md5": "4fd9a94aa35995992953311a8e0e1d0e"
+  },
+  {
+   "path": "results/90_merfish_peranimal_class_k10.csv",
+   "source": "outputs/90_merfish_peranimal_class_k10.csv",
+   "bytes": 31362,
+   "md5": "b0ea060f9165cb48081114a5d1b44c34"
+  },
+  {
+   "path": "results/90_merfish_probes_class_k10.csv",
+   "source": "outputs/90_merfish_probes_class_k10.csv",
+   "bytes": 63417,
+   "md5": "016e37f239f429499f66a285e60b7f45"
+  },
+  {
+   "path": "results/90_merfish_summary_neuron_k10.csv",
+   "source": "outputs/90_merfish_summary_neuron_k10.csv",
+   "bytes": 2772,
+   "md5": "e58fc9b0ada181c4a8abef65c874e3d9"
+  },
+  {
+   "path": "results/90_merfish_peranimal_neuron_k10.csv",
+   "source": "outputs/90_merfish_peranimal_neuron_k10.csv",
+   "bytes": 31367,
+   "md5": "c736c735a9a0c71bb9c87f4e5337af92"
+  },
+  {
+   "path": "results/90_merfish_probes_neuron_k10.csv",
+   "source": "outputs/90_merfish_probes_neuron_k10.csv",
+   "bytes": 62389,
+   "md5": "4d9ef6e82daec1cfbe23685c33373d64"
+  },
+  {
+   "path": "results/92_nf_gene_mapping_v2.csv",
+   "source": "outputs/92_nf_gene_mapping_v2.csv",
+   "bytes": 13245,
+   "md5": "a4b9fefa446d2d03c247379e62544135"
+  },
+  {
+   "path": "results/91_fm_summary_Novae.csv",
+   "source": "outputs/91_fm_summary_Novae.csv",
+   "bytes": 1161,
+   "md5": "d0920626a3ca873aa5982f931b8712bd"
+  },
+  {
+   "path": "results/91_fm_peranimal_Novae.csv",
+   "source": "outputs/91_fm_peranimal_Novae.csv",
+   "bytes": 8292,
+   "md5": "ce03fb31130c93254d7e957305b4f594"
+  },
+  {
+   "path": "results/91_fm_summary_Novae_neuron_k10.csv",
+   "source": "outputs/91_fm_summary_Novae_neuron_k10.csv",
+   "bytes": 564,
+   "md5": "6e6c1f422e5c5f64e109d246f25f2e85"
+  },
+  {
+   "path": "results/91_fm_peranimal_Novae_neuron_k10.csv",
+   "source": "outputs/91_fm_peranimal_Novae_neuron_k10.csv",
+   "bytes": 2584,
+   "md5": "b7a50519b6326bdc60ba0d6d1694ca67"
+  },
+  {
+   "path": "results/91_fm_summary_NicheformerV2.csv",
+   "source": "outputs/91_fm_summary_NicheformerV2.csv",
+   "bytes": 585,
+   "md5": "fcb2c1f42f51ac5a82c3a2612a2a6e8b"
+  },
+  {
+   "path": "results/91_fm_peranimal_NicheformerV2.csv",
+   "source": "outputs/91_fm_peranimal_NicheformerV2.csv",
+   "bytes": 2892,
+   "md5": "8d159635b098a5e4551271ccbd4680ac"
+  },
+  {
+   "path": "results/91_fm_summary_NicheformerV2_neuron_k10.csv",
+   "source": "outputs/91_fm_summary_NicheformerV2_neuron_k10.csv",
+   "bytes": 588,
+   "md5": "45f1b160cf53cbeabbf438782b53d11f"
+  },
+  {
+   "path": "results/91_fm_peranimal_NicheformerV2_neuron_k10.csv",
+   "source": "outputs/91_fm_peranimal_NicheformerV2_neuron_k10.csv",
+   "bytes": 2880,
+   "md5": "9217943d655595aa581be9d37a640f6c"
+  },
+  {
+   "path": "results/91_fm_summary_NicheformerV2Tok.csv",
+   "source": "outputs/91_fm_summary_NicheformerV2Tok.csv",
+   "bytes": 594,
+   "md5": "17861d2e705d9bc48424ea4da0255e90"
+  },
+  {
+   "path": "results/91_fm_peranimal_NicheformerV2Tok.csv",
+   "source": "outputs/91_fm_peranimal_NicheformerV2Tok.csv",
+   "bytes": 3001,
+   "md5": "89d0f31a233fb43fa7257c9a6aee2628"
+  },
+  {
+   "path": "results/91_fm_summary_NicheformerV2Tok_neuron_k10.csv",
+   "source": "outputs/91_fm_summary_NicheformerV2Tok_neuron_k10.csv",
+   "bytes": 595,
+   "md5": "76b62a5d9a53be259c7b493cee9c0dc5"
+  },
+  {
+   "path": "results/91_fm_peranimal_NicheformerV2Tok_neuron_k10.csv",
+   "source": "outputs/91_fm_peranimal_NicheformerV2Tok_neuron_k10.csv",
+   "bytes": 2986,
+   "md5": "a0577c8dd2e790014fef1e73fca7daee"
+  },
+  {
+   "path": "results/rerun_102/75_dlpfc_persection.csv",
+   "source": "outputs/rerun_102/75_dlpfc_persection.csv",
+   "bytes": 14976,
+   "md5": "cdc7e7de520f86076b088610702bef14"
+  },
+  {
+   "path": "results/rerun_102/75_significance.csv",
+   "source": "outputs/rerun_102/75_significance.csv",
+   "bytes": 2941,
+   "md5": "7f8f67d20440592413ffef7f6df1d23e"
+  },
+  {
+   "path": "results/rerun_102/75_consistency_vs_gain.csv",
+   "source": "outputs/rerun_102/75_consistency_vs_gain.csv",
+   "bytes": 1318,
+   "md5": "3f979a91ec2793509d61f6a190a723b4"
+  },
+  {
+   "path": "results/rerun_102/76_label_transfer_persection.csv",
+   "source": "outputs/rerun_102/76_label_transfer_persection.csv",
+   "bytes": 24189,
+   "md5": "da5aa027066936df475802ee2f92994e"
+  },
+  {
+   "path": "results/rerun_102/76_label_transfer_summary.csv",
+   "source": "outputs/rerun_102/76_label_transfer_summary.csv",
+   "bytes": 1920,
+   "md5": "52d09788d2d45e0ac646e2f55c16a5b5"
+  },
+  {
+   "path": "results/rerun_102/76b_scanvi_persection.csv",
+   "source": "outputs/rerun_102/76b_scanvi_persection.csv",
+   "bytes": 7927,
+   "md5": "d9355a3ef5d9124ee4da68b36baf79fe"
+  },
+  {
+   "path": "results/rerun_102/77_baselines_final.csv",
+   "source": "outputs/rerun_102/77_baselines_final.csv",
+   "bytes": 4116,
+   "md5": "e6f469a04e1b2ac4b993a9b3af8998a2"
+  },
+  {
+   "path": "results/rerun_102/77_consistency_variants.csv",
+   "source": "outputs/rerun_102/77_consistency_variants.csv",
+   "bytes": 1032,
+   "md5": "8f67cd24ff641f6ef7bd5bba81e6ce4c"
+  },
+  {
+   "path": "results/rerun_102/102_run_info_75.json",
+   "source": "outputs/rerun_102/102_run_info_75.json",
+   "bytes": 473,
+   "md5": "e17f515e7ae034b6f5c90c7aa7fddf89"
+  },
+  {
+   "path": "results/rerun_102/102_run_info_76.json",
+   "source": "outputs/rerun_102/102_run_info_76.json",
+   "bytes": 485,
+   "md5": "51e42176acf2ac2a1c331d4cb2d11a89"
+  },
+  {
+   "path": "results/rerun_102/102_run_info_76b.json",
+   "source": "outputs/rerun_102/102_run_info_76b.json",
+   "bytes": 466,
+   "md5": "cb16018c3bfa86f192339e07d0e9bc0a"
+  },
+  {
+   "path": "results/rerun_102/102_run_info_77.json",
+   "source": "outputs/rerun_102/102_run_info_77.json",
+   "bytes": 473,
+   "md5": "22f8faff55f585c574afb2458fc869fc"
+  },
+  {
+   "path": "results/rerun_102/102_log_75.txt",
+   "source": "outputs/rerun_102/102_log_75.txt",
+   "bytes": 5510,
+   "md5": "eb39ee330bfb41b3755d83db44e4497a"
+  },
+  {
+   "path": "results/rerun_102/102_log_76.txt",
+   "source": "outputs/rerun_102/102_log_76.txt",
+   "bytes": 35562,
+   "md5": "ebf8fdf622016103580f0e1027f05c92"
+  },
+  {
+   "path": "results/rerun_102/102_log_77.txt",
+   "source": "outputs/rerun_102/102_log_77.txt",
+   "bytes": 5058,
+   "md5": "da02dad77ec91e1d089c8f241c586c91"
+  },
+  {
+   "path": "results/rerun_102b/75_dlpfc_persection.csv",
+   "source": "outputs/rerun_102b/75_dlpfc_persection.csv",
+   "bytes": 14958,
+   "md5": "467b31c41eaf0e5d1d5583719294cd11"
+  },
+  {
+   "path": "results/rerun_102b/75_significance.csv",
+   "source": "outputs/rerun_102b/75_significance.csv",
+   "bytes": 2945,
+   "md5": "82779c5e359807165907cb4c9b365cce"
+  },
+  {
+   "path": "results/rerun_102b/75_consistency_vs_gain.csv",
+   "source": "outputs/rerun_102b/75_consistency_vs_gain.csv",
+   "bytes": 1316,
+   "md5": "940dffcdd1dea27b64c3c864399d6c9d"
+  },
+  {
+   "path": "results/rerun_102b/102_run_info_75.json",
+   "source": "outputs/rerun_102b/102_run_info_75.json",
+   "bytes": 474,
+   "md5": "fedbd16c96b8816578af1a81e1fc4b1c"
+  },
+  {
+   "path": "results/rerun_102b/102_log_75.txt",
+   "source": "outputs/rerun_102b/102_log_75.txt",
+   "bytes": 5515,
+   "md5": "78bfb7fe633cd6a8645b7697c4f6ae66"
+  },
+  {
+   "path": "results/95_wb_results.csv",
+   "source": "outputs/95_wb_results.csv",
+   "bytes": 3973,
+   "md5": "7f2eac12ba011d9c0239c3354ea91c4d"
+  },
+  {
+   "path": "results/95_wb_eval.csv",
+   "source": "outputs/95_wb_eval.csv",
+   "bytes": 30502,
+   "md5": "5cded7bdbdb24efab6bf509868b9925b"
+  },
+  {
+   "path": "results/95_wb_summary.csv",
+   "source": "outputs/95_wb_summary.csv",
+   "bytes": 3793,
+   "md5": "2e465b6950d7e24a1f54c239db96f202"
+  },
+  {
+   "path": "results/95_wb_paired.csv",
+   "source": "outputs/95_wb_paired.csv",
+   "bytes": 2634,
+   "md5": "1c7eea02a804812bf5fb7f7f814e6f4c"
+  },
+  {
+   "path": "results/95_wb_hvg_overlap.csv",
+   "source": "outputs/95_wb_hvg_overlap.csv",
+   "bytes": 91,
+   "md5": "d14cc84f0392c33713d3d73af5ab90a4"
+  },
+  {
+   "path": "results/95_wb_hvg_CTRL_1.txt",
+   "source": "outputs/95_wb_hvg_CTRL_1.txt",
+   "bytes": 14775,
+   "md5": "72d6ceaafdf65c0a2a50711f4f8af667"
+  },
+  {
+   "path": "results/95_wb_hvg_CTRL_2.txt",
+   "source": "outputs/95_wb_hvg_CTRL_2.txt",
+   "bytes": 14787,
+   "md5": "5a35c6970e6f2542c34d735774c8d12a"
+  },
+  {
+   "path": "results/95_wb_hvg_LPS_1.txt",
+   "source": "outputs/95_wb_hvg_LPS_1.txt",
+   "bytes": 14747,
+   "md5": "d6495881afff3c325539538935952233"
+  },
+  {
+   "path": "results/95_wb_hvg_LPS_2.txt",
+   "source": "outputs/95_wb_hvg_LPS_2.txt",
+   "bytes": 14854,
+   "md5": "466b16c21a08f50a2d5615a1bda2c799"
+  },
+  {
+   "path": "results/96_heart_runs.csv",
+   "source": "outputs/96_heart_runs.csv",
+   "bytes": 1979,
+   "md5": "8af3d7caf0286355d801267eddec3869"
+  },
+  {
+   "path": "results/96_heart_paired.csv",
+   "source": "outputs/96_heart_paired.csv",
+   "bytes": 564,
+   "md5": "39812f06634e40ae034e1f5e2e3e304c"
+  },
+  {
+   "path": "results/96_heart_summary.csv",
+   "source": "outputs/96_heart_summary.csv",
+   "bytes": 409,
+   "md5": "bdf512113568250db15c85fc50cd9505"
+  },
+  {
+   "path": "results/97_label_stats.csv",
+   "source": "outputs/97_label_stats.csv",
+   "bytes": 120616,
+   "md5": "c13fc9a00f8c79fd37668873c008125d"
+  },
+  {
+   "path": "results/97_tissue_summary.csv",
+   "source": "outputs/97_tissue_summary.csv",
+   "bytes": 968,
+   "md5": "1f3a589d83928825e2a6d546886d6c18"
+  },
+  {
+   "path": "results/97_correlations.csv",
+   "source": "outputs/97_correlations.csv",
+   "bytes": 2878,
+   "md5": "e5bbb8c7928ef7ca9a7c82c1a5bebd8b"
+  },
+  {
+   "path": "results/44_graphst_persection_from_log.csv",
+   "source": "outputs/44_graphst_persection_from_log.csv",
+   "bytes": 309,
+   "md5": "4077ef5c042ee196b1bedaca741fd0e1"
+  },
+  {
+   "path": "results/44_morphology_value_diagnosis.log",
+   "source": "outputs/44_morphology_value_diagnosis.log",
+   "bytes": 36688,
+   "md5": "a804547169bcf0febbbd830b95210335"
+  },
+  {
+   "path": "results/98_spinal_paper_tests.csv",
+   "source": "outputs/98_spinal_paper_tests.csv",
+   "bytes": 1302,
+   "md5": "f742c67a89e6872d5e908fffca3afabb"
+  },
+  {
+   "path": "results/98_rho_strict_sensitivity.csv",
+   "source": "outputs/98_rho_strict_sensitivity.csv",
+   "bytes": 446,
+   "md5": "199dcaddd9bb5836894b08b992c43d77"
+  },
+  {
+   "path": "results/98_checks.txt",
+   "source": "outputs/98_checks.txt",
+   "bytes": 2921,
+   "md5": "85d0dc03c63816c3f40471c563711bb7"
+  },
+  {
+   "path": "results/91_fm_embeddings_NicheformerV2_meta.json",
+   "source": "outputs/91_fm_embeddings_NicheformerV2_meta.json",
+   "bytes": 224,
+   "md5": "8bbe29eb8d06a221cfe6ffd127beffba"
+  },
+  {
+   "path": "results/91_fm_embeddings_NicheformerV2Tok_meta.json",
+   "source": "outputs/91_fm_embeddings_NicheformerV2Tok_meta.json",
+   "bytes": 229,
+   "md5": "3802d7833d7666a3797c64d44f560bcc"
+  },
+  {
+   "path": "results/91_fm_log_Novae.txt",
+   "source": "outputs/91_fm_log_Novae.txt",
+   "bytes": 1782,
+   "md5": "553a1f622220e88c63473faf63e08fd7"
+  },
+  {
+   "path": "results/91_fm_log_Novae_neuron_k10.txt",
+   "source": "outputs/91_fm_log_Novae_neuron_k10.txt",
+   "bytes": 1367,
+   "md5": "06e8c902aace65b3b5224ed6e5f918f8"
+  },
+  {
+   "path": "results/98_perm_p_plus1.csv",
+   "source": "outputs/98_perm_p_plus1.csv",
+   "bytes": 4320,
+   "md5": "e2184a17d34aa434df472377f372cc4a"
+  },
+  {
+   "path": "results/100_spinal_edge_overlap_persample.csv",
+   "source": "outputs/100_spinal_edge_overlap_persample.csv",
+   "bytes": 57673,
+   "md5": "8c0b2509b738f837f13c46da929fd6c1"
+  },
+  {
+   "path": "results/100_spinal_edge_overlap_summary.csv",
+   "source": "outputs/100_spinal_edge_overlap_summary.csv",
+   "bytes": 685,
+   "md5": "2a1e1a65a2971058863e3c8a0f996104"
+  },
+  {
+   "path": "results/100_spinal_edge_overlap_log.txt",
+   "source": "outputs/100_spinal_edge_overlap_log.txt",
+   "bytes": 2517,
+   "md5": "5e858c48d18d6df38f4933f0bad211b9"
+  },
+  {
+   "path": "results/101_breast_label_audit.csv",
+   "source": "outputs/101_breast_label_audit.csv",
+   "bytes": 2164,
+   "md5": "c6afc9c71b561681ee5a06a6a0f708a1"
+  },
+  {
+   "path": "results/101_breast_label_audit_log.txt",
+   "source": "outputs/101_breast_label_audit_log.txt",
+   "bytes": 2417,
+   "md5": "1e41f2955bfafe484c528d824d4469e1"
+  },
+  {
+   "path": "results/103_v8_rerun_diff_long.csv",
+   "source": "outputs/103_v8_rerun_diff_long.csv",
+   "bytes": 228590,
+   "md5": "8c4ea2dccc5555588cc489f247440dea"
+  },
+  {
+   "path": "results/103_v8_rerun_summary.csv",
+   "source": "outputs/103_v8_rerun_summary.csv",
+   "bytes": 4378,
+   "md5": "4b598ba0f83f99de744bfd82119fe8bc"
+  },
+  {
+   "path": "results/103_v8_rerun_key_quantities.csv",
+   "source": "outputs/103_v8_rerun_key_quantities.csv",
+   "bytes": 12021,
+   "md5": "5b564dc928c7e8647af9136a3869dda8"
+  },
+  {
+   "path": "results/103_v8_rerun_log.txt",
+   "source": "outputs/103_v8_rerun_log.txt",
+   "bytes": 20966,
+   "md5": "f96912af5adcb3711a7ac0611da20a25"
+  },
+  {
+   "path": "results/104_dlpfc_rerun_variability_cond.csv",
+   "source": "outputs/104_dlpfc_rerun_variability_cond.csv",
+   "bytes": 1520,
+   "md5": "300c47928be75b2423984df4af45cdf5"
+  },
+  {
+   "path": "results/104_dlpfc_rerun_variability_comparisons.csv",
+   "source": "outputs/104_dlpfc_rerun_variability_comparisons.csv",
+   "bytes": 2751,
+   "md5": "f8b66eb77572a28731b0a31cd557f338"
+  },
+  {
+   "path": "results/104_log.txt",
+   "source": "outputs/104_log.txt",
+   "bytes": 4807,
+   "md5": "0d21f02bf48ee703496c3751db0de851"
+  },
+  {
+   "path": "results/105_fig5_tissue_summary.csv",
+   "source": "outputs/105_fig5_tissue_summary.csv",
+   "bytes": 1826,
+   "md5": "2d0bd962a6e783121820b5cacb9548e3"
+  },
+  {
+   "path": "results/106_external_input_checksums.csv",
+   "source": "outputs/106_external_input_checksums.csv",
+   "bytes": 2503,
+   "md5": "b23ed365453d546a57e9b542c836128d"
+  },
+  {
+   "path": "results/99_kidney_duplicate_check.csv",
+   "source": "outputs/99_kidney_duplicate_check.csv",
+   "bytes": 215,
+   "md5": "d830b89b449971111f093d431fb2a8bb"
+  },
+  {
+   "path": "results/99_heart_input_scale.csv",
+   "source": "outputs/99_heart_input_scale.csv",
+   "bytes": 730,
+   "md5": "499add2291ef2084394e264b7fa5ee17"
+  },
+  {
+   "path": "results/89_gnn_summary_spinal_full_all_k8.csv",
+   "source": "outputs/89_gnn_summary_spinal_full_all_k8.csv",
+   "bytes": 4800,
+   "md5": "ed0fc9f08b4ff3747781ef490c44b745"
+  },
+  {
+   "path": "results/89_gnn_perunit_spinal_full_all_k8.csv",
+   "source": "outputs/89_gnn_perunit_spinal_full_all_k8.csv",
+   "bytes": 123062,
+   "md5": "9c7eb6cb1eee8f95f87d135e1ee3ca8a"
+  },
+  {
+   "path": "results/89_gnn_summary_dlpfc_k15.csv",
+   "source": "outputs/89_gnn_summary_dlpfc_k15.csv",
+   "bytes": 5728,
+   "md5": "bae4b7a174c4a3819473238637e4dcd6"
+  },
+  {
+   "path": "results/89_gnn_perunit_dlpfc_k15.csv",
+   "source": "outputs/89_gnn_perunit_dlpfc_k15.csv",
+   "bytes": 25418,
+   "md5": "650d1823012f1efd726a80dbb88244df"
+  },
+  {
+   "path": "README.md",
+   "source": "code_release/_prep/repo_files/README.md",
+   "bytes": 19245,
+   "md5": "fa3150339c295d43d740753b06edcfba",
+   "changed_in": "v54 candidate"
+  },
+  {
+   "path": "LICENSE",
+   "source": "code_release/_prep/repo_files/LICENSE",
+   "bytes": 1080,
+   "md5": "59af6f59224a652599940b01c289720e"
+  },
+  {
+   "path": ".gitignore",
+   "source": "code_release/_prep/repo_files/.gitignore",
+   "bytes": 329,
+   "md5": "c9b9a9310bdccf3628de38419935d115"
+  },
+  {
+   "path": "docs/SCRIPTS.md",
+   "source": "code_release/_prep/repo_files/docs/SCRIPTS.md",
+   "bytes": 17643,
+   "md5": "8d5e67df8a4955409f93754db8614b53",
+   "changed_in": "v53 candidate"
+  },
+  {
+   "path": "docs/DATA.md",
+   "source": "code_release/_prep/repo_files/docs/DATA.md",
+   "bytes": 3285,
+   "md5": "cf9e305b09706bdb5cdfbde36dcecc37",
+   "changed_in": "v53 candidate"
+  },
+  {
+   "path": "analysis/02_wb_expression_cache.py",
+   "source": "code_release/_prep/repo_files/analysis/02_wb_expression_cache.py",
+   "bytes": 2848,
+   "md5": "b736671493fdf34231415d3f1183572e"
+  },
+  {
+   "path": "analysis/12_dlpfc_features.py",
+   "source": "code_release/_prep/repo_files/analysis/12_dlpfc_features.py",
+   "bytes": 9621,
+   "md5": "1c1b65b622430c2f962b2bef2c41aa8b"
+  },
+  {
+   "path": "analysis/provenance/README.md",
+   "source": "code_release/_prep/repo_files/analysis/provenance/README.md",
+   "bytes": 1929,
+   "md5": "9bdfd78ac7805f659a3d89fd2b2f1319"
+  },
+  {
+   "path": "docs/RUNS.md",
+   "source": "code_release/_prep/repo_files/docs/RUNS.md",
+   "bytes": 5834,
+   "md5": "b1b0ad7494a4b4a2ec4e9c2d62e23de8"
+  },
+  {
+   "path": "environment/README.md",
+   "source": "code_release/_prep/repo_files/environment/README.md",
+   "bytes": 3244,
+   "md5": "6a7788ad9c0d6ca4420eb89199364c36",
+   "changed_in": "v53 candidate"
+  },
+  {
+   "path": "environment/spatial_diff.yml",
+   "source": "code_release/_prep/repo_files/environment/spatial_diff.yml",
+   "bytes": 18811,
+   "md5": "e065f9fb24d678f26c2a1f58cb77c7ac"
+  },
+  {
+   "path": "environment/spatial_diff_reconstruct.yml",
+   "source": "code_release/_prep/repo_files/environment/spatial_diff_reconstruct.yml",
+   "bytes": 18906,
+   "md5": "8cb1fdb91e5ac188248bd39888900831"
+  },
+  {
+   "path": "environment/scvi_env.yml",
+   "source": "code_release/_prep/repo_files/environment/scvi_env.yml",
+   "bytes": 3464,
+   "md5": "dfad96926f7a4cabe809179dda840716"
+  },
+  {
+   "path": "environment/fm_env.yml",
+   "source": "code_release/_prep/repo_files/environment/fm_env.yml",
+   "bytes": 3601,
+   "md5": "c73ee0b788feb17ca247d9641e03e182"
+  },
+  {
+   "path": "environment/nf_env.yml",
+   "source": "code_release/_prep/repo_files/environment/nf_env.yml",
+   "bytes": 3037,
+   "md5": "e81815654d6c8e432d1b112e3837f0e6"
+  },
+  {
+   "path": "environment/spagcn_env.yml",
+   "source": "code_release/_prep/repo_files/environment/spagcn_env.yml",
+   "bytes": 2400,
+   "md5": "e9687cf8c684065dbca5f31a22a1e38e"
+  },
+  {
+   "path": "results/107_figure_statistics.csv",
+   "source": "added for this release",
+   "bytes": 26409,
+   "md5": "71ab794be8162032d9ae6fe67bb14f5d"
+  },
+  {
+   "path": "analysis/52_figure_statistics.py",
+   "source": "added for this release",
+   "bytes": 17257,
+   "md5": "4b3f237ea3528978abfd2b34545acfb2"
+  }
+ ],
+ "missing": [],
+ "spinal_probes": "Listed separately in spinal_probes/MANIFEST.md5 (files not included: spinal_probes/EXCLUDED.md5)."
+}

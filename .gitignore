@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data and large intermediates are not part of the repository
+*.h5ad
+*.h5
+*.npy
+!results/*.npy
+*.ckpt
+*.pt
+*.bin
+outputs/
+data/
+# local settings, credentials and documents
+.env
+.env.*
+!.env.example
+.netrc
+.pypirc
+*.pem
+*.key
+*.pfx
+*.p12
+*.safetensors
+*.pth
+.idea/
+.vscode/
+~$*
+*.docx
+*.pdf

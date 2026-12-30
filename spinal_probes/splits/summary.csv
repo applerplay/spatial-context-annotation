@@ -1,0 +1,4 @@
+scheme,mice,sections,graph_points,scored_points,point_keys_sha256,mice_excluding_M_fold0,test_mice_per_fold
+M,67,345,84139,77654,861986b4d8d154be,60,7;7;7;7;7;7;7;6;6;6
+Q,61,315,76228,70339,cfce55e29ed82e97,54,7;6;6;6;6;7;6;5;6;6
+G,67,345,84139,77654,861986b4d8d154be,60,7;7;7;7;7;7;7;6;6;6

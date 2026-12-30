@@ -1,0 +1,6 @@
+cohort,tier,call,head,pred,pred_se,gain,gain_se,gain_source,truth,correct,smooth_correct,nbr_correct,always_yes,always_no
+heart,半盲,no evidence,E,-0.0007393017590771124,0.00947841581901745,-0.010443416754732801,0.012185435774993845,real - rand (归档),False,True,True,True,False,True
+breast,半盲,no evidence,E,-0.013577689197734564,0.037257818683821754,0.04357060516855089,0.030506490572867858,real - strict (归档),True,False,False,False,True,False
+wholebody,半盲,spatial,K,0.03859037538472518,0.003648105640922025,0.105975,0.009348206155906773,real - rand (归档),True,True,True,False,True,False
+her2,全盲,no evidence,E,-0.04392040737917166,0.01808431718092865,0.015934237685523635,0.02657728003531141,real - strict (本次),False,True,True,True,False,True
+crc,全盲,no evidence,E,0.043674378488976574,0.020062202624585655,0.01218732383829115,0.012472663725104728,real - strict (本次),False,True,True,True,False,True

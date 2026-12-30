@@ -1,0 +1,10 @@
+{
+ "fold": 4,
+ "seconds": 645.0488965511322,
+ "n_fits": 136,
+ "peak_rss_gb": 4.243364,
+ "verdicts": {
+  "accepted_with_warning": 100,
+  "accepted": 36
+ }
+}

@@ -1,0 +1,6 @@
+table,comparison,n_mice,mean_diff,n_positive,statistic,p_wilcoxon_normal_approx,p_holm_within_table,test
+S13,real − strictly degree-preserving,67,0.17392542354458607,62,15.0,2.1992372014592046e-12,4.607887149182818e-12,"two-sided Wilcoxon signed-rank, normal approximation without continuity correction (scipy method='approx'); Holm within table"
+S13,real − logistic regression,67,0.1936250934543963,63,16.0,2.2997659044472777e-12,4.607887149182818e-12,"two-sided Wilcoxon signed-rank, normal approximation without continuity correction (scipy method='approx'); Holm within table"
+S13,real − MLP,67,0.15847308613932934,65,7.0,1.5359623830609395e-12,4.607887149182818e-12,"two-sided Wilcoxon signed-rank, normal approximation without continuity correction (scipy method='approx'); Holm within table"
+S15,GCN: real − strictly degree-preserving,67,0.10352346558302052,63,45.0,8.267672283900876e-12,8.267672283900876e-12,"two-sided Wilcoxon signed-rank, normal approximation without continuity correction (scipy method='approx'); Holm within table"
+S15,GAT: real − strictly degree-preserving,67,0.14189248103538615,63,16.0,2.2997659044472777e-12,4.599531808894555e-12,"two-sided Wilcoxon signed-rank, normal approximation without continuity correction (scipy method='approx'); Holm within table"

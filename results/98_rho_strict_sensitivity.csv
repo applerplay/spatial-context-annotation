@@ -1,0 +1,5 @@
+analysis,dlpfc_gain,rho,p_perm,n
+"23 sections, same-label neighbor fraction",main (DLPFC real − fully random),0.7944664031620554,5e-05,23
+within DLPFC (12 sections),main (DLPFC real − fully random),0.17482517482517487,0.58695,12
+"23 sections, same-label neighbor fraction",DLPFC real − strictly degree-preserving,0.7845849802371542,5e-05,23
+within DLPFC (12 sections),DLPFC real − strictly degree-preserving,0.25874125874125875,0.4172,12

@@ -1,0 +1,1 @@
+{"tag90": "class_k10", "model": "Nicheformer", "gene_map": "v2", "pooling": "官方: 全部位置平均", "ckpt": "/mnt/e/whole_body/third_party/nicheformer/checkpoints/nicheformer.ckpt", "n_genes_used": 153, "smoke": false}

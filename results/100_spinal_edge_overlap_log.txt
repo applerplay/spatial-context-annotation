@@ -1,0 +1,47 @@
+ALS_DIR=/sessions/rcw-01dsvr7xuyd1g3by47v4wtrr/mnt/spatial_diff/dataset/als_st_mouse: 共 851 个文件
+  元数据: 348 张切片, 67 只小鼠; 有计数矩阵 348, 有标注 348
+               sections  mice
+genotype age                 
+ATG7     p100        39     5
+         p120        52     6
+G93A     p100        27     5
+         p120        37     9
+         p30         47    10
+         p70         35     8
+WT       p100        33     8
+         p120        25     6
+         p30         27     6
+         p70         26     4
+  读入 345 张切片 (67 只小鼠); 跳过 3 张 (<30 个有标签点); 坐标未匹配的点 974
+  每张切片点数: 中位数 246 (范围 34–416)
+
+  标签 × 基因型 点数:
+genotype        ATG7  G93A    WT
+label                           
+Cent_Can         207   274   178
+Dors_Edge       2722  3064  1470
+Dors_Horn       2442  2951  2076
+Dors_Med_White  1515  1311   915
+Lat_Edge        1288  1068   888
+Med_Edge          66    40    46
+Med_Grey        4733  5636  4320
+Med_Lat_White   2690  2736  2381
+Vent_Edge       1866  2511  1554
+Vent_Horn       4782  5926  4314
+Vent_Lat_White  2228  2055  1895
+Vent_Med_White  1802  2089  1767
+
+  各类别出现的切片比例: Med_Grey 1.00, Med_Lat_White 1.00, Vent_Horn 1.00, Dors_Horn 0.99, Vent_Med_White 0.99, Vent_Lat_White 0.99, Dors_Med_White 0.98, Vent_Edge 0.98, Dors_Edge 0.97, Lat_Edge 0.94, Cent_Can 0.88, Med_Edge 0.07
+  保留类别 (出现在 ≥50% 切片中): ['Cent_Can', 'Dors_Edge', 'Dors_Horn', 'Dors_Med_White', 'Lat_Edge', 'Med_Grey', 'Med_Lat_White', 'Vent_Edge', 'Vent_Horn', 'Vent_Lat_White', 'Vent_Med_White']
+  最近邻距离中位数 = 0.97 (阵列单位); K = 8
+  严格保度图 vs 真图 逐点度差的最大值 (前 30 张切片): 0 (应为 0)
+
+100 号: 345 个 sample; 旧比值逐 sample 与 93_sc_diag 完全一致
+  old_strict             均值 0.0526  中位数 0.0383  范围 0.0203–0.2426
+  old_strictpiece        均值 0.1376  中位数 0.1323  范围 0.0722–0.2883
+  distinct_strict        均值 0.0922  中位数 0.0668  范围 0.0364–0.4314
+  distinct_strictpiece   均值 0.2411  中位数 0.2325  范围 0.1305–0.4866
+  multi_strict           均值 0.0554  中位数 0.0392  范围 0.0209–0.2757
+  multi_strictpiece      均值 0.1538  中位数 0.1459  范围 0.0799–0.3693
+  self_old               均值 0.5695  中位数 0.5683  范围 0.5492–0.6022
+  真图中互为近邻的端点对 (4 个有向条目) 占去重端点对的比例: 均值 0.7564

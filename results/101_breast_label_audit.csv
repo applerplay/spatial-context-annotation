@@ -1,0 +1,40 @@
+patient,annotation,n_spots,mapB,mapB_kept,raw_dropped_by_regex,flagged_term
+1142243F,Invasive cancer + stroma + lymphocytes,3627,Tumor,True,False,False
+1142243F,Necrosis,568,Drop,False,False,True
+1142243F,Stroma,445,Stroma/Normal,True,False,False
+1142243F,Artefact,119,Drop,False,True,True
+1142243F,Lymphocytes,15,Immune,True,False,False
+1142243F,TLS,10,Immune,True,False,False
+1160920F,Invasive cancer + stroma + lymphocytes,3146,Tumor,True,False,False
+1160920F,Stroma,1132,Stroma/Normal,True,False,False
+1160920F,Normal glands + lymphocytes,278,Immune,True,False,False
+1160920F,Lymphocytes,186,Immune,True,False,False
+1160920F,Adipose tissue,83,Stroma/Normal,True,False,False
+1160920F,Artefact,48,Drop,False,True,True
+1160920F,DCIS,12,Tumor,True,False,False
+1160920F,Cancer trapped in lymphocyte aggregation,9,Tumor,True,False,False
+1160920F,nan,1,Drop,False,True,False
+CID4290,Invasive cancer + stroma,2082,Tumor,True,False,False
+CID4290,Invasive cancer + stroma + lymphocytes,215,Tumor,True,False,False
+CID4290,Stroma,122,Stroma/Normal,True,False,False
+CID4290,Artefact,7,Drop,False,True,True
+CID4465,Invasive cancer + stroma + lymphocytes,1131,Tumor,True,False,False
+CID4465,Stroma,73,Stroma/Normal,True,False,False
+CID4465,Artefact,4,Drop,False,True,True
+CID4465,Normal duct,3,Stroma/Normal,True,False,False
+CID44971,Invasive cancer + lymphocytes,317,Tumor,True,False,False
+CID44971,DCIS,273,Tumor,True,False,False
+CID44971,Normal + stroma + lymphocytes,240,Immune,True,False,False
+CID44971,Stroma,134,Stroma/Normal,True,False,False
+CID44971,Stroma + adipose tissue,114,Stroma/Normal,True,False,False
+CID44971,Lymphocytes,81,Immune,True,False,False
+CID44971,Artefact,1,Drop,False,True,True
+CID4535,Invasive cancer,418,Tumor,True,False,False
+CID4535,Invasive cancer + lymphocytes,361,Tumor,True,False,False
+CID4535,Stroma,169,Stroma/Normal,True,False,False
+CID4535,Uncertain,73,Drop,False,True,True
+CID4535,Lymphocytes,69,Immune,True,False,False
+CID4535,Artefact,23,Drop,False,True,True
+CID4535,Adipose tissue,8,Stroma/Normal,True,False,False
+CID4535,Invasive cancer + adipose tissue + lymphocytes,3,Tumor,True,False,False
+CID4535,nan,1,Drop,False,True,False

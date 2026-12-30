@@ -1,0 +1,208 @@
+
+76_label_transfer_persection.csv: 原 216 行, 新 216 行; 对齐 216, 仅原 0, 仅新 0
+  新增列 ['acc']; 原有而新表没有的列 []
+  bAcc                         最大 |差| 0.0313   平均 |差| 0.0052
+  acc_boundary                 最大 |差| 0.0851   平均 |差| 0.00944
+  acc_core                     最大 |差| 0.033   平均 |差| 0.00528
+  n                            最大 |差| 0   平均 |差| 0
+
+76_label_transfer_summary.csv: 原 10 行, 新 10 行; 对齐 10, 仅原 0, 仅新 0
+  bAcc_mean                    最大 |差| 0.00268   平均 |差| 0.000609
+  bAcc_sd                      最大 |差| 0.00116   平均 |差| 0.000424
+  acc_boundary                 最大 |差| 0.00194   平均 |差| 0.000472
+  acc_core                     最大 |差| 0.00156   平均 |差| 0.000493
+  delta_smooth                 最大 |差| 0.00044   平均 |差| 0.000154
+  p_smooth_wilcoxon            最大 |差| 0.391   平均 |差| 0.102
+  vs_exprsage                  最大 |差| 0.00224   平均 |差| 0.00191
+  p_vs_exprsage                最大 |差| 0.391   平均 |差| 0.0435
+  n_sections                   最大 |差| 0   平均 |差| 0
+
+76b_scanvi_persection.csv: 原 72 行, 新 72 行; 对齐 72, 仅原 0, 仅新 0
+  新增列 ['acc']; 原有而新表没有的列 []
+  bAcc                         最大 |差| 0   平均 |差| 0
+  acc_boundary                 最大 |差| 0   平均 |差| 0
+  acc_core                     最大 |差| 0   平均 |差| 0
+  n                            最大 |差| 0   平均 |差| 0
+
+75_dlpfc_persection.csv: 原 240 行, 新 240 行; 对齐 240, 仅原 0, 仅新 0
+  bAcc                         最大 |差| 0.0353   平均 |差| 0.00593
+  consistency                  最大 |差| 0   平均 |差| 0
+
+75_significance.csv: 原 11 行, 新 11 行; 对齐 11, 仅原 0, 仅新 0
+  n                            最大 |差| 0   平均 |差| 0
+  mean_diff                    最大 |差| 0.00313   平均 |差| 0.000771
+  sd_diff                      最大 |差| 0.00375   平均 |差| 0.00125
+  cohen_dz                     最大 |差| 0.23   平均 |差| 0.0479
+  n_positive                   最大 |差| 3   平均 |差| 0.364
+  ci95_lo                      最大 |差| 0.00958   平均 |差| 0.00163
+  ci95_hi                      最大 |差| 0.0035   平均 |差| 0.000899
+  p_wilcoxon                   最大 |差| 0.198   平均 |差| 0.0207
+  p_wilcoxon_holm              最大 |差| 0.198   平均 |差| 0.0322
+  p_signflip                   最大 |差| 0.114   平均 |差| 0.0104
+  p_ttest                      最大 |差| 0.103   平均 |差| 0.00939
+
+75_consistency_vs_gain.csv: 原 23 行, 新 23 行; 对齐 23, 仅原 0, 仅新 0
+  consistency                  最大 |差| 0   平均 |差| 0
+  gain                         最大 |差| 0.0116   平均 |差| 0.00269
+
+77_baselines_final.csv: 原 12 行, 新 12 行; 对齐 12, 仅原 0, 仅新 0
+  n                            最大 |差| 0   平均 |差| 0
+  bAcc_mean                    最大 |差| 0.00268   平均 |差| 0.000507
+  bAcc_sd                      最大 |差| 0.00116   平均 |差| 0.000353
+  boundary                     最大 |差| 0.00194   平均 |差| 0.000393
+  core                         最大 |差| 0.00156   平均 |差| 0.000411
+  vs_sage                      最大 |差| 0.00224   平均 |差| 0.00197
+  vs_lo                        最大 |差| 0.00402   平均 |差| 0.00256
+  vs_hi                        最大 |差| 0.00434   平均 |差| 0.00224
+  p_vs                         最大 |差| 0.391   平均 |差| 0.0356
+  vs_sage_boundary             最大 |差| 0.00294   平均 |差| 0.0011
+  vs_b_lo                      最大 |差| 0.00297   平均 |差| 0.00195
+  vs_b_hi                      最大 |差| 0.00611   平均 |差| 0.00359
+  p_vs_boundary                最大 |差| 0.147   平均 |差| 0.0176
+  n_boundary                   最大 |差| 0   平均 |差| 0
+  d_smooth                     最大 |差| 0.00044   平均 |差| 0.000129
+  d_smooth_lo                  最大 |差| 0.00153   平均 |差| 0.000341
+  d_smooth_hi                  最大 |差| 0.0011   平均 |差| 0.000292
+  p_smooth                     最大 |差| 0.391   平均 |差| 0.085
+  vs_sage_smooth               最大 |差| 0.00268   平均 |差| 0.0026
+  p_vs_sage_smooth             最大 |差| 0.0132   平均 |差| 0.00264
+  p_vs_holm                    最大 |差| 0   平均 |差| 0
+
+77_consistency_variants.csv: 原 12 行, 新 12 行; 对齐 12, 仅原 0, 仅新 0
+  n                            最大 |差| 0   平均 |差| 0
+  rho                          最大 |差| 0.105   平均 |差| 0.0225
+  p_perm                       最大 |差| 0.193   平均 |差| 0.0253
+
+稿件引用的量 (新 − 原):
+  77_baselines_final         logistic raw                       bAcc_mean        原 0.3731493872 新 0.3731493872 差 +0.0000
+  77_baselines_final         logistic raw                       bAcc_sd          原 0.0497690498 新 0.0497690498 差 +0.0000
+  77_baselines_final         logistic raw                       vs_sage          原 -0.153522638 新 -0.155765482 差 -0.0022
+  77_baselines_final         logistic raw                       vs_lo            原 -0.185033523 新 -0.187632809 差 -0.0026
+  77_baselines_final         logistic raw                       vs_hi            原 -0.125390479 新 -0.127354020 差 -0.0020
+  77_baselines_final         logistic raw                       p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         logistic raw                       vs_pos           原 0/12 新 0/12
+  77_baselines_final         logistic +smooth                   bAcc_mean        原 0.3932454310 新 0.3932454310 差 +0.0000
+  77_baselines_final         logistic +smooth                   bAcc_sd          原 0.0586310005 新 0.0586310005 差 +0.0000
+  77_baselines_final         logistic +smooth                   vs_sage          原 -0.133426595 新 -0.135669438 差 -0.0022
+  77_baselines_final         logistic +smooth                   vs_lo            原 -0.168099524 新 -0.170669995 差 -0.0026
+  77_baselines_final         logistic +smooth                   vs_hi            原 -0.101650532 新 -0.103778527 差 -0.0021
+  77_baselines_final         logistic +smooth                   p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         logistic +smooth                   vs_pos           原 0/12 新 0/12
+  77_baselines_final         pca_knn raw                        bAcc_mean        原 0.3219737877 新 0.3219737877 差 +0.0000
+  77_baselines_final         pca_knn raw                        bAcc_sd          原 0.0327201444 新 0.0327201444 差 +0.0000
+  77_baselines_final         pca_knn raw                        vs_sage          原 -0.204698238 新 -0.206941082 差 -0.0022
+  77_baselines_final         pca_knn raw                        vs_lo            原 -0.242176978 新 -0.243387710 差 -0.0012
+  77_baselines_final         pca_knn raw                        vs_hi            原 -0.180568131 新 -0.183320298 差 -0.0028
+  77_baselines_final         pca_knn raw                        p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         pca_knn raw                        vs_pos           原 0/12 新 0/12
+  77_baselines_final         pca_knn +smooth                    bAcc_mean        原 0.3452556862 新 0.3452556862 差 +0.0000
+  77_baselines_final         pca_knn +smooth                    bAcc_sd          原 0.0665036806 新 0.0665036806 差 +0.0000
+  77_baselines_final         pca_knn +smooth                    vs_sage          原 -0.181416339 新 -0.183659183 差 -0.0022
+  77_baselines_final         pca_knn +smooth                    vs_lo            原 -0.222057848 新 -0.224107034 差 -0.0020
+  77_baselines_final         pca_knn +smooth                    vs_hi            原 -0.141421503 新 -0.143150523 差 -0.0017
+  77_baselines_final         pca_knn +smooth                    p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         pca_knn +smooth                    vs_pos           原 0/12 新 0/12
+  77_baselines_final         harmony_knn raw                    bAcc_mean        原 0.2830981010 新 0.2830981010 差 +0.0000
+  77_baselines_final         harmony_knn raw                    bAcc_sd          原 0.0512110147 新 0.0512110147 差 +0.0000
+  77_baselines_final         harmony_knn raw                    vs_sage          原 -0.243573925 新 -0.245816768 差 -0.0022
+  77_baselines_final         harmony_knn raw                    vs_lo            原 -0.311578420 新 -0.313919791 差 -0.0023
+  77_baselines_final         harmony_knn raw                    vs_hi            原 -0.177359466 新 -0.180552816 差 -0.0032
+  77_baselines_final         harmony_knn raw                    p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         harmony_knn raw                    vs_pos           原 0/12 新 0/12
+  77_baselines_final         harmony_knn +smooth                bAcc_mean        原 0.3067624510 新 0.3067624510 差 +0.0000
+  77_baselines_final         harmony_knn +smooth                bAcc_sd          原 0.1018683571 新 0.1018683571 差 +0.0000
+  77_baselines_final         harmony_knn +smooth                vs_sage          原 -0.219909575 新 -0.222152418 差 -0.0022
+  77_baselines_final         harmony_knn +smooth                vs_lo            原 -0.350559311 新 -0.352915163 差 -0.0024
+  77_baselines_final         harmony_knn +smooth                vs_hi            原 -0.121797261 新 -0.124847070 差 -0.0030
+  77_baselines_final         harmony_knn +smooth                p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         harmony_knn +smooth                vs_pos           原 0/12 新 0/12
+  77_baselines_final         stellar raw                        bAcc_mean        原 0.4293347768 新 0.4300816267 差 +0.0007
+  77_baselines_final         stellar raw                        bAcc_sd          原 0.0290268571 新 0.0278682708 差 -0.0012
+  77_baselines_final         stellar raw                        vs_sage          原 -0.097337249 新 -0.098833243 差 -0.0015
+  77_baselines_final         stellar raw                        vs_lo            原 -0.119511813 新 -0.122827707 差 -0.0033
+  77_baselines_final         stellar raw                        vs_hi            原 -0.074344512 新 -0.076823459 差 -0.0025
+  77_baselines_final         stellar raw                        p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         stellar raw                        vs_pos           原 0/12 新 0/12
+  77_baselines_final         stellar +smooth                    bAcc_mean        原 0.4295268082 新 0.4299410976 差 +0.0004
+  77_baselines_final         stellar +smooth                    bAcc_sd          原 0.0302220298 新 0.0293284003 差 -0.0009
+  77_baselines_final         stellar +smooth                    vs_sage          原 -0.097145218 新 -0.098973772 差 -0.0018
+  77_baselines_final         stellar +smooth                    vs_lo            原 -0.119514351 新 -0.122130120 差 -0.0026
+  77_baselines_final         stellar +smooth                    vs_hi            原 -0.071867081 新 -0.076210578 差 -0.0043
+  77_baselines_final         stellar +smooth                    p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         stellar +smooth                    vs_pos           原 0/12 新 0/12
+  77_baselines_final         scanvi raw                         bAcc_mean        原 0.4653888710 新 0.4653888710 差 +0.0000
+  77_baselines_final         scanvi raw                         bAcc_sd          原 0.0662435191 新 0.0662435191 差 +0.0000
+  77_baselines_final         scanvi raw                         vs_sage          原 -0.061283155 新 -0.063525998 差 -0.0022
+  77_baselines_final         scanvi raw                         vs_lo            原 -0.107374537 新 -0.111396892 差 -0.0040
+  77_baselines_final         scanvi raw                         vs_hi            原 -0.028285231 新 -0.029734494 差 -0.0014
+  77_baselines_final         scanvi raw                         p_vs             原 0.0004882812 新 0.0004882812 差 +0.0000
+  77_baselines_final         scanvi raw                         vs_pos           原 0/12 新 0/12
+  77_baselines_final         scanvi +smooth                     bAcc_mean        原 0.5714509193 新 0.5714509193 差 +0.0000
+  77_baselines_final         scanvi +smooth                     bAcc_sd          原 0.0865531249 新 0.0865531249 差 +0.0000
+  77_baselines_final         scanvi +smooth                     vs_sage          原 0.0447788930 新 0.0425360493 差 -0.0022
+  77_baselines_final         scanvi +smooth                     vs_lo            原 -0.013764649 新 -0.017302888 差 -0.0035
+  77_baselines_final         scanvi +smooth                     vs_hi            原 0.0849451531 新 0.0840254957 差 -0.0009
+  77_baselines_final         scanvi +smooth                     p_vs             原 0.0209960937 新 0.0209960937 差 +0.0000
+  77_baselines_final         scanvi +smooth                     vs_pos           原 9/12 新 9/12
+  77_baselines_final         expr_sage raw                      bAcc_mean        原 0.5266720262 新 0.5289148699 差 +0.0022
+  77_baselines_final         expr_sage raw                      bAcc_sd          原 0.0435592495 新 0.0424645616 差 -0.0011
+  77_baselines_final         expr_sage raw                      vs_sage          原 nan 新 nan
+  77_baselines_final         expr_sage raw                      vs_lo            原 nan 新 nan
+  77_baselines_final         expr_sage raw                      vs_hi            原 nan 新 nan
+  77_baselines_final         expr_sage raw                      p_vs             原 nan 新 nan
+  77_baselines_final         expr_sage raw                      vs_pos           原 nan 新 nan
+  77_baselines_final         expr_sage +smooth                  bAcc_mean        原 0.5267780135 新 0.5294604118 差 +0.0027
+  77_baselines_final         expr_sage +smooth                  bAcc_sd          原 0.0450291694 新 0.0439390949 差 -0.0011
+  77_baselines_final         expr_sage +smooth                  vs_sage          原 0.0001059873 新 0.0005455418 差 +0.0004
+  77_baselines_final         expr_sage +smooth                  vs_lo            原 -0.005475000 新 -0.003946737 差 +0.0015
+  77_baselines_final         expr_sage +smooth                  vs_hi            原 0.0045234924 新 0.0038749075 差 -0.0006
+  77_baselines_final         expr_sage +smooth                  p_vs             原 0.9096679687 新 0.5185546875 差 -0.3911
+  77_baselines_final         expr_sage +smooth                  vs_pos           原 6/12 新 8/12
+  75_significance (DLPFC)    C1 real − degree-preserving        mean_diff        原 0.1924573784 新 0.1931615733 差 +0.0007
+  75_significance (DLPFC)    C1 real − degree-preserving        ci95_lo          原 0.1451112129 新 0.1482829325 差 +0.0032
+  75_significance (DLPFC)    C1 real − degree-preserving        ci95_hi          原 0.2391480786 新 0.2364676201 差 -0.0027
+  75_significance (DLPFC)    C1 real − degree-preserving        n_positive       原           12 新           12 差 +0.0000
+  75_significance (DLPFC)    C1 real − degree-preserving        groups_positive  原 3/3 新 3/3
+  75_significance (DLPFC)    C1 real − degree-preserving        p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000
+  75_significance (DLPFC)    C2 real − fully random             mean_diff        原 0.2032002064 新 0.2026565712 差 -0.0005
+  75_significance (DLPFC)    C2 real − fully random             ci95_lo          原 0.1672698592 新 0.1668372631 差 -0.0004
+  75_significance (DLPFC)    C2 real − fully random             ci95_hi          原 0.2405800190 新 0.2440785820 差 +0.0035
+  75_significance (DLPFC)    C2 real − fully random             n_positive       原           12 新           12 差 +0.0000
+  75_significance (DLPFC)    C2 real − fully random             groups_positive  原 3/3 新 3/3
+  75_significance (DLPFC)    C2 real − fully random             p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000
+  75_significance (DLPFC)    C3 degree-preserving − random      mean_diff        原 0.0107428279 新 0.0094949978 差 -0.0012
+  75_significance (DLPFC)    C3 degree-preserving − random      ci95_lo          原 -0.001227171 新 -0.000740000 差 +0.0005
+  75_significance (DLPFC)    C3 degree-preserving − random      ci95_hi          原 0.0242446627 新 0.0226638914 差 -0.0016
+  75_significance (DLPFC)    C3 degree-preserving − random      n_positive       原           10 新            7 差 -3.0000
+  75_significance (DLPFC)    C3 degree-preserving − random      groups_positive  原 2/3 新 2/3
+  75_significance (DLPFC)    C3 degree-preserving − random      p_wilcoxon_holm  原  0.068359375 新 0.1279296875 差 +0.0596
+  75_significance (DLPFC)    C4 real − no graph                 mean_diff        原 0.1572601664 新 0.1564884129 差 -0.0008
+  75_significance (DLPFC)    C4 real − no graph                 ci95_lo          原 0.1307579162 新 0.1289791461 差 -0.0018
+  75_significance (DLPFC)    C4 real − no graph                 ci95_hi          原 0.1877878379 新 0.1875283321 差 -0.0003
+  75_significance (DLPFC)    C4 real − no graph                 n_positive       原           12 新           12 差 +0.0000
+  75_significance (DLPFC)    C4 real − no graph                 groups_positive  原 3/3 新 3/3
+  75_significance (DLPFC)    C4 real − no graph                 p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       mean_diff        原 -0.106965140 新 -0.106962219 差 +0.0000
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       ci95_lo          原 -0.163330881 新 -0.161042858 差 +0.0023
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       ci95_hi          原 -0.048698393 新 -0.048572671 差 +0.0001
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       n_positive       原            0 新            0 差 +0.0000
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       groups_positive  原 0/3 新 0/3
+  75_significance (DLPFC)    C5 mm-SAGE − expr-SAGE (UNI)       p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     mean_diff        原 0.1261006431 新 0.1261006431 差 +0.0000
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     ci95_lo          原 0.0883432009 新 0.0883432009 差 +0.0000
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     ci95_hi          原 0.1619218267 新 0.1619218267 差 +0.0000
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     n_positive       原           12 新           12 差 +0.0000
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     groups_positive  原 3/3 新 3/3
+  75_significance (DLPFC)    C6 aggregated − raw (logistic)     p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000
+  75_significance (DLPFC)    C7 de-indiv legit − real           mean_diff        原 0.0150892052 新 0.0119566747 差 -0.0031
+  75_significance (DLPFC)    C7 de-indiv legit − real           ci95_lo          原 -0.075258800 新 -0.084834324 差 -0.0096
+  75_significance (DLPFC)    C7 de-indiv legit − real           ci95_hi          原 0.1033412804 新 0.1018386726 差 -0.0015
+  75_significance (DLPFC)    C7 de-indiv legit − real           n_positive       原            8 新            7 差 -1.0000
+  75_significance (DLPFC)    C7 de-indiv legit − real           groups_positive  原 2/3 新 2/3
+  75_significance (DLPFC)    C7 de-indiv legit − real           p_wilcoxon_holm  原  0.423828125 新 0.6220703125 差 +0.1982
+  75_significance (DLPFC)    C8 de-indiv oracle − real          mean_diff        原 -0.075002951 新 -0.077079434 差 -0.0021
+  75_significance (DLPFC)    C8 de-indiv oracle − real          ci95_lo          原 -0.123613034 新 -0.123466700 差 +0.0001
+  75_significance (DLPFC)    C8 de-indiv oracle − real          ci95_hi          原 -0.036686901 新 -0.036927890 差 -0.0002
+  75_significance (DLPFC)    C8 de-indiv oracle − real          n_positive       原            0 新            0 差 +0.0000
+  75_significance (DLPFC)    C8 de-indiv oracle − real          groups_positive  原 0/3 新 0/3
+  75_significance (DLPFC)    C8 de-indiv oracle − real          p_wilcoxon_holm  原   0.00390625 新   0.00390625 差 +0.0000

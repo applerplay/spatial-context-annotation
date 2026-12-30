@@ -1,0 +1,8 @@
+task,config,metric_mean,metric_std
+reg_transMAE,expr,0.4794,0.3922
+reg_transMAE,uni,0.3058,0.0250
+reg_transMAE,expr+uni,0.4644,0.3562
+cls_bAcc,linear,0.4509,0.1779
+cls_bAcc,mm-mlp,0.4573,0.1804
+cls_bAcc,mm-sage-real,0.4631,0.1913
+cls_bAcc,mm-sage-shuf,0.4549,0.1964

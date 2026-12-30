@@ -1,0 +1,96 @@
+{
+ "G_swaps": [
+  "794↔1238 (G93A p70; 794: 2→5, 1238: 5→2)",
+  "792↔1248 (G93A p70; 792: 1→6, 1248: 6→1)"
+ ],
+ "G_inner": [
+  {
+   "fold": 0,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 4
+  },
+  {
+   "fold": 1,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 2
+  },
+  {
+   "fold": 2,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 1
+  },
+  {
+   "fold": 3,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 2
+  },
+  {
+   "fold": 4,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 2
+  },
+  {
+   "fold": 5,
+   "strata": "G93A p70;WT p70",
+   "n_free": 10,
+   "changed": 0
+  },
+  {
+   "fold": 6,
+   "strata": "G93A p70;WT p70",
+   "n_free": 10,
+   "changed": 2
+  },
+  {
+   "fold": 7,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 0
+  },
+  {
+   "fold": 8,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 3
+  },
+  {
+   "fold": 9,
+   "strata": "G93A p70;WT p70",
+   "n_free": 11,
+   "changed": 2
+  }
+ ],
+ "Q_resort_moved": 38,
+ "G_comparable": 599,
+ "G_changed": 18,
+ "missing_library": [
+  {
+   "sample_name": "L7CN68_D1",
+   "mouse": "1310",
+   "arr_id": "L7CN68_D1"
+  },
+  {
+   "sample_name": "L7CN68_E1",
+   "mouse": "1310",
+   "arr_id": "L7CN68_E1"
+  },
+  {
+   "sample_name": "L7CN68_E2",
+   "mouse": "1310",
+   "arr_id": "L7CN68_E2"
+  }
+ ],
+ "shared_slides": [
+  "CN51",
+  "CN52",
+  "CN53",
+  "CN56",
+  "L6CN51",
+  "L6CN59"
+ ]
+}

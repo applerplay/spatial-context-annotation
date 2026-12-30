@@ -1,0 +1,9 @@
+solution,fold,method,C,inner_primary
+refined,2,C_arr,2.0,0.5391337943150525
+refined,2,C_match,2.0,0.5384488797826575
+refined,2,D,10.0,0.5423453057928143
+refined,2,D_plus,0.5,0.5449222690061972
+initial,2,C_arr,2.0,0.5391215154725739
+initial,2,C_match,2.0,0.5384380743285896
+initial,2,D,10.0,0.5424028936098865
+initial,2,D_plus,0.5,0.5448989558694578

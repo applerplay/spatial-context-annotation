@@ -1,0 +1,4 @@
+quantity,raw_features,spatially_aggregated
+Neighborhood-consensus -> center label (bAcc),-,0.968
+"Class separability, linear probe (bAcc)",0.454,0.585
+"Cross-individual transfer, leave-one-individual-out (bAcc)",0.374,0.501

@@ -1,0 +1,6 @@
+5da9a17169ab7280f6e13d53ef6302080f5c9b63c461567e8b2f2f900c26102e  16_附录A_全盲队列读取与半盲结果.md
+10ce0a90f5bdbe4ee7981795075ff188ac83556c4857bfeaa60cd3105b88e16f  ../code/precheck/blind_loaders.py
+f0b3eea4fdc81eb9d83e6b584b6832b57b16893fca5ccc34b41ae5b585849c78  ../code/precheck/run_19_blind.sh
+ebead20b74b6d77c63c304c46c91bb8457dcb7334452da8b683ea5050292b47c  ../results/precheck_blind/heart_precheck.json
+b6c44409b1bf8394d58a92a7301a34a82d19c8858be8fa7511f4459cdb59e64f  ../results/precheck_blind/breast_precheck.json
+d151d3977491a7bb7a5bb23e322aa9e7e4e8deeb48982b81d0bc0dc5a1b58b8c  ../results/precheck_blind/wholebody_precheck.json

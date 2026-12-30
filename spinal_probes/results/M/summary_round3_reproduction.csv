@@ -1,0 +1,3 @@
+method,folds_same_C,n_folds,n_points_matched,n_points_total,n_points_pred_diff,max_abs_primary_diff,max_abs_secondary_diff,n_mice,reproduced
+C_arr,10,10,77654,77654,0,1.1102230246251565e-16,2.220446049250313e-16,67,True
+D,10,10,77654,77654,0,1.1102230246251565e-16,1.1102230246251565e-16,67,True

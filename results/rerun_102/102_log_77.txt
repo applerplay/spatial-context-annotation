@@ -1,0 +1,47 @@
+[102] {"script": "77_summarize_v8.py", "script_md5": "6ca266fecdad7d517286749238c3acd5", "dlpfc_common_md5": "7fc77eb714ac0bec3e43e6d419cec6ec", "wrapper_md5": "120764973866d6e7d4effd9476427cb3", "conda_env": "spatial_diff", "python": "3.10.12", "start": "2026-12-01 23:47:24", "rerun_dir": "/mnt/e/whole_body/outputs/rerun_102", "argv_env": {}, "torch": "2.4.0+cu121", "cuda": true, "gpu": "NVIDIA GeForce RTX 4090"}
+[102] 读取 /mnt/e/whole_body/outputs/rerun_102/76_label_transfer_persection.csv
+[102] 读取 /mnt/e/whole_body/outputs/rerun_102/76b_scanvi_persection.csv
+[102] 写入 /mnt/e/whole_body/outputs/rerun_102/77_baselines_final.csv (原路径 /mnt/e/whole_body/outputs/77_baselines_final.csv)
+======================================================================================================================
+A. 标签迁移总表 (DLPFC, leave-one-individual-out, 统计单位 = 切片 n=12; 参照 = expr-SAGE raw)
+======================================================================================================================
+method      variant            bAcc    边界<.5     核心 |              Δsmooth [95%CI] p |       vs expr-SAGE [95%CI]       p  Holm p     正向 |    边界 vs SAGE       p
+logistic    raw         0.373±0.050    0.238  0.609 |                                |     -0.156 [-0.188,-0.127]  0.0005  0.0049   0/12 |        -0.121  0.0005
+logistic    +smooth     0.393±0.059    0.250  0.673 |  +0.020 [+0.011,+0.030] 0.0024 |     -0.136 [-0.171,-0.104]  0.0005  0.0049   0/12 |        -0.108  0.0010
+pca_knn     raw         0.322±0.033    0.227  0.577 |                                |     -0.207 [-0.243,-0.183]  0.0005  0.0049   0/12 |        -0.131  0.0005
+pca_knn     +smooth     0.345±0.067    0.212  0.630 |  +0.023 [-0.012,+0.055] 0.0771 |     -0.184 [-0.224,-0.143]  0.0005  0.0049   0/12 |        -0.146  0.0005
+harmony_knn raw         0.283±0.051    0.202  0.490 |                                |     -0.246 [-0.314,-0.181]  0.0005  0.0049   0/12 |        -0.156  0.0005
+harmony_knn +smooth     0.307±0.102    0.226  0.521 |  +0.024 [-0.039,+0.068] 0.1294 |     -0.222 [-0.353,-0.125]  0.0005  0.0049   0/12 |        -0.133  0.0005
+stellar     raw         0.430±0.028    0.273  0.699 |                                |     -0.099 [-0.123,-0.077]  0.0005  0.0049   0/12 |        -0.085  0.0005
+stellar     +smooth     0.430±0.029    0.272  0.705 |  -0.000 [-0.004,+0.004] 0.9097 |     -0.099 [-0.122,-0.076]  0.0005  0.0049   0/12 |        -0.086  0.0010
+scanvi      raw         0.465±0.066    0.372  0.527 |                                |     -0.064 [-0.111,-0.030]  0.0005  0.0049   0/12 |        +0.014  0.4648
+scanvi      +smooth     0.571±0.087    0.400  0.708 |  +0.106 [+0.087,+0.126] 0.0005 |     +0.043 [-0.017,+0.084]  0.0210  0.0210   9/12 |        +0.042  0.3804
+expr_sage   raw         0.529±0.042    0.358  0.733 |                                |                       (参照)                        |                      
+expr_sage   +smooth     0.529±0.044    0.344  0.748 |  +0.001 [-0.004,+0.004] 0.5186 |     +0.001 [-0.004,+0.004]  0.5186           8/12 |        -0.014  0.1230
+
+  scANVI+smooth vs expr-SAGE+smooth: Δ=+0.042, Wilcoxon p=0.0342
+  scANVI+smooth vs expr-SAGE raw: 个体方向 2/3; 边界<.5 基于 12 张切片
+
+==========================================================================================
+B. 切片级 一致性→增益 稳健性
+==========================================================================================
+[102] 读取 /mnt/e/whole_body/outputs/rerun_102/75_consistency_vs_gain.csv
+[102] 读取 /mnt/e/whole_body/outputs/rerun_102/75_dlpfc_persection.csv
+  [DLPFC gain = real − fully random (75 原设定)] 全部 n=23: ρ=+0.82, 置换 p=0.00000 (20000 次置换, 0 次超过时即 p<5e-5)
+      DLPFC  内部 n=12: ρ=+0.20, 置换 p=0.5439
+      Heart  内部 n=7: ρ=+0.07, 置换 p=0.9066
+      去掉 DLPFC      n=11: ρ=+0.48, 置换 p=0.14220
+      去掉 Heart      n=16: ρ=+0.63, 置换 p=0.01175
+      去掉 Whole-body n=19: ρ=+0.75, 置换 p=0.00035
+  [DLPFC gain = real − degree-preserving] 全部 n=23: ρ=+0.79, 置换 p=0.00000 (20000 次置换, 0 次超过时即 p<5e-5)
+      DLPFC  内部 n=12: ρ=-0.01, 置换 p=0.9756
+      Heart  内部 n=7: ρ=+0.07, 置换 p=0.9066
+      去掉 DLPFC      n=11: ρ=+0.48, 置换 p=0.14220
+      去掉 Heart      n=16: ρ=+0.53, 置换 p=0.03565
+      去掉 Whole-body n=19: ρ=+0.70, 置换 p=0.00165
+
+  心脏逐切片 (一致性, 增益):  Visium_RZ_P11 0.33 +0.047; Visium_IZ_BZ_P2 0.49 -0.012; Visium_IZ_P16 0.61 -0.032; Visium_control_P7 0.61 -0.052; Visium_control_P8 0.67 +0.005; Visium_FZ_P18 0.79 -0.005; Visium_control_P17 0.80 +0.012
+[102] 写入 /mnt/e/whole_body/outputs/rerun_102/77_consistency_variants.csv (原路径 /mnt/e/whole_body/outputs/77_consistency_variants.csv)
+
+[已存] 77_baselines_final.csv / 77_consistency_variants.csv
+[102] 完成 77_summarize_v8.py: 0.6 分钟; 结果在 /mnt/e/whole_body/outputs/rerun_102

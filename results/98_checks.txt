@@ -1,0 +1,27 @@
+完整性: 95 原协议 36 行 / 训练折内 48 行 (键唯一、网格完整); 96 42 行 (7 片 × 2 图 × 3 种子); 97 单位 {'Breast': 6, 'DLPFC': 12, 'Heart': 7, 'Spinal cord': 67, 'Whole-body': 4}; 脊髓 345 个阵列样本, 77,654 点
+  91_fm_embeddings_NicheformerV2_meta.json: smoke = False, gene_map = v2, n_genes_used = 153
+  91_fm_embeddings_NicheformerV2Tok_meta.json: smoke = False, gene_map = v2, n_genes_used = 153
+
+A. 脊髓正式检验列 (n = 67 只小鼠)
+  [S13] real − strictly degree-preserving          Δ = +0.1739 (62/67)  p = 2.2e-12  Holm p = 4.61e-12
+  [S13] real − logistic regression                 Δ = +0.1936 (63/67)  p = 2.3e-12  Holm p = 4.61e-12
+  [S13] real − MLP                                 Δ = +0.1585 (65/67)  p = 1.54e-12  Holm p = 4.61e-12
+  [S15] GCN: real − strictly degree-preserving     Δ = +0.1035 (63/67)  p = 8.27e-12  Holm p = 8.27e-12
+  [S15] GAT: real − strictly degree-preserving     Δ = +0.1419 (63/67)  p = 2.3e-12  Holm p = 4.6e-12
+
+B. 23 张切片: DLPFC 增益改用 真图 − 严格保度
+  23 sections, same-label neighbor fraction  main (DLPFC real − fully random)           ρ = +0.7945  置换 p = 0.0001  n = 23
+  within DLPFC (12 sections)                 main (DLPFC real − fully random)           ρ = +0.1748  置换 p = 0.5869  n = 12
+  23 sections, same-label neighbor fraction  DLPFC real − strictly degree-preserving    ρ = +0.7846  置换 p = 0.0001  n = 23
+  within DLPFC (12 sections)                 DLPFC real − strictly degree-preserving    ρ = +0.2587  置换 p = 0.4172  n = 12
+
+D. 随机置换 p 值 (b + 1) / (N + 1), N = 20,000 (仅列出主要行)
+  A: first three tissues (sections)        homophily                                      ρ = +0.7945  b =     1  p = 0.00005 → 0.00010
+  A: first three tissues (sections)        adjusted                                       ρ = +0.8152  b =     0  p = 0.00000 → 0.00005
+  A: first three tissues (sections)        LI                                             ρ = +0.5326  b =   183  p = 0.00915 → 0.00920
+  A: first three tissues (sections)        consistency75                                  ρ = +0.7945  b =     1  p = 0.00005 → 0.00010
+  B: five tissues (units)                  homophily                                      ρ = -0.1569  b =  2602  p = 0.13010 → 0.13014
+  B: five tissues (units)                  adjusted                                       ρ = +0.0069  b = 18880  p = 0.94400 → 0.94400
+  B: five tissues (units)                  LI                                             ρ = +0.1507  b =  2925  p = 0.14625 → 0.14629
+  23 sections, same-label neighbor fractio homophily (main (DLPFC real − fully random))   ρ = +0.7945  b =     1  p = 0.00005 → 0.00010
+  23 sections, same-label neighbor fractio homophily (DLPFC real − strictly degree-preser ρ = +0.7846  b =     1  p = 0.00005 → 0.00010

@@ -1,0 +1,13 @@
+variant,subset,n,rho,p_perm
+DLPFC gain = real − fully random (75 原设定),all,23,0.8142292490118577,0.0
+DLPFC gain = real − fully random (75 原设定),DLPFC,12,0.15384615384615385,0.636
+DLPFC gain = real − fully random (75 原设定),Heart,7,0.07142857142857144,0.90665
+DLPFC gain = real − fully random (75 原设定),without DLPFC,11,0.48181818181818187,0.1422
+DLPFC gain = real − fully random (75 原设定),without Heart,16,0.6058823529411764,0.0159
+DLPFC gain = real − fully random (75 原设定),without Whole-body,19,0.7421052631578948,0.0005
+DLPFC gain = real − degree-preserving,all,23,0.8043478260869565,0.0
+DLPFC gain = real − degree-preserving,DLPFC,12,0.09090909090909093,0.7825
+DLPFC gain = real − degree-preserving,Heart,7,0.07142857142857144,0.90665
+DLPFC gain = real − degree-preserving,without DLPFC,11,0.48181818181818187,0.1422
+DLPFC gain = real − degree-preserving,without Heart,16,0.5764705882352941,0.02235
+DLPFC gain = real − degree-preserving,without Whole-body,19,0.7263157894736841,0.0009

@@ -1,0 +1,384 @@
+check,ok,detail
+section 数 = 345,True,345
+鼠数 = 67,True,67
+section 唯一,True,
+质控表折号 = 第三轮 fold_assignment,True,
+Moran 两指标无缺失,True,
+"评分点 = 77,654 (点文件)",True,77654
+"评分点键 (section,x,y) 唯一",True,0
+逐 section 评分点数 = 质控表 n_scored,True,
+点文件的鼠 = 质控表的鼠,True,
+点文件类别数 = 11,True,"['Cent_Can', 'Dors_Edge', 'Dors_Horn', 'Dors_Med_White', 'Lat_Edge', 'Med_Grey', 'Med_Lat_White', 'Vent_Edge', 'Vent_Horn', 'Vent_Lat_White', 'Vent_Med_White']"
+M 原内层 fold0: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold0: 测试鼠记录一致,True,
+M 原内层 fold0: 训练 = 外训练 − 验证,True,
+M 原内层 fold1: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold1: 测试鼠记录一致,True,
+M 原内层 fold1: 训练 = 外训练 − 验证,True,
+M 原内层 fold2: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold2: 测试鼠记录一致,True,
+M 原内层 fold2: 训练 = 外训练 − 验证,True,
+M 原内层 fold3: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold3: 测试鼠记录一致,True,
+M 原内层 fold3: 训练 = 外训练 − 验证,True,
+M 原内层 fold4: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold4: 测试鼠记录一致,True,
+M 原内层 fold4: 训练 = 外训练 − 验证,True,
+M 原内层 fold5: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold5: 测试鼠记录一致,True,
+M 原内层 fold5: 训练 = 外训练 − 验证,True,
+M 原内层 fold6: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold6: 测试鼠记录一致,True,
+M 原内层 fold6: 训练 = 外训练 − 验证,True,
+M 原内层 fold7: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold7: 测试鼠记录一致,True,
+M 原内层 fold7: 训练 = 外训练 − 验证,True,
+M 原内层 fold8: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold8: 测试鼠记录一致,True,
+M 原内层 fold8: 训练 = 外训练 − 验证,True,
+M 原内层 fold9: 3 组互斥且并集 = 训练鼠,True,
+M 原内层 fold9: 测试鼠记录一致,True,
+M 原内层 fold9: 训练 = 外训练 − 验证,True,
+元数据覆盖全部 345 section,True,345
+M: section 无重复,True,
+M: 每只鼠有折号且唯一,True,
+M: 评分点键无重复,True,
+M: 评分点数 = section 评分点之和,True,"(77654, 77654)"
+M fold0: 内层覆盖全部训练鼠且仅一次,True,
+M fold0 inner0: 内层训练集含 11 类,True,11
+M fold0 inner0: 验证组非空,True,20
+M fold0 inner1: 内层训练集含 11 类,True,11
+M fold0 inner1: 验证组非空,True,20
+M fold0 inner2: 内层训练集含 11 类,True,11
+M fold0 inner2: 验证组非空,True,20
+M fold0: 外层训练集含 11 类,True,11
+M fold0: 测试鼠非空,True,7
+M fold1: 内层覆盖全部训练鼠且仅一次,True,
+M fold1 inner0: 内层训练集含 11 类,True,11
+M fold1 inner0: 验证组非空,True,20
+M fold1 inner1: 内层训练集含 11 类,True,11
+M fold1 inner1: 验证组非空,True,20
+M fold1 inner2: 内层训练集含 11 类,True,11
+M fold1 inner2: 验证组非空,True,20
+M fold1: 外层训练集含 11 类,True,11
+M fold1: 测试鼠非空,True,7
+M fold2: 内层覆盖全部训练鼠且仅一次,True,
+M fold2 inner0: 内层训练集含 11 类,True,11
+M fold2 inner0: 验证组非空,True,20
+M fold2 inner1: 内层训练集含 11 类,True,11
+M fold2 inner1: 验证组非空,True,20
+M fold2 inner2: 内层训练集含 11 类,True,11
+M fold2 inner2: 验证组非空,True,20
+M fold2: 外层训练集含 11 类,True,11
+M fold2: 测试鼠非空,True,7
+M fold3: 内层覆盖全部训练鼠且仅一次,True,
+M fold3 inner0: 内层训练集含 11 类,True,11
+M fold3 inner0: 验证组非空,True,20
+M fold3 inner1: 内层训练集含 11 类,True,11
+M fold3 inner1: 验证组非空,True,20
+M fold3 inner2: 内层训练集含 11 类,True,11
+M fold3 inner2: 验证组非空,True,20
+M fold3: 外层训练集含 11 类,True,11
+M fold3: 测试鼠非空,True,7
+M fold4: 内层覆盖全部训练鼠且仅一次,True,
+M fold4 inner0: 内层训练集含 11 类,True,11
+M fold4 inner0: 验证组非空,True,20
+M fold4 inner1: 内层训练集含 11 类,True,11
+M fold4 inner1: 验证组非空,True,20
+M fold4 inner2: 内层训练集含 11 类,True,11
+M fold4 inner2: 验证组非空,True,20
+M fold4: 外层训练集含 11 类,True,11
+M fold4: 测试鼠非空,True,7
+M fold5: 内层覆盖全部训练鼠且仅一次,True,
+M fold5 inner0: 内层训练集含 11 类,True,11
+M fold5 inner0: 验证组非空,True,20
+M fold5 inner1: 内层训练集含 11 类,True,11
+M fold5 inner1: 验证组非空,True,20
+M fold5 inner2: 内层训练集含 11 类,True,11
+M fold5 inner2: 验证组非空,True,20
+M fold5: 外层训练集含 11 类,True,11
+M fold5: 测试鼠非空,True,7
+M fold6: 内层覆盖全部训练鼠且仅一次,True,
+M fold6 inner0: 内层训练集含 11 类,True,11
+M fold6 inner0: 验证组非空,True,20
+M fold6 inner1: 内层训练集含 11 类,True,11
+M fold6 inner1: 验证组非空,True,20
+M fold6 inner2: 内层训练集含 11 类,True,11
+M fold6 inner2: 验证组非空,True,20
+M fold6: 外层训练集含 11 类,True,11
+M fold6: 测试鼠非空,True,7
+M fold7: 内层覆盖全部训练鼠且仅一次,True,
+M fold7 inner0: 内层训练集含 11 类,True,11
+M fold7 inner0: 验证组非空,True,21
+M fold7 inner1: 内层训练集含 11 类,True,11
+M fold7 inner1: 验证组非空,True,20
+M fold7 inner2: 内层训练集含 11 类,True,11
+M fold7 inner2: 验证组非空,True,20
+M fold7: 外层训练集含 11 类,True,11
+M fold7: 测试鼠非空,True,6
+M fold8: 内层覆盖全部训练鼠且仅一次,True,
+M fold8 inner0: 内层训练集含 11 类,True,11
+M fold8 inner0: 验证组非空,True,21
+M fold8 inner1: 内层训练集含 11 类,True,11
+M fold8 inner1: 验证组非空,True,20
+M fold8 inner2: 内层训练集含 11 类,True,11
+M fold8 inner2: 验证组非空,True,20
+M fold8: 外层训练集含 11 类,True,11
+M fold8: 测试鼠非空,True,6
+M fold9: 内层覆盖全部训练鼠且仅一次,True,
+M fold9 inner0: 内层训练集含 11 类,True,11
+M fold9 inner0: 验证组非空,True,21
+M fold9 inner1: 内层训练集含 11 类,True,11
+M fold9 inner1: 验证组非空,True,20
+M fold9 inner2: 内层训练集含 11 类,True,11
+M fold9 inner2: 验证组非空,True,20
+M fold9: 外层训练集含 11 类,True,11
+M fold9: 测试鼠非空,True,6
+Q: section 无重复,True,
+Q: 每只鼠有折号且唯一,True,
+Q: 评分点键无重复,True,
+Q: 评分点数 = section 评分点之和,True,"(70339, 70339)"
+Q fold0: 内层覆盖全部训练鼠且仅一次,True,
+Q fold0 inner0: 内层训练集含 11 类,True,11
+Q fold0 inner0: 验证组非空,True,18
+Q fold0 inner1: 内层训练集含 11 类,True,11
+Q fold0 inner1: 验证组非空,True,17
+Q fold0 inner2: 内层训练集含 11 类,True,11
+Q fold0 inner2: 验证组非空,True,19
+Q fold0: 外层训练集含 11 类,True,11
+Q fold0: 测试鼠非空,True,7
+Q fold1: 内层覆盖全部训练鼠且仅一次,True,
+Q fold1 inner0: 内层训练集含 11 类,True,11
+Q fold1 inner0: 验证组非空,True,19
+Q fold1 inner1: 内层训练集含 11 类,True,11
+Q fold1 inner1: 验证组非空,True,19
+Q fold1 inner2: 内层训练集含 11 类,True,11
+Q fold1 inner2: 验证组非空,True,17
+Q fold1: 外层训练集含 11 类,True,11
+Q fold1: 测试鼠非空,True,6
+Q fold2: 内层覆盖全部训练鼠且仅一次,True,
+Q fold2 inner0: 内层训练集含 11 类,True,11
+Q fold2 inner0: 验证组非空,True,20
+Q fold2 inner1: 内层训练集含 11 类,True,11
+Q fold2 inner1: 验证组非空,True,15
+Q fold2 inner2: 内层训练集含 11 类,True,11
+Q fold2 inner2: 验证组非空,True,20
+Q fold2: 外层训练集含 11 类,True,11
+Q fold2: 测试鼠非空,True,6
+Q fold3: 内层覆盖全部训练鼠且仅一次,True,
+Q fold3 inner0: 内层训练集含 11 类,True,11
+Q fold3 inner0: 验证组非空,True,18
+Q fold3 inner1: 内层训练集含 11 类,True,11
+Q fold3 inner1: 验证组非空,True,20
+Q fold3 inner2: 内层训练集含 11 类,True,11
+Q fold3 inner2: 验证组非空,True,17
+Q fold3: 外层训练集含 11 类,True,11
+Q fold3: 测试鼠非空,True,6
+Q fold4: 内层覆盖全部训练鼠且仅一次,True,
+Q fold4 inner0: 内层训练集含 11 类,True,11
+Q fold4 inner0: 验证组非空,True,19
+Q fold4 inner1: 内层训练集含 11 类,True,11
+Q fold4 inner1: 验证组非空,True,18
+Q fold4 inner2: 内层训练集含 11 类,True,11
+Q fold4 inner2: 验证组非空,True,18
+Q fold4: 外层训练集含 11 类,True,11
+Q fold4: 测试鼠非空,True,6
+Q fold5: 内层覆盖全部训练鼠且仅一次,True,
+Q fold5 inner0: 内层训练集含 11 类,True,11
+Q fold5 inner0: 验证组非空,True,16
+Q fold5 inner1: 内层训练集含 11 类,True,11
+Q fold5 inner1: 验证组非空,True,19
+Q fold5 inner2: 内层训练集含 11 类,True,11
+Q fold5 inner2: 验证组非空,True,19
+Q fold5: 外层训练集含 11 类,True,11
+Q fold5: 测试鼠非空,True,7
+Q fold6: 内层覆盖全部训练鼠且仅一次,True,
+Q fold6 inner0: 内层训练集含 11 类,True,11
+Q fold6 inner0: 验证组非空,True,18
+Q fold6 inner1: 内层训练集含 11 类,True,11
+Q fold6 inner1: 验证组非空,True,18
+Q fold6 inner2: 内层训练集含 11 类,True,11
+Q fold6 inner2: 验证组非空,True,19
+Q fold6: 外层训练集含 11 类,True,11
+Q fold6: 测试鼠非空,True,6
+Q fold7: 内层覆盖全部训练鼠且仅一次,True,
+Q fold7 inner0: 内层训练集含 11 类,True,11
+Q fold7 inner0: 验证组非空,True,20
+Q fold7 inner1: 内层训练集含 11 类,True,11
+Q fold7 inner1: 验证组非空,True,17
+Q fold7 inner2: 内层训练集含 11 类,True,11
+Q fold7 inner2: 验证组非空,True,19
+Q fold7: 外层训练集含 11 类,True,11
+Q fold7: 测试鼠非空,True,5
+Q fold8: 内层覆盖全部训练鼠且仅一次,True,
+Q fold8 inner0: 内层训练集含 11 类,True,11
+Q fold8 inner0: 验证组非空,True,19
+Q fold8 inner1: 内层训练集含 11 类,True,11
+Q fold8 inner1: 验证组非空,True,19
+Q fold8 inner2: 内层训练集含 11 类,True,11
+Q fold8 inner2: 验证组非空,True,17
+Q fold8: 外层训练集含 11 类,True,11
+Q fold8: 测试鼠非空,True,6
+Q fold9: 内层覆盖全部训练鼠且仅一次,True,
+Q fold9 inner0: 内层训练集含 11 类,True,11
+Q fold9 inner0: 验证组非空,True,18
+Q fold9 inner1: 内层训练集含 11 类,True,11
+Q fold9 inner1: 验证组非空,True,17
+Q fold9 inner2: 内层训练集含 11 类,True,11
+Q fold9 inner2: 验证组非空,True,20
+Q fold9: 外层训练集含 11 类,True,11
+Q fold9: 测试鼠非空,True,6
+G: section 无重复,True,
+G: 每只鼠有折号且唯一,True,
+G: 评分点键无重复,True,
+G: 评分点数 = section 评分点之和,True,"(77654, 77654)"
+G fold0: 内层覆盖全部训练鼠且仅一次,True,
+G fold0 inner0: 内层训练集含 11 类,True,11
+G fold0 inner0: 验证组非空,True,20
+G fold0 inner1: 内层训练集含 11 类,True,11
+G fold0 inner1: 验证组非空,True,20
+G fold0 inner2: 内层训练集含 11 类,True,11
+G fold0 inner2: 验证组非空,True,20
+G fold0: 外层训练集含 11 类,True,11
+G fold0: 测试鼠非空,True,7
+G fold0: 组 765/794 外层不跨界,True,
+G fold0: 组 765/794 内层同组,True,
+G fold0: 组 766/792 外层不跨界,True,
+G fold0: 组 766/792 内层同组,True,
+G fold0: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold1: 内层覆盖全部训练鼠且仅一次,True,
+G fold1 inner0: 内层训练集含 11 类,True,11
+G fold1 inner0: 验证组非空,True,20
+G fold1 inner1: 内层训练集含 11 类,True,11
+G fold1 inner1: 验证组非空,True,20
+G fold1 inner2: 内层训练集含 11 类,True,11
+G fold1 inner2: 验证组非空,True,20
+G fold1: 外层训练集含 11 类,True,11
+G fold1: 测试鼠非空,True,7
+G fold1: 组 765/794 外层不跨界,True,
+G fold1: 组 765/794 内层同组,True,
+G fold1: 组 766/792 外层不跨界,True,
+G fold1: 组 766/792 内层同组,True,
+G fold1: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold2: 内层覆盖全部训练鼠且仅一次,True,
+G fold2 inner0: 内层训练集含 11 类,True,11
+G fold2 inner0: 验证组非空,True,20
+G fold2 inner1: 内层训练集含 11 类,True,11
+G fold2 inner1: 验证组非空,True,20
+G fold2 inner2: 内层训练集含 11 类,True,11
+G fold2 inner2: 验证组非空,True,20
+G fold2: 外层训练集含 11 类,True,11
+G fold2: 测试鼠非空,True,7
+G fold2: 组 765/794 外层不跨界,True,
+G fold2: 组 765/794 内层同组,True,
+G fold2: 组 766/792 外层不跨界,True,
+G fold2: 组 766/792 内层同组,True,
+G fold2: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold3: 内层覆盖全部训练鼠且仅一次,True,
+G fold3 inner0: 内层训练集含 11 类,True,11
+G fold3 inner0: 验证组非空,True,20
+G fold3 inner1: 内层训练集含 11 类,True,11
+G fold3 inner1: 验证组非空,True,20
+G fold3 inner2: 内层训练集含 11 类,True,11
+G fold3 inner2: 验证组非空,True,20
+G fold3: 外层训练集含 11 类,True,11
+G fold3: 测试鼠非空,True,7
+G fold3: 组 765/794 外层不跨界,True,
+G fold3: 组 765/794 内层同组,True,
+G fold3: 组 766/792 外层不跨界,True,
+G fold3: 组 766/792 内层同组,True,
+G fold3: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold4: 内层覆盖全部训练鼠且仅一次,True,
+G fold4 inner0: 内层训练集含 11 类,True,11
+G fold4 inner0: 验证组非空,True,20
+G fold4 inner1: 内层训练集含 11 类,True,11
+G fold4 inner1: 验证组非空,True,20
+G fold4 inner2: 内层训练集含 11 类,True,11
+G fold4 inner2: 验证组非空,True,20
+G fold4: 外层训练集含 11 类,True,11
+G fold4: 测试鼠非空,True,7
+G fold4: 组 765/794 外层不跨界,True,
+G fold4: 组 765/794 内层同组,True,
+G fold4: 组 766/792 外层不跨界,True,
+G fold4: 组 766/792 内层同组,True,
+G fold4: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold5: 内层覆盖全部训练鼠且仅一次,True,
+G fold5 inner0: 内层训练集含 11 类,True,11
+G fold5 inner0: 验证组非空,True,20
+G fold5 inner1: 内层训练集含 11 类,True,11
+G fold5 inner1: 验证组非空,True,20
+G fold5 inner2: 内层训练集含 11 类,True,11
+G fold5 inner2: 验证组非空,True,20
+G fold5: 外层训练集含 11 类,True,11
+G fold5: 测试鼠非空,True,7
+G fold5: 组 765/794 外层不跨界,True,
+G fold5: 组 766/792 外层不跨界,True,
+G fold5: 组 766/792 内层同组,True,
+G fold5: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold6: 内层覆盖全部训练鼠且仅一次,True,
+G fold6 inner0: 内层训练集含 11 类,True,11
+G fold6 inner0: 验证组非空,True,20
+G fold6 inner1: 内层训练集含 11 类,True,11
+G fold6 inner1: 验证组非空,True,20
+G fold6 inner2: 内层训练集含 11 类,True,11
+G fold6 inner2: 验证组非空,True,20
+G fold6: 外层训练集含 11 类,True,11
+G fold6: 测试鼠非空,True,7
+G fold6: 组 765/794 外层不跨界,True,
+G fold6: 组 765/794 内层同组,True,
+G fold6: 组 766/792 外层不跨界,True,
+G fold6: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold7: 内层覆盖全部训练鼠且仅一次,True,
+G fold7 inner0: 内层训练集含 11 类,True,11
+G fold7 inner0: 验证组非空,True,21
+G fold7 inner1: 内层训练集含 11 类,True,11
+G fold7 inner1: 验证组非空,True,20
+G fold7 inner2: 内层训练集含 11 类,True,11
+G fold7 inner2: 验证组非空,True,20
+G fold7: 外层训练集含 11 类,True,11
+G fold7: 测试鼠非空,True,6
+G fold7: 组 765/794 外层不跨界,True,
+G fold7: 组 765/794 内层同组,True,
+G fold7: 组 766/792 外层不跨界,True,
+G fold7: 组 766/792 内层同组,True,
+G fold7: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold8: 内层覆盖全部训练鼠且仅一次,True,
+G fold8 inner0: 内层训练集含 11 类,True,11
+G fold8 inner0: 验证组非空,True,21
+G fold8 inner1: 内层训练集含 11 类,True,11
+G fold8 inner1: 验证组非空,True,20
+G fold8 inner2: 内层训练集含 11 类,True,11
+G fold8 inner2: 验证组非空,True,20
+G fold8: 外层训练集含 11 类,True,11
+G fold8: 测试鼠非空,True,6
+G fold8: 组 765/794 外层不跨界,True,
+G fold8: 组 765/794 内层同组,True,
+G fold8: 组 766/792 外层不跨界,True,
+G fold8: 组 766/792 内层同组,True,
+G fold8: 外层测试鼠基因型×年龄构成与 M 相同,True,
+G fold9: 内层覆盖全部训练鼠且仅一次,True,
+G fold9 inner0: 内层训练集含 11 类,True,11
+G fold9 inner0: 验证组非空,True,21
+G fold9 inner1: 内层训练集含 11 类,True,11
+G fold9 inner1: 验证组非空,True,20
+G fold9 inner2: 内层训练集含 11 类,True,11
+G fold9 inner2: 验证组非空,True,20
+G fold9: 外层训练集含 11 类,True,11
+G fold9: 测试鼠非空,True,6
+G fold9: 组 765/794 外层不跨界,True,
+G fold9: 组 765/794 内层同组,True,
+G fold9: 组 766/792 外层不跨界,True,
+G fold9: 组 766/792 内层同组,True,
+G fold9: 外层测试鼠基因型×年龄构成与 M 相同,True,
+对照 12A: M 鼠/section/建图点/评分点,True,"12A=(67, 345, 84139, 77654); 本次=(67, 345, 84139, 77654)"
+对照 12A: Q 鼠/section/建图点/评分点,True,"12A=(61, 315, 76228, 70339); 本次=(61, 315, 76228, 70339)"
+对照 12A: G 鼠/section/建图点/评分点,True,"12A=(67, 345, 84139, 77654); 本次=(67, 345, 84139, 77654)"
+对照 12A: Q 标记 section / 评分点,True,"12A=(30, 7315); 本次=(30, 7315)"
+对照 12A: G 组数 / 多鼠组,True,"12A=(65, '765/794;766/792'); 本次=(65, '765/794;766/792')"
+对照 12A: G 外层互换,True,12A=794↔1238;792↔1248; 本次=794↔1238;792↔1248
+对照 12A: G 可比外训练位置 / 内层改变,True,"12A=(599, 18); 本次=(599, 18)"
+对照 12A: 去掉原 fold 0 后鼠数 M/Q/G,True,"12A=(60, 54, 60); 本次=(60, 54, 60)"
+对照 12A: 按现有代码重排 Q 换折鼠数,True,12A=38; 本次=38
+对照 12A: 元数据 Slide / 捕获区 / 非空文库 ID (全部 348 样本),True,"(85, 334, 331)"
+对照 12A: 文库 ID 缺失记录 = 1310 的 L7CN68_D1/E1/E2,True,"L7CN68_D1(1310, 入组=True);L7CN68_E1(1310, 入组=True);L7CN68_E2(1310, 入组=True)"
+对照 12A: 共片 Slide 数 / 其上 section 数 / 4 鼠全部 section 数,True,"(6, 23, 25)"

@@ -1,0 +1,2 @@
+n,mean_diff,sd_diff,cohen_dz,n_positive,p_wilcoxon,p_signflip,p_ttest,ci95_lo,ci95_hi,dataset,comparison,unit,real_mean,rand_mean
+7,-0.010443416754732803,0.03223963267758338,-0.32393100936271646,3,0.578125,0.46875,0.42432538805359243,-0.034202590161187124,0.010253513124566118,Heart,real − fully random training graph (real test graph),"section (n=7, 1 per patient)",0.34180527750058726,0.35224869425532007

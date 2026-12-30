@@ -1,0 +1,3 @@
+method,class,bAcc_mean,bAcc_std,bnd_acc_mean,bnd_acc_std
+SpaGCN,unsupervised,0.5314,0.0516,0.3905,0.0652
+SpaGCN+H&E,unsupervised,0.4847,0.0672,0.3734,0.0551

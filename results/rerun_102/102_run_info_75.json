@@ -1,0 +1,16 @@
+{
+ "script": "75_significance.py",
+ "script_md5": "6053588c345326f6170f22b51c1dd951",
+ "dlpfc_common_md5": "7fc77eb714ac0bec3e43e6d419cec6ec",
+ "wrapper_md5": "120764973866d6e7d4effd9476427cb3",
+ "conda_env": "spatial_diff",
+ "python": "3.10.12",
+ "start": "2026-12-01 23:44:16",
+ "rerun_dir": "/mnt/e/whole_body/outputs/rerun_102",
+ "argv_env": {},
+ "torch": "2.4.0+cu121",
+ "cuda": true,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "end": "2026-12-01 23:47:24",
+ "minutes": 3.1
+}

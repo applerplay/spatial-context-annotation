@@ -1,0 +1,34 @@
+analysis,subset,statistic,rho,p_perm,n,p_asymptotic
+A: first three tissues (sections),all,homophily,0.7944664031620554,5e-05,23,
+A: first three tissues (sections),within DLPFC,homophily,0.17482517482517487,0.58695,12,
+A: first three tissues (sections),within Heart,homophily,-0.5714285714285715,0.2017,7,
+A: first three tissues (sections),without DLPFC,homophily,0.5181818181818182,0.11045,11,
+A: first three tissues (sections),without Heart,homophily,0.5176470588235293,0.04215,16,
+A: first three tissues (sections),without Whole-body,homophily,0.7157894736842104,0.0008,19,
+A: first three tissues (sections),all,adjusted,0.8152173913043478,0.0,23,
+A: first three tissues (sections),within DLPFC,adjusted,0.07692307692307693,0.8148,12,
+A: first three tissues (sections),within Heart,adjusted,0.03571428571428572,0.96065,7,
+A: first three tissues (sections),without DLPFC,adjusted,0.7272727272727273,0.0148,11,
+A: first three tissues (sections),without Heart,adjusted,0.5294117647058824,0.0371,16,
+A: first three tissues (sections),without Whole-body,adjusted,0.7210526315789473,0.0006,19,
+A: first three tissues (sections),all,LI,0.532608695652174,0.00915,23,
+A: first three tissues (sections),within DLPFC,LI,0.034965034965034975,0.9214,12,
+A: first three tissues (sections),within Heart,LI,-0.07142857142857144,0.90745,7,
+A: first three tissues (sections),without DLPFC,LI,0.7000000000000001,0.0192,11,
+A: first three tissues (sections),without Heart,LI,-0.3029411764705882,0.2552,16,
+A: first three tissues (sections),without Whole-body,LI,0.7052631578947368,0.001,19,
+A: first three tissues (sections),all,consistency75,0.7944664031620554,5e-05,23,
+A: first three tissues (sections),within DLPFC,consistency75,0.17482517482517487,0.58695,12,
+A: first three tissues (sections),within Heart,consistency75,-0.5714285714285715,0.2017,7,
+A: first three tissues (sections),without DLPFC,consistency75,0.5181818181818182,0.11045,11,
+A: first three tissues (sections),without Heart,consistency75,0.5176470588235293,0.04215,16,
+A: first three tissues (sections),without Whole-body,consistency75,0.7157894736842104,0.0008,19,
+B: five tissues (units),all,homophily,-0.15694519804666307,0.1301,96,
+B: five tissues (units),all,adjusted,0.006931633206728161,0.944,96,
+B: five tissues (units),all,LI,0.15067824199674446,0.14625,96,
+C: within spinal cord (mice),vs gain,homophily,0.1217176151328917,,67,0.3264908656082577
+C: within spinal cord (mice),vs gain_vs_strict,homophily,0.09266501716018836,,67,0.45577093885519226
+C: within spinal cord (mice),vs gain,adjusted,0.06504908612020115,,67,0.6009853865138195
+C: within spinal cord (mice),vs gain_vs_strict,adjusted,0.053954824806449045,,67,0.6645468403054906
+C: within spinal cord (mice),vs gain,LI,0.14558224918189802,,67,0.23979810290045234
+C: within spinal cord (mice),vs gain_vs_strict,LI,0.1428685449756565,,67,0.24876675655872207

@@ -1,0 +1,5 @@
+array,shape_NCBI599,shape_NCBI714,identical,max_abs_diff
+grad,"(3007,)","(3007,)",True,0.0
+coo,"(3007, 2)","(3007, 2)",True,0.0
+expr,"(3007, 2000)","(3007, 2000)",True,0.0
+uni,"(3007, 1536)","(3007, 1536)",True,0.0

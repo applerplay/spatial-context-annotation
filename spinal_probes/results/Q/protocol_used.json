@@ -1,0 +1,78 @@
+{
+ "scheme": "Q",
+ "config": {
+  "als_dir": "/mnt/e/spatial_diff/dataset/als_st_mouse",
+  "cache": "~/mr_cache/als_common_genes_v1.pkl",
+  "seed": 2026,
+  "k": 8,
+  "min_counts": 100,
+  "min_spots_section": 30,
+  "frag_radius": 1.5,
+  "nfold": 10,
+  "n_hvg": 2000,
+  "npc": 100,
+  "pz": 30,
+  "n_inner": 3,
+  "C_grid": [
+   0.001,
+   0.005,
+   0.02,
+   0.1,
+   0.5,
+   2.0,
+   10.0,
+   100.0
+  ],
+  "folds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "_note": "第四轮 A 正式运行配置 (docs/12_第四轮A协议_待冻结.md, 待冻结): 四个正式模型 C_arr/C_match/D/D_plus + D_orth (仅外层等价性自检); 名单由 --splits/--scheme 读取; 求解 = 第三轮 lbfgs 初始解 + float64 trust-ncg 精细解 (solver_v4a2.py)",
+  "noleak_C_grid": [
+   0.1,
+   2.0
+  ],
+  "n_classes": 11
+ },
+ "code_md5": {
+  "spinal_cv_v4a2.py": "cd1de78e7b2897f698845b4b349d601f",
+  "solver_v4a2.py": "cf827bbfc316cd5ee098ba6c2f908a2f",
+  "spinal_cv_v4a.py": "d9b8fd70795ea3a1c33d6c38552aca48",
+  "spinal_cv_v2.py": "1e0c21753a0f96819d7bbf979d3bad88",
+  "spinal_devfold.py": "50dc7b47d2423470c5c03def65528535",
+  "spcorr.py": "313a2ef7ddecaa84a6e45e9fbcd02960"
+ },
+ "lists_md5": {
+  "sections.csv": "85d8dec0cd7056363a390801bccf6192",
+  "folds.csv": "93c40b87f5c41c1fc2fad2a6281dd5b9",
+  "inner.csv": "3013e7893634b82bcd0c0e42c26302c0",
+  "point_keys.csv.gz": "07f09175be411b47f5da50ec07029898"
+ },
+ "point_keys_sha256": "cfce55e29ed82e97e1a24e6b06291cbe85c15a2fc9bc693435f66c0a17e84f59",
+ "accept": {
+  "gmax": 1e-07,
+  "obj_rel_tol": 1e-12,
+  "newton_logit": 1e-06,
+  "cg_rtol": 1e-08,
+  "cg_maxiter": 500
+ },
+ "gtol_internal": 1e-10,
+ "maxiter": 1000,
+ "env": {
+  "python": "3.10.12",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "sklearn": "1.2.0",
+  "pandas": "1.5.2",
+  "host": "AVATA",
+  "cpus": 32
+ }
+}

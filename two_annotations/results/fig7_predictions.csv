@@ -1,0 +1,5662 @@
+cell,layer_real,layer_strict,subclass_real,subclass_strict
+138137,L6,L6,L6b,Microglia-PVM
+138139,L6,L6,Oligodendrocyte,Oligodendrocyte
+138144,L6,L6,Oligodendrocyte,Oligodendrocyte
+138148,L6,L6,Oligodendrocyte,Oligodendrocyte
+138150,L6,L4,Oligodendrocyte,Oligodendrocyte
+138151,L6,L6,Oligodendrocyte,Oligodendrocyte
+138156,L6,L6,Oligodendrocyte,Oligodendrocyte
+138162,L6,L6,Oligodendrocyte,Oligodendrocyte
+138168,L6,L6,L6 IT,L6 IT
+138169,L6,L6,Microglia-PVM,Oligodendrocyte
+138171,L6,L6,Oligodendrocyte,Oligodendrocyte
+138173,L6,L6,Oligodendrocyte,Oligodendrocyte
+138181,L6,L4,Lamp5 Lhx6,Lamp5 Lhx6
+138185,L6,L6,Oligodendrocyte,Oligodendrocyte
+138186,L6,L6,Oligodendrocyte,Oligodendrocyte
+138187,L6,L6,L6 IT,L6 IT
+138188,L6,L6,Oligodendrocyte,Oligodendrocyte
+138190,L6,L6,L6b,L6b
+138195,L6,L6,Oligodendrocyte,Oligodendrocyte
+138197,L6,L6,Oligodendrocyte,Oligodendrocyte
+138202,L6,L6,Microglia-PVM,Oligodendrocyte
+138206,L6,L6,Oligodendrocyte,Oligodendrocyte
+138209,L6,L6,Oligodendrocyte,Oligodendrocyte
+138213,L6,L6,Oligodendrocyte,Oligodendrocyte
+138214,L6,L6,Oligodendrocyte,Oligodendrocyte
+138215,L6,L6,Oligodendrocyte,Oligodendrocyte
+138217,L6,L6,Oligodendrocyte,Oligodendrocyte
+138219,L6,L6,Oligodendrocyte,Oligodendrocyte
+138221,L6,L5,Microglia-PVM,Microglia-PVM
+138409,L6,L6,Oligodendrocyte,Oligodendrocyte
+138412,L6,L1,Microglia-PVM,Microglia-PVM
+138416,L6,L6,L6 IT,L6 IT
+138419,L6,L6,Astrocyte,Astrocyte
+138421,L6,L6,Microglia-PVM,Microglia-PVM
+138422,L6,L6,Oligodendrocyte,Oligodendrocyte
+141228,L6,L6,Oligodendrocyte,Oligodendrocyte
+141233,L6,L6,Astrocyte,Astrocyte
+141237,L6,L1,Endothelial,Endothelial
+141239,L6,L6,OPC,OPC
+141240,L6,L6,Oligodendrocyte,Oligodendrocyte
+141243,L6,L6,Oligodendrocyte,Oligodendrocyte
+141244,L6,L6,Oligodendrocyte,Oligodendrocyte
+141248,L6,L6,Oligodendrocyte,Oligodendrocyte
+141249,L6,L6,L6b,L6b
+141250,L6,L6,Oligodendrocyte,Oligodendrocyte
+141251,L6,L6,Oligodendrocyte,Oligodendrocyte
+141252,L6,L6,Oligodendrocyte,Oligodendrocyte
+141256,L6,L6,Astrocyte,Astrocyte
+141259,L6,L5,Oligodendrocyte,Oligodendrocyte
+141260,L6,L6,Microglia-PVM,Astrocyte
+141263,L6,L1,Astrocyte,Astrocyte
+141264,L6,L6,Microglia-PVM,Microglia-PVM
+141268,L6,L1,Microglia-PVM,Microglia-PVM
+141270,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+141271,L6,L6,Oligodendrocyte,Oligodendrocyte
+141272,L6,L6,Astrocyte,Astrocyte
+141274,L6,L6,Microglia-PVM,Microglia-PVM
+141280,L6,L6,Astrocyte,Astrocyte
+141286,L6,L6,Oligodendrocyte,Oligodendrocyte
+141287,L6,L6,Oligodendrocyte,Oligodendrocyte
+141289,L6,L6,Oligodendrocyte,Oligodendrocyte
+141290,L6,L6,Oligodendrocyte,Oligodendrocyte
+141291,L6,L6,Oligodendrocyte,Oligodendrocyte
+141292,L6,L6,L6 IT,L6 IT
+141294,L6,L5,Oligodendrocyte,Oligodendrocyte
+141298,L6,L6,Sst Chodl,L6 IT
+141299,L6,L6,L6 CT,L6 CT
+141304,L6,L6,VLMC,VLMC
+141306,L6,L6,L6 CT,L6 CT
+141309,L6,L6,Sst Chodl,Sst Chodl
+141310,L6,L6,Microglia-PVM,Microglia-PVM
+141313,L6,L6,Oligodendrocyte,Oligodendrocyte
+141314,L6,L6,L6 CT,L6 CT
+141316,L6,L6,Oligodendrocyte,Oligodendrocyte
+141322,L6,L6,Sst Chodl,Sst Chodl
+141325,L6,L6,Oligodendrocyte,Oligodendrocyte
+141326,L6,L6,Astrocyte,Astrocyte
+141327,L6,L6,Oligodendrocyte,Oligodendrocyte
+141329,L6,L6,Astrocyte,Oligodendrocyte
+141330,L6,L6,Oligodendrocyte,Oligodendrocyte
+141332,L6,L6,Oligodendrocyte,Oligodendrocyte
+141333,L6,L6,L6 CT,L6 CT
+141337,L6,L6,Oligodendrocyte,Oligodendrocyte
+141338,L6,L1,Oligodendrocyte,Oligodendrocyte
+141339,L6,L6,L6 IT,L6 IT
+141340,L6,L2/3,Endothelial,Endothelial
+141342,L6,L6,Oligodendrocyte,Oligodendrocyte
+141343,L6,L6,L6 IT,L6 IT
+141344,L6,L5,Astrocyte,Astrocyte
+141346,L6,L6,Oligodendrocyte,Oligodendrocyte
+141351,L6,L6,Oligodendrocyte,Oligodendrocyte
+141352,L6,L6,Astrocyte,Astrocyte
+141359,L6,L6,Endothelial,Endothelial
+141369,L6,L6,VLMC,VLMC
+141371,L6,L6,Oligodendrocyte,Oligodendrocyte
+141373,L6,L6,Microglia-PVM,Microglia-PVM
+141375,L6,L6,Oligodendrocyte,Oligodendrocyte
+141378,L6,L6,Astrocyte,Astrocyte
+141381,L6,L6,Oligodendrocyte,Oligodendrocyte
+141387,L6,L6,L6 IT,L6 IT
+141389,L6,L6,Oligodendrocyte,Oligodendrocyte
+141400,L6,L1,Microglia-PVM,Microglia-PVM
+141401,L6,L6,Oligodendrocyte,Oligodendrocyte
+141404,L6,L6,Astrocyte,Astrocyte
+141406,L6,L6,L6 IT,L6 IT
+141408,L6,L6,Oligodendrocyte,Oligodendrocyte
+141409,L6,L6,Oligodendrocyte,Oligodendrocyte
+141413,L6,L6,Oligodendrocyte,Oligodendrocyte
+141414,L6,L6,Oligodendrocyte,Oligodendrocyte
+141419,L6,L6,Microglia-PVM,Microglia-PVM
+141420,L6,L6,L6 IT,L6 IT
+141423,L6,L6,Microglia-PVM,Microglia-PVM
+141424,L6,L2/3,Oligodendrocyte,Oligodendrocyte
+141425,L6,L6,L6 IT,L6 IT
+141428,L6,L6,L6 IT Car3,L6 IT Car3
+141431,L6,L6,Microglia-PVM,Microglia-PVM
+141432,L6,L6,L6 IT,L6 IT
+141433,L6,L6,VLMC,VLMC
+141434,L6,L6,L6 IT Car3,L6 IT Car3
+141436,L6,L6,Astrocyte,Astrocyte
+141437,L6,L6,Oligodendrocyte,Oligodendrocyte
+141441,L6,L6,Astrocyte,Astrocyte
+141445,L6,L5,Endothelial,Endothelial
+141446,L6,L6,L6b,L6b
+141447,L6,L6,Oligodendrocyte,Oligodendrocyte
+141448,L6,L6,Oligodendrocyte,Oligodendrocyte
+141451,L6,L6,Oligodendrocyte,Oligodendrocyte
+141452,L6,L6,L6b,L6b
+141453,L6,L6,L6 CT,L6 CT
+141455,L6,L6,L6 IT,L6 IT
+141456,L6,L6,Oligodendrocyte,Oligodendrocyte
+141457,L6,L6,OPC,OPC
+141459,L6,L6,Astrocyte,Astrocyte
+141460,L6,L6,Oligodendrocyte,Oligodendrocyte
+141461,L6,L1,Astrocyte,Astrocyte
+141462,L6,L6,Oligodendrocyte,Oligodendrocyte
+141464,L6,L6,L6 IT,L6 IT
+141465,L6,L6,L6 IT,L6 IT
+141466,L6,L6,Oligodendrocyte,Oligodendrocyte
+141469,L6,L6,Oligodendrocyte,Oligodendrocyte
+141472,L6,L1,Oligodendrocyte,Oligodendrocyte
+141473,L6,L6,Oligodendrocyte,Oligodendrocyte
+141475,L6,L6,Sst,Sst
+141477,L6,L6,Oligodendrocyte,Oligodendrocyte
+141486,L6,L6,L6 IT Car3,L6 IT Car3
+141487,L6,L6,Microglia-PVM,Microglia-PVM
+141493,L6,L6,L6 IT,L6 IT
+141495,L6,L1,Endothelial,Endothelial
+141496,L6,L6,L6 IT,L6 IT
+141497,L6,L6,Oligodendrocyte,Oligodendrocyte
+141507,L6,L6,OPC,OPC
+141510,L6,L6,Oligodendrocyte,Oligodendrocyte
+141514,L6,L6,Oligodendrocyte,Oligodendrocyte
+141515,L6,L6,Oligodendrocyte,Oligodendrocyte
+141516,L6,L6,Oligodendrocyte,Oligodendrocyte
+141517,L6,L6,L6 IT,L6 IT
+141519,L6,L5,VLMC,VLMC
+141520,L6,L5,L5/6 NP,L5/6 NP
+141525,L6,L1,Microglia-PVM,Microglia-PVM
+141526,L6,L6,Astrocyte,Astrocyte
+141528,L6,L6,Endothelial,Endothelial
+141534,L6,L6,L6b,L6b
+141535,L6,L6,Microglia-PVM,Microglia-PVM
+141536,L6,L6,L6 IT Car3,L6 IT
+141538,L6,L6,L6 IT Car3,L6 IT Car3
+141539,L6,L6,L6b,L6b
+141544,L6,L6,L6 CT,L6 CT
+141546,L6,L1,Microglia-PVM,Microglia-PVM
+141548,L6,L2/3,Sst,Sst
+141549,L6,L6,Sst,Sst
+141551,L6,L2/3,Vip,Vip
+141552,L6,L6,L6 IT,L6 IT
+141554,L6,L5,Microglia-PVM,Microglia-PVM
+141555,L6,L6,L6 IT,L6 IT
+141556,L6,L6,L6 CT,L6 CT
+141557,L6,L2/3,L6 IT Car3,L6 IT Car3
+141559,L6,L6,L6 IT Car3,L6 IT Car3
+141560,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+141561,L6,L6,OPC,OPC
+141562,L6,L6,Oligodendrocyte,Oligodendrocyte
+141563,L6,L6,Oligodendrocyte,Oligodendrocyte
+141564,L6,L6,L6 IT,L6 IT
+141565,L6,L6,Oligodendrocyte,Oligodendrocyte
+141566,L6,L6,Microglia-PVM,Microglia-PVM
+141567,L5,L5,Astrocyte,Astrocyte
+141568,L6,L6,L6b,L6b
+141569,L6,L2/3,VLMC,VLMC
+141570,L6,L6,OPC,OPC
+141571,L6,L6,L6 IT,L6 IT
+141572,L6,L6,L6 IT,L6 IT
+141573,L6,L6,Microglia-PVM,Sst Chodl
+141574,L6,L1,Oligodendrocyte,Oligodendrocyte
+141575,L6,L6,L6b,L6b
+141576,L5,L5,L5 IT,L5 IT
+141577,L6,L6,L6 IT,L6 IT
+141578,L6,L6,L6 IT Car3,L6 IT Car3
+141579,L6,L6,Oligodendrocyte,Oligodendrocyte
+141580,L6,L6,L6 IT,L6 IT
+141581,L6,L6,L6b,L6b
+141582,L6,L6,L6 IT,L6 IT
+141583,L6,L6,L6 IT,L6 IT
+141584,L6,L6,Endothelial,Endothelial
+141585,L6,L6,Microglia-PVM,Microglia-PVM
+141586,L6,L5,L6 IT Car3,L6 IT Car3
+141587,L6,L6,L6b,L6b
+141588,L6,L6,L6 IT Car3,L6 IT Car3
+141589,L6,L6,L6 IT,L6 IT
+141590,L6,L6,L6 IT Car3,L6 IT Car3
+141591,L6,L6,L6 IT Car3,L6 IT Car3
+141592,L6,L6,L6 IT Car3,L6 CT
+141593,L6,L6,VLMC,VLMC
+141594,L6,L6,L6 IT Car3,L6 IT Car3
+141595,L6,L6,L6 IT,L6 IT
+141596,L6,L2/3,Astrocyte,Astrocyte
+141597,L6,L6,Sst,Sst
+141598,L6,L5,L5/6 NP,L5/6 NP
+141599,L6,L5,Astrocyte,Astrocyte
+141600,L6,L6,L6 IT,L6 IT
+141601,L6,L6,Oligodendrocyte,Oligodendrocyte
+141602,L6,L6,L6b,L6b
+141603,L6,L1,Oligodendrocyte,Oligodendrocyte
+141604,L6,L6,L6b,L6b
+141605,L6,L5,Pvalb,Pvalb
+141606,L6,L6,Microglia-PVM,Microglia-PVM
+141607,L6,L1,Astrocyte,Astrocyte
+141608,L6,L6,OPC,OPC
+141609,L6,L1,Oligodendrocyte,Oligodendrocyte
+141610,L6,L5,Pvalb,Pvalb
+141611,L6,L6,L6b,L6b
+141612,L6,L6,L6 IT,L6 IT
+141613,L6,L5,L5/6 NP,L5/6 NP
+141614,L6,L6,OPC,OPC
+141615,L6,L6,L6 IT,L6 IT
+141616,L6,L6,Oligodendrocyte,Oligodendrocyte
+141617,L6,L6,OPC,OPC
+141618,L6,L6,Astrocyte,Astrocyte
+141619,L6,L6,Oligodendrocyte,Oligodendrocyte
+141620,L6,L5,L5/6 NP,L5/6 NP
+141621,L6,L6,Oligodendrocyte,Oligodendrocyte
+141622,L6,L6,L6 IT Car3,L6 IT Car3
+141623,L6,L6,Astrocyte,Astrocyte
+141624,L6,L6,Oligodendrocyte,Oligodendrocyte
+141625,L6,L5,Oligodendrocyte,Oligodendrocyte
+141626,L6,L4,Oligodendrocyte,Oligodendrocyte
+141627,L6,L5,Microglia-PVM,Microglia-PVM
+141628,L6,L6,Oligodendrocyte,Oligodendrocyte
+141629,L6,L6,L6 IT Car3,L6 IT Car3
+141630,L6,L6,L6 IT Car3,L6 IT Car3
+141631,L6,L4,Endothelial,Endothelial
+141632,L6,L5,Pvalb,Pvalb
+141633,L6,L6,L6 IT,L6 IT
+141634,L6,L6,L6 IT Car3,L6 IT Car3
+141635,L6,L6,L6b,L6b
+141636,L6,L6,Astrocyte,Astrocyte
+141637,L6,L6,L6 CT,L6 CT
+141638,L6,L6,L6b,Microglia-PVM
+141639,L6,L6,Oligodendrocyte,Oligodendrocyte
+141640,L6,L6,L6 IT,L6 IT
+141641,L6,L6,Microglia-PVM,Microglia-PVM
+141642,L6,L6,Astrocyte,Astrocyte
+141643,L6,L6,Oligodendrocyte,Oligodendrocyte
+141644,L6,L5,Microglia-PVM,Microglia-PVM
+141645,L6,L6,L5 ET,L5 ET
+141646,L6,L5,L5 IT,L5 IT
+141647,L6,L5,L6 IT Car3,L6 IT Car3
+141648,L6,L6,Microglia-PVM,Microglia-PVM
+141649,L6,L6,Astrocyte,Astrocyte
+141650,L6,L5,L6 IT,L5 IT
+141651,L6,L6,Endothelial,Endothelial
+141652,L6,L6,Oligodendrocyte,Oligodendrocyte
+141653,L6,L6,Endothelial,Endothelial
+141654,L6,L6,Oligodendrocyte,Oligodendrocyte
+141655,L6,L6,Oligodendrocyte,Oligodendrocyte
+141656,L6,L5,Oligodendrocyte,Oligodendrocyte
+141657,L6,L5,Sst,Sst
+141658,L6,L6,Oligodendrocyte,Oligodendrocyte
+141659,L6,L6,L6b,L6b
+141660,L6,L6,L6 CT,L6 CT
+141661,L6,L6,OPC,OPC
+141662,L6,L1,Oligodendrocyte,Oligodendrocyte
+141663,L6,L6,Oligodendrocyte,Oligodendrocyte
+141664,L6,L5,L6 IT,L6 IT
+141665,L6,L5,Oligodendrocyte,Oligodendrocyte
+141666,L6,L5,Microglia-PVM,Microglia-PVM
+141667,L6,L6,Astrocyte,Astrocyte
+141668,L6,L6,OPC,OPC
+141669,L6,L6,Microglia-PVM,Microglia-PVM
+141670,L6,L6,L6 CT,L6 CT
+141671,L6,L6,L6 CT,L6 CT
+141672,L6,L6,L6 IT Car3,L6 IT Car3
+141673,L6,L6,Astrocyte,Astrocyte
+141674,L6,L6,Oligodendrocyte,Oligodendrocyte
+141675,L6,L6,Sst,Sst
+141676,L6,L6,L6 IT,L6 IT
+141677,L6,L6,Oligodendrocyte,Oligodendrocyte
+141678,L6,L6,Microglia-PVM,Microglia-PVM
+141679,L6,L6,Endothelial,Endothelial
+141680,L6,L4,Astrocyte,Astrocyte
+141681,L6,L6,Oligodendrocyte,Oligodendrocyte
+141682,L6,L1,Astrocyte,Astrocyte
+141683,L6,L6,Pvalb,Pvalb
+141684,L6,L6,Oligodendrocyte,Oligodendrocyte
+141685,L6,L6,L6 CT,L6 CT
+141805,L5,L6,Astrocyte,Astrocyte
+141808,L5,L5,L5 IT,L5 IT
+141811,L5,L6,Lamp5 Lhx6,Lamp5 Lhx6
+141812,L5,L5,L5 IT,L5 IT
+141817,L5,L5,Endothelial,Endothelial
+141824,L5,L5,Astrocyte,Astrocyte
+141825,L5,L5,L5/6 NP,L5/6 NP
+141829,L5,L5,L5 IT,L5 IT
+141834,L5,L5,Endothelial,Endothelial
+141836,L5,L6,Oligodendrocyte,Oligodendrocyte
+141837,L5,L6,Oligodendrocyte,Oligodendrocyte
+141838,L5,L6,L6 IT,L6 IT
+141839,L5,L5,L5 IT,L5 IT
+141842,L5,L4,L6 IT Car3,L6 IT Car3
+141843,L5,L5,VLMC,VLMC
+141847,L5,L5,L5 IT,L5 IT
+141853,L5,L4,Oligodendrocyte,OPC
+141854,L5,L5,Astrocyte,Astrocyte
+141855,L5,L5,L5 IT,L5 IT
+141858,L5,L5,Oligodendrocyte,Oligodendrocyte
+141863,L6,L5,Pvalb,Pvalb
+141867,L5,L4,VLMC,VLMC
+141868,L5,L6,VLMC,VLMC
+141869,L5,L5,L5 IT,L5 IT
+141870,L5,L1,Endothelial,Endothelial
+141871,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+141873,L5,L5,Oligodendrocyte,Oligodendrocyte
+141874,L5,L5,L5 IT,L5 IT
+141875,L5,L4,Oligodendrocyte,Oligodendrocyte
+141876,L5,L5,L5 IT,L5 IT
+141877,L5,L5,Microglia-PVM,Microglia-PVM
+141878,L5,L5,Oligodendrocyte,Oligodendrocyte
+141879,L5,L5,L5 IT,L5 IT
+141880,L5,L5,Microglia-PVM,Microglia-PVM
+141883,L5,L4,Endothelial,Endothelial
+141884,L5,L2/3,Microglia-PVM,Microglia-PVM
+141885,L5,L5,L5/6 NP,L5/6 NP
+141886,L5,L5,Astrocyte,Astrocyte
+141887,L5,L4,VLMC,VLMC
+141888,L5,L2/3,Sst,Sst
+141892,L4,L5,L5 IT,L5 IT
+141894,L5,L5,Oligodendrocyte,Oligodendrocyte
+141896,L5,L5,L5 IT,L5 IT
+141897,L5,L5,L5 IT,L5 IT
+141898,L5,L5,Microglia-PVM,Microglia-PVM
+141899,L5,L5,L5 ET,L5 ET
+141900,L5,L5,Astrocyte,Astrocyte
+141901,L5,L2/3,L5 ET,L5 ET
+141902,L4,L4,L5 IT,L5 IT
+141903,L4,L4,L5 IT,L4 IT
+141904,L4,L5,Oligodendrocyte,Oligodendrocyte
+141905,L5,L5,Pvalb,Pvalb
+141906,L4,L4,Oligodendrocyte,Oligodendrocyte
+141907,L5,L5,L5 ET,L5 ET
+141908,L4,L4,Oligodendrocyte,Oligodendrocyte
+141909,L4,L5,Sst,Sst
+141910,L4,L4,L4 IT,L4 IT
+141911,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+141912,L4,L4,L4 IT,L4 IT
+141914,L4,L5,L5 IT,L5 IT
+141915,L4,L4,L4 IT,L4 IT
+141916,L5,L5,Sst,Sst
+141917,L4,L4,Oligodendrocyte,Oligodendrocyte
+141918,L5,L5,L5 IT,L5 IT
+141919,L4,L4,VLMC,VLMC
+141920,L5,L5,Oligodendrocyte,Oligodendrocyte
+141921,L4,L5,Oligodendrocyte,Oligodendrocyte
+141922,L4,L4,L4 IT,L4 IT
+141923,L5,L5,L5 IT,L5 IT
+141924,L5,L4,Microglia-PVM,Microglia-PVM
+141925,L5,L4,L5 IT,L5 IT
+141926,L4,L5,L5 IT,L5 IT
+141927,L5,L2/3,Endothelial,Endothelial
+141928,L4,L4,Pvalb,Pvalb
+141929,L5,L5,Astrocyte,Astrocyte
+141930,L5,L5,Microglia-PVM,Microglia-PVM
+141931,L5,L5,VLMC,VLMC
+141932,L5,L5,L5 ET,L5 ET
+141933,L4,L5,Astrocyte,Astrocyte
+141934,L5,L5,VLMC,VLMC
+141935,L4,L4,L4 IT,L4 IT
+141936,L4,L4,Endothelial,Endothelial
+141937,L5,L5,Endothelial,Endothelial
+141938,L4,L5,L5 IT,L5 IT
+141939,L4,L4,L4 IT,L4 IT
+141940,L4,L2/3,Astrocyte,Astrocyte
+141941,L5,L5,L5 IT,L5 IT
+141942,L4,L4,L4 IT,L4 IT
+141943,L5,L5,L5 IT,L5 IT
+141944,L5,L5,L5 ET,L5 ET
+141945,L5,L4,L5 IT,L5 IT
+141946,L4,L5,L4 IT,L4 IT
+141947,L4,L5,Vip,Vip
+141948,L4,L5,Oligodendrocyte,Oligodendrocyte
+141949,L4,L5,L5 IT,L5 IT
+141950,L4,L5,L5 ET,L5 ET
+141951,L5,L4,Astrocyte,Astrocyte
+141952,L5,L5,Oligodendrocyte,Oligodendrocyte
+142272,L4,L4,L4 IT,L4 IT
+142278,L4,L4,L4 IT,L4 IT
+144370,L6,L6,Oligodendrocyte,Oligodendrocyte
+144372,L6,L6,VLMC,VLMC
+144386,L6,L6,Microglia-PVM,Microglia-PVM
+144388,L6,L6,L6 IT,L6 IT
+144399,L6,L6,VLMC,VLMC
+144424,L6,L6,Astrocyte,Astrocyte
+144425,L6,L6,Oligodendrocyte,Oligodendrocyte
+144441,L6,L6,L6 IT,L6 IT
+144442,L6,L6,L6 IT,L6 IT
+144448,L6,L6,L6 IT,L6 IT
+144450,L6,L6,L6b,L6b
+144452,L6,L6,Microglia-PVM,Microglia-PVM
+144455,L6,L6,L6 IT,L6 IT
+144458,L6,L6,Sst,Sst
+144459,L6,L6,L6 IT,L6 IT
+144461,L6,L6,Astrocyte,Astrocyte
+144462,L6,L6,L6 IT,L6 IT
+144463,L6,L6,L6 IT,L6 IT
+144465,L6,L6,Microglia-PVM,Microglia-PVM
+144466,L6,L6,Oligodendrocyte,Oligodendrocyte
+144467,L6,L6,Microglia-PVM,Microglia-PVM
+144468,L6,L1,Astrocyte,Astrocyte
+144470,L6,L6,Endothelial,Endothelial
+144471,L6,L6,L6 IT,L6 IT
+144472,L6,L6,L6 IT,L6 IT
+144474,L6,L6,L6 IT,L6 IT
+144475,L6,L6,Oligodendrocyte,Oligodendrocyte
+144476,L6,L2/3,Endothelial,Endothelial
+144477,L6,L6,Astrocyte,Astrocyte
+144478,L6,L6,VLMC,VLMC
+144479,L6,L5,Oligodendrocyte,Oligodendrocyte
+144481,L6,L6,L6 IT,L6 IT
+144484,L6,L6,Microglia-PVM,Microglia-PVM
+144485,L6,L6,Astrocyte,Astrocyte
+144487,L6,L6,L6 CT,L6 CT
+144488,L6,L6,L6b,L6b
+144489,L6,L6,Oligodendrocyte,Oligodendrocyte
+144490,L6,L6,L6b,L6b
+144491,L6,L6,L6b,L6b
+144493,L6,L1,Astrocyte,Astrocyte
+144494,L6,L6,L6b,L6b
+144495,L6,L6,Oligodendrocyte,Oligodendrocyte
+144497,L6,L6,L6b,L6b
+144499,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+144500,L6,L6,Astrocyte,Astrocyte
+144501,L6,L6,L6 IT,L6 IT
+144502,L6,L6,Oligodendrocyte,Oligodendrocyte
+144504,L6,L1,Astrocyte,Astrocyte
+144505,L6,L6,L6 IT,L6 IT
+144507,L6,L5,Oligodendrocyte,Oligodendrocyte
+144508,L6,L6,L6 IT,L6 IT
+144509,L6,L6,Sst,Sst
+144510,L6,L6,Astrocyte,Astrocyte
+144511,L6,L4,Oligodendrocyte,Oligodendrocyte
+144512,L6,L6,Microglia-PVM,Microglia-PVM
+144513,L6,L6,L6 IT,L6 IT
+144514,L6,L6,Astrocyte,Astrocyte
+144515,L6,L6,Microglia-PVM,Microglia-PVM
+144516,L6,L6,Microglia-PVM,Microglia-PVM
+144517,L6,L6,Oligodendrocyte,Oligodendrocyte
+144518,L6,L6,L6 IT,L6 IT
+144519,L6,L6,L6 IT,L6 IT
+144521,L6,L6,L6b,L6b
+144522,L6,L6,L6 IT,L6 IT
+144523,L6,L6,L6 IT,L6 IT
+144524,L6,L6,L6b,L6b
+144525,L6,L6,Oligodendrocyte,Oligodendrocyte
+144526,L6,L6,L6b,L6b
+144527,L6,L6,L6b,L6b
+144529,L6,L6,Oligodendrocyte,Oligodendrocyte
+144531,L6,L6,Oligodendrocyte,Oligodendrocyte
+144533,L6,L6,L6b,L6b
+144535,L6,L6,L6b,L6 CT
+144538,L6,L6,Astrocyte,Astrocyte
+144540,L6,L1,Astrocyte,Astrocyte
+144541,L6,L6,L6 IT Car3,L6 IT
+144542,L6,L4,VLMC,VLMC
+144543,L6,L4,Endothelial,Endothelial
+144544,L6,L6,L6 IT Car3,L6 IT Car3
+144546,L6,L6,L6 CT,L6 CT
+144547,L6,L6,Oligodendrocyte,Oligodendrocyte
+144548,L6,L6,L6 IT Car3,L6 IT Car3
+144550,L6,L6,Astrocyte,Astrocyte
+144551,L6,L6,Astrocyte,Astrocyte
+144552,L6,L6,L6 IT,L6 IT
+144553,L6,L6,Oligodendrocyte,Oligodendrocyte
+144555,L6,L6,L6 IT Car3,L6 IT Car3
+144557,L6,L6,Endothelial,Endothelial
+144560,L6,L6,L6 IT,L6 IT
+144561,L6,L6,Oligodendrocyte,Oligodendrocyte
+144562,L6,L6,L6 IT,L6 IT
+144563,L6,L6,Oligodendrocyte,Oligodendrocyte
+144564,L6,L6,Microglia-PVM,Microglia-PVM
+144565,L6,L6,L6b,L6b
+144566,L6,L1,Oligodendrocyte,Oligodendrocyte
+144568,L6,L6,VLMC,VLMC
+144569,L6,L6,Endothelial,Endothelial
+144570,L6,L6,L6 IT,L6 IT
+144571,L6,L4,Oligodendrocyte,Oligodendrocyte
+144572,L6,L1,Oligodendrocyte,Oligodendrocyte
+144573,L6,L6,Oligodendrocyte,Oligodendrocyte
+144575,L6,L6,Oligodendrocyte,Oligodendrocyte
+144576,L6,L6,L6 IT,L6 IT
+144577,L6,L6,Oligodendrocyte,Oligodendrocyte
+144579,L6,L1,Microglia-PVM,Microglia-PVM
+144580,L6,L6,L6 IT,L6 IT
+144581,L6,L6,Oligodendrocyte,Oligodendrocyte
+144582,L6,L6,L6 IT,L6 IT
+144585,L6,L6,Oligodendrocyte,Oligodendrocyte
+144586,L6,L6,Oligodendrocyte,Oligodendrocyte
+144587,L6,L6,Oligodendrocyte,Oligodendrocyte
+144588,L6,L6,Oligodendrocyte,Oligodendrocyte
+144589,L6,L6,Oligodendrocyte,Oligodendrocyte
+144590,L6,L1,Microglia-PVM,Microglia-PVM
+144591,L6,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+144592,L6,L6,VLMC,VLMC
+144593,L6,L1,Microglia-PVM,Microglia-PVM
+144594,L6,L6,Microglia-PVM,Microglia-PVM
+144595,L6,L6,Oligodendrocyte,Oligodendrocyte
+144596,L6,L6,Sst,Sst
+144597,L6,L6,Oligodendrocyte,Oligodendrocyte
+144598,L6,L6,Oligodendrocyte,Oligodendrocyte
+144599,L6,L6,Astrocyte,Astrocyte
+144600,L6,L6,Oligodendrocyte,Oligodendrocyte
+144601,L6,L6,Endothelial,Endothelial
+144602,L6,L4,Endothelial,Endothelial
+144603,L6,L1,Oligodendrocyte,Oligodendrocyte
+144605,L6,L5,Oligodendrocyte,Oligodendrocyte
+144606,L6,L6,Oligodendrocyte,Oligodendrocyte
+144608,L6,L1,Microglia-PVM,Microglia-PVM
+144609,L6,L6,Oligodendrocyte,Oligodendrocyte
+144610,L6,L6,Astrocyte,Astrocyte
+144611,L6,L6,Oligodendrocyte,Oligodendrocyte
+144613,L6,L6,L6 IT,L6 IT
+144614,L6,L6,Microglia-PVM,Endothelial
+144616,L6,L6,Oligodendrocyte,Oligodendrocyte
+144617,L6,L6,Astrocyte,Astrocyte
+144618,L6,L6,Oligodendrocyte,Oligodendrocyte
+144619,L6,L1,Astrocyte,Astrocyte
+144620,L6,L6,Oligodendrocyte,Microglia-PVM
+144621,L6,L6,Microglia-PVM,Microglia-PVM
+144622,L6,L6,Endothelial,Endothelial
+144623,L6,L6,Oligodendrocyte,Oligodendrocyte
+144624,L6,L6,Endothelial,Endothelial
+144625,L6,L6,L6 IT,L6 IT Car3
+144626,L6,L6,L6b,L6b
+144627,L6,L6,Endothelial,Endothelial
+144628,L6,L6,Oligodendrocyte,Oligodendrocyte
+144629,L6,L5,Oligodendrocyte,Oligodendrocyte
+144630,L6,L2/3,Sst Chodl,Microglia-PVM
+144631,L6,L6,Oligodendrocyte,Oligodendrocyte
+144632,L6,L6,Astrocyte,Astrocyte
+144633,L6,L6,Microglia-PVM,Microglia-PVM
+144634,L6,L6,Oligodendrocyte,Oligodendrocyte
+144635,L6,L6,Endothelial,Endothelial
+144637,L6,L6,Oligodendrocyte,Oligodendrocyte
+144638,L6,L6,Oligodendrocyte,Oligodendrocyte
+144639,L6,L6,L6 IT,L6 IT
+144640,L6,L6,Endothelial,Endothelial
+144641,L6,L6,VLMC,VLMC
+144642,L6,L5,Astrocyte,Astrocyte
+144643,L6,L6,L6 IT,L6 IT
+144644,L6,L1,Lamp5 Lhx6,Lamp5 Lhx6
+144645,L6,L6,Astrocyte,Astrocyte
+144646,L6,L6,L6 IT,L6 IT
+144647,L6,L6,Microglia-PVM,Microglia-PVM
+144648,L6,L6,Microglia-PVM,Microglia-PVM
+144649,L6,L6,Oligodendrocyte,Oligodendrocyte
+144650,L6,L6,Oligodendrocyte,Oligodendrocyte
+144651,L6,L6,L6 IT,L6 IT
+144652,L6,L6,L6 IT,L6 IT
+144653,L6,L6,Microglia-PVM,Microglia-PVM
+144654,L6,L6,Oligodendrocyte,Oligodendrocyte
+144655,L6,L6,Oligodendrocyte,Oligodendrocyte
+144656,L6,L6,Microglia-PVM,Microglia-PVM
+144657,L6,L6,L6 IT,L6 IT
+144658,L6,L6,L6 IT,L6 IT
+144659,L6,L6,Oligodendrocyte,Oligodendrocyte
+144660,L6,L6,Microglia-PVM,Microglia-PVM
+144661,L6,L4,VLMC,VLMC
+144662,L6,L6,Oligodendrocyte,Oligodendrocyte
+144663,L6,L5,L6 IT,L6 IT
+144664,L6,L6,Astrocyte,Astrocyte
+144665,L6,L1,Microglia-PVM,Microglia-PVM
+144666,L6,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+144667,L6,L6,Endothelial,Endothelial
+144668,L6,L5,Oligodendrocyte,Oligodendrocyte
+144669,L6,L6,Oligodendrocyte,Oligodendrocyte
+144670,L6,L6,VLMC,VLMC
+144671,L6,L6,L6 IT,L6 IT Car3
+144672,L6,L6,Oligodendrocyte,Oligodendrocyte
+144673,L6,L6,L6 IT,L6 IT Car3
+144674,L6,L6,Endothelial,Endothelial
+144675,L6,L6,Oligodendrocyte,Oligodendrocyte
+144676,L6,L6,L6b,L6b
+144677,L6,L6,L6 CT,L6 CT
+144678,L6,L5,VLMC,VLMC
+144679,L6,L6,L6b,L6b
+144680,L6,L6,Endothelial,Endothelial
+144681,L6,L6,L6b,L6b
+144682,L6,L6,Oligodendrocyte,Oligodendrocyte
+144683,L6,L6,L6 IT,L6 IT
+144684,L6,L6,VLMC,VLMC
+144685,L6,L6,L6 IT,L6 IT
+144686,L6,L6,Oligodendrocyte,Oligodendrocyte
+144687,L6,L6,L6 IT,L6 IT
+144688,L6,L6,Oligodendrocyte,Oligodendrocyte
+144689,L6,L6,L6b,L6b
+144690,L6,L6,Oligodendrocyte,Oligodendrocyte
+144691,L6,L6,L6 IT,L6 IT
+144692,L6,L6,Oligodendrocyte,Oligodendrocyte
+144693,L6,L6,L6 IT,Microglia-PVM
+144694,L6,L6,L6 CT,L6 CT
+144695,L6,L6,L6 IT,L6 IT
+144696,L6,L6,L6 IT,L6 IT
+144697,L6,L6,Endothelial,Endothelial
+144698,L6,L6,Astrocyte,Astrocyte
+144699,L6,L6,OPC,OPC
+144700,L6,L6,Oligodendrocyte,Oligodendrocyte
+144701,L6,L5,Oligodendrocyte,Oligodendrocyte
+144702,L6,L6,L6 IT,L6 IT
+144703,L6,L6,L6 IT,L6 IT
+144704,L6,L6,L6 IT,L6 IT
+144705,L6,L6,L6 IT Car3,L6 IT Car3
+144706,L6,L6,Oligodendrocyte,Oligodendrocyte
+144707,L6,L6,Oligodendrocyte,Oligodendrocyte
+144708,L6,L6,Oligodendrocyte,Oligodendrocyte
+144709,L6,L1,VLMC,VLMC
+144710,L6,L6,L6 IT,L6 IT
+144711,L6,L6,L6b,L6b
+144712,L6,L6,VLMC,VLMC
+144713,L6,L6,L6 IT,L6 IT
+144714,L6,L6,L6b,L6b
+144715,L6,L6,Astrocyte,Astrocyte
+144716,L6,L6,Oligodendrocyte,Oligodendrocyte
+144717,L6,L6,L6b,L6 CT
+144718,L6,L6,Oligodendrocyte,Oligodendrocyte
+144719,L6,L6,Astrocyte,Astrocyte
+144720,L6,L1,Astrocyte,Astrocyte
+144721,L6,L6,VLMC,VLMC
+144722,L6,L6,Endothelial,Endothelial
+144723,L6,L6,L6 IT,L6 IT
+144724,L6,L6,Oligodendrocyte,Oligodendrocyte
+144725,L6,L2/3,Oligodendrocyte,Oligodendrocyte
+144726,L6,L1,Endothelial,Endothelial
+144727,L6,L6,Oligodendrocyte,Oligodendrocyte
+144728,L6,L6,Oligodendrocyte,Oligodendrocyte
+144729,L6,L6,L6b,L6b
+144730,L6,L6,Oligodendrocyte,Oligodendrocyte
+144731,L6,L6,Microglia-PVM,Microglia-PVM
+144732,L6,L6,Astrocyte,Astrocyte
+144733,L6,L6,L6 IT,L6 IT
+144734,L6,L6,VLMC,VLMC
+144735,L6,L5,Endothelial,Endothelial
+144736,L6,L6,Astrocyte,Astrocyte
+144737,L6,L6,L6 IT,L6 IT
+144738,L6,L1,Microglia-PVM,Microglia-PVM
+144739,L6,L6,L6 CT,L6 CT
+144740,L6,L6,Oligodendrocyte,Oligodendrocyte
+144741,L6,L6,L6 IT,L6 IT
+144742,L6,L6,Astrocyte,Astrocyte
+144743,L6,L6,L6 IT Car3,L6 IT Car3
+144744,L6,L5,Sst,Sst
+144745,L6,L6,L6 IT Car3,L6 IT Car3
+144746,L6,L6,Oligodendrocyte,Oligodendrocyte
+144747,L6,L6,L6b,L6b
+144748,L6,L6,L6b,L6b
+144749,L6,L5,Astrocyte,Astrocyte
+144750,L6,L6,L6b,L6b
+144751,L6,L6,Endothelial,Endothelial
+144752,L6,L6,Sst,Sst
+144753,L6,L1,OPC,OPC
+144754,L6,L5,Astrocyte,Astrocyte
+144755,L6,L6,L6 IT Car3,L6 IT Car3
+144756,L5,L5,L5/6 NP,L5/6 NP
+144757,L6,L6,L6 IT Car3,L6 IT Car3
+144758,L6,L1,Astrocyte,Astrocyte
+144759,L6,L5,L5 ET,L5 ET
+144760,L6,L6,L6 IT,L6 IT
+144761,L6,L5,Microglia-PVM,Microglia-PVM
+144762,L6,L6,Microglia-PVM,Microglia-PVM
+144763,L6,L6,Oligodendrocyte,Oligodendrocyte
+144764,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+144765,L6,L6,Pvalb,Pvalb
+144766,L6,L6,Oligodendrocyte,Oligodendrocyte
+144767,L6,L6,L6 IT,L6 IT
+144768,L6,L6,L6 IT,L6 IT
+144769,L6,L6,OPC,OPC
+144770,L6,L6,L6 IT,L6 IT
+144771,L6,L6,L6 IT Car3,L6 IT Car3
+144772,L5,L5,L5 IT,L5 IT
+144773,L6,L4,VLMC,VLMC
+144774,L6,L6,L6 IT Car3,L6 IT Car3
+144775,L6,L6,Oligodendrocyte,Oligodendrocyte
+144776,L6,L6,Sst,Sst
+144777,L6,L6,Oligodendrocyte,Oligodendrocyte
+144778,L6,L6,Microglia-PVM,Microglia-PVM
+144779,L6,L5,L6 IT,L5 ET
+144780,L6,L6,L6 IT Car3,L6 IT Car3
+144781,L6,L6,Astrocyte,Endothelial
+144782,L6,L6,L6 IT Car3,L6 IT Car3
+144783,L6,L6,L6 IT Car3,L6 IT Car3
+144784,L6,L6,L6 IT Car3,L6 IT Car3
+144785,L6,L6,Oligodendrocyte,Oligodendrocyte
+144786,L6,L6,L6 IT,L6 IT
+144787,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+144788,L6,L6,L6 IT,L6 IT
+144789,L6,L1,Astrocyte,Astrocyte
+144790,L6,L6,Astrocyte,Astrocyte
+144791,L6,L6,Oligodendrocyte,Oligodendrocyte
+144792,L6,L5,L6 IT Car3,L6 IT Car3
+144793,L6,L6,Oligodendrocyte,Oligodendrocyte
+144794,L6,L6,Microglia-PVM,Microglia-PVM
+144795,L6,L6,Sst,Sst
+144796,L6,L4,Astrocyte,Astrocyte
+144797,L6,L6,Oligodendrocyte,Oligodendrocyte
+144798,L5,L5,Oligodendrocyte,Oligodendrocyte
+144799,L6,L6,Microglia-PVM,Microglia-PVM
+144800,L6,L6,L6 IT,L5 ET
+144801,L6,L6,Oligodendrocyte,Oligodendrocyte
+144802,L6,L6,L6 IT,L6 IT
+144803,L6,L6,Oligodendrocyte,Oligodendrocyte
+144804,L6,L6,Astrocyte,Astrocyte
+144805,L6,L6,L6 IT,L6 IT
+144806,L6,L6,Astrocyte,Astrocyte
+144807,L6,L6,L6 IT,L6 IT
+144808,L6,L5,Sst,Sst
+144809,L6,L6,Oligodendrocyte,Oligodendrocyte
+144810,L6,L5,Oligodendrocyte,Oligodendrocyte
+144811,L6,L5,Sst,Sst
+144812,L6,L5,Astrocyte,Astrocyte
+144813,L6,L6,L6 CT,L6 CT
+144814,L6,L6,OPC,OPC
+144815,L6,L6,Astrocyte,Astrocyte
+144816,L6,L1,Oligodendrocyte,Oligodendrocyte
+144817,L5,L6,L6 IT Car3,L6 IT Car3
+144818,L6,L4,Oligodendrocyte,Oligodendrocyte
+144819,L6,L5,Endothelial,Endothelial
+144820,L6,L6,L6 IT Car3,L6 IT Car3
+144821,L6,L4,Sst,Sst
+144822,L6,L6,L6 IT,L6 IT
+144823,L6,L5,L5 IT,L5 IT
+144824,L6,L6,Astrocyte,Astrocyte
+144825,L6,L6,L6 IT Car3,L6 IT Car3
+144826,L6,L6,L6 IT Car3,L6 IT Car3
+144827,L6,L6,L5 IT,L6 IT
+144828,L6,L5,L5 IT,L5 IT
+144829,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+144830,L6,L5,L5 IT,L5 IT
+144831,L6,L6,L6 IT Car3,L6 IT Car3
+144832,L6,L5,L6 IT,L5 IT
+144833,L6,L6,Oligodendrocyte,Oligodendrocyte
+144834,L6,L5,L5 IT,L5 IT
+144835,L5,L5,L6 IT Car3,L6 IT Car3
+144836,L6,L6,L6 IT Car3,L6 IT Car3
+144837,L6,L6,Astrocyte,Astrocyte
+144838,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+144839,L5,L6,Astrocyte,Astrocyte
+144840,L5,L5,Oligodendrocyte,Oligodendrocyte
+144841,L6,L6,Oligodendrocyte,Oligodendrocyte
+144842,L6,L6,Oligodendrocyte,Oligodendrocyte
+144843,L5,L5,L5 IT,L5 IT
+144844,L5,L5,L5 IT,L5 IT
+144845,L5,L5,Pvalb,Pvalb
+144846,L5,L5,L5 IT,L5 ET
+144847,L6,L6,L6 IT Car3,L6 IT Car3
+144848,L6,L6,L6 IT Car3,L6 IT Car3
+144849,L6,L6,Oligodendrocyte,Oligodendrocyte
+144850,L6,L6,Oligodendrocyte,Oligodendrocyte
+144851,L6,L4,Endothelial,Endothelial
+144852,L6,L6,L6 IT Car3,L6 IT Car3
+144853,L6,L6,Microglia-PVM,Microglia-PVM
+144854,L5,L5,L5 IT,L5 IT
+144855,L6,L6,L6b,L6b
+144856,L5,L4,Endothelial,Endothelial
+144857,L6,L6,Endothelial,Endothelial
+144858,L6,L6,Oligodendrocyte,Oligodendrocyte
+144859,L6,L6,Oligodendrocyte,Oligodendrocyte
+144860,L6,L6,L6 IT,L6 IT
+144861,L6,L6,Sst,Sst
+144862,L6,L6,Oligodendrocyte,Oligodendrocyte
+144863,L6,L1,Astrocyte,Astrocyte
+144864,L6,L6,L6b,L6b
+144865,L6,L5,Astrocyte,Astrocyte
+144866,L6,L6,Endothelial,Endothelial
+144867,L6,L6,Microglia-PVM,Microglia-PVM
+144868,L6,L6,L6 IT,L6 IT Car3
+144869,L6,L6,Oligodendrocyte,Oligodendrocyte
+144870,L6,L6,Astrocyte,Astrocyte
+144871,L6,L6,L5 IT,L5 IT
+144872,L6,L6,VLMC,VLMC
+144873,L6,L6,Astrocyte,Astrocyte
+144874,L6,L5,L5 IT,L5 IT
+144875,L6,L4,Lamp5 Lhx6,Lamp5
+144876,L6,L6,Oligodendrocyte,Oligodendrocyte
+144877,L6,L5,Endothelial,Endothelial
+144878,L6,L2/3,Lamp5,Lamp5
+144879,L5,L6,Oligodendrocyte,Oligodendrocyte
+144880,L6,L6,L6 IT Car3,L6 IT Car3
+144881,L6,L4,L6 IT Car3,L6 IT Car3
+144882,L5,L6,L6 IT Car3,L6 IT Car3
+144883,L6,L6,L6 IT,L6 IT Car3
+144884,L6,L6,L6 IT Car3,L6 IT Car3
+144885,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+144886,L5,L5,L5 IT,L5 IT
+144887,L5,L6,Endothelial,Endothelial
+144888,L6,L6,L6 IT,L6 IT
+144889,L6,L6,L6 IT,L6 IT
+144890,L5,L6,Astrocyte,Astrocyte
+144891,L6,L6,Oligodendrocyte,Oligodendrocyte
+144892,L5,L6,L6b,L6b
+144893,L6,L6,Astrocyte,Astrocyte
+144894,L6,L6,L6b,L6b
+144895,L5,L5,L5 IT,L5 IT
+144896,L5,L5,L5 IT,L5 IT
+144897,L4,L2/3,Astrocyte,Astrocyte
+144898,L5,L5,L5 IT,L5 IT
+144899,L4,L4,Oligodendrocyte,Oligodendrocyte
+144900,L4,L2/3,Astrocyte,Astrocyte
+144901,L4,L4,Vip,Vip
+144902,L5,L5,Astrocyte,Astrocyte
+144903,L4,L1,Oligodendrocyte,Oligodendrocyte
+144904,L4,L4,L4 IT,L4 IT
+144905,L5,L4,Astrocyte,Astrocyte
+144906,L5,L5,L5 IT,L5 IT
+144907,L4,L4,L5 IT,L5 IT
+144908,L5,L4,VLMC,VLMC
+144909,L4,L5,Oligodendrocyte,Oligodendrocyte
+144910,L4,L4,Oligodendrocyte,Oligodendrocyte
+144911,L5,L5,L5 IT,L5 IT
+144912,L5,L5,Sst,Sst
+144913,L4,L5,Oligodendrocyte,Oligodendrocyte
+144914,L4,L4,Oligodendrocyte,Oligodendrocyte
+144915,L4,L4,L4 IT,L4 IT
+144916,L5,L5,Endothelial,Endothelial
+144917,L5,L2/3,Astrocyte,Astrocyte
+144918,L4,L5,L5 IT,L5 IT
+144919,L5,L5,Oligodendrocyte,Oligodendrocyte
+144920,L5,L4,L5 IT,L4 IT
+144921,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+144922,L4,L5,Microglia-PVM,Microglia-PVM
+144923,L5,L5,Oligodendrocyte,Oligodendrocyte
+144924,L4,L5,L4 IT,L5 IT
+144925,L5,L5,Pvalb,Pvalb
+144926,L4,L2/3,VLMC,VLMC
+144927,L4,L4,L4 IT,L4 IT
+144928,L5,L4,Astrocyte,Astrocyte
+144929,L4,L4,VLMC,VLMC
+144930,L5,L5,VLMC,VLMC
+144931,L4,L5,L5 IT,L5 IT
+144932,L5,L5,L5 IT,L5 IT
+144933,L4,L4,Oligodendrocyte,Oligodendrocyte
+144934,L4,L4,L4 IT,L4 IT
+144935,L5,L4,L5 IT,L4 IT
+144936,L4,L4,L4 IT,L4 IT
+144937,L4,L4,L4 IT,L4 IT
+144938,L4,L4,Sst,Sst
+144939,L4,L4,Oligodendrocyte,Oligodendrocyte
+144940,L4,L5,L5 IT,L5 IT
+144941,L4,L4,L4 IT,L4 IT
+144942,L4,L4,Oligodendrocyte,Oligodendrocyte
+144943,L4,L5,Microglia-PVM,Microglia-PVM
+144944,L4,L5,L4 IT,L4 IT
+144945,L4,L6,Oligodendrocyte,Oligodendrocyte
+144946,L5,L5,L5 IT,L5 IT
+144947,L4,L4,L4 IT,L4 IT
+144948,L4,L5,L5 IT,L5 IT
+144949,L5,L5,L5 IT,L5 IT
+144950,L5,L6,Oligodendrocyte,Oligodendrocyte
+144951,L5,L5,Oligodendrocyte,Oligodendrocyte
+144952,L5,L5,Astrocyte,Astrocyte
+144953,L5,L5,Microglia-PVM,Microglia-PVM
+144954,L4,L1,Oligodendrocyte,Oligodendrocyte
+144955,L4,L4,Astrocyte,Astrocyte
+144956,L4,L5,Astrocyte,Astrocyte
+144957,L4,L5,L5 IT,L5 IT
+144958,L5,L5,Oligodendrocyte,Oligodendrocyte
+144959,L5,L5,Oligodendrocyte,Oligodendrocyte
+144960,L4,L4,L4 IT,L4 IT
+144961,L5,L2/3,Astrocyte,Astrocyte
+144962,L5,L5,L5 IT,L5 IT
+144963,L4,L5,L5 IT,L5 IT
+144964,L5,L5,Sst,Sst
+144965,L5,L2/3,Oligodendrocyte,Oligodendrocyte
+144966,L5,L5,Astrocyte,Astrocyte
+144967,L4,L2/3,Astrocyte,Astrocyte
+144968,L5,L5,Astrocyte,Astrocyte
+144969,L4,L4,Sst,Sst
+144970,L4,L4,L4 IT,L4 IT
+144971,L4,L2/3,Astrocyte,Astrocyte
+144972,L4,L5,L4 IT,L4 IT
+144973,L5,L6,Oligodendrocyte,Oligodendrocyte
+144974,L4,L4,L4 IT,L4 IT
+144975,L5,L5,Astrocyte,Astrocyte
+144976,L4,L5,L5 IT,L5 IT
+144977,L4,L4,L4 IT,L4 IT
+144978,L5,L4,VLMC,VLMC
+144979,L5,L4,Chandelier,Chandelier
+144980,L4,L4,L4 IT,L4 IT
+144981,L5,L4,L5 IT,L4 IT
+144982,L5,L5,Endothelial,Endothelial
+144983,L4,L5,L5 IT,L5 IT
+144984,L4,L1,Microglia-PVM,Microglia-PVM
+144985,L4,L4,L4 IT,L4 IT
+144986,L4,L4,L4 IT,L4 IT
+144987,L4,L4,L4 IT,L4 IT
+144988,L4,L5,OPC,OPC
+144989,L4,L4,L4 IT,L4 IT
+144990,L4,L4,L4 IT,L4 IT
+144991,L4,L5,L4 IT,L5 IT
+144992,L5,L5,L5 IT,L5 IT
+144993,L4,L4,Endothelial,Endothelial
+144994,L4,L5,L5 IT,L5 IT
+144995,L4,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+144996,L4,L5,Astrocyte,Astrocyte
+144997,L4,L5,L4 IT,L4 IT
+144998,L4,L4,L4 IT,L4 IT
+144999,L4,L4,Pvalb,Pvalb
+145000,L4,L5,L5 IT,L5 IT
+145001,L4,L5,L5 IT,L5 IT
+145002,L5,L5,OPC,OPC
+145003,L4,L4,L4 IT,L4 IT
+145004,L4,L5,L5 IT,L5 IT
+145005,L4,L4,L4 IT,L4 IT
+145006,L4,L4,OPC,OPC
+145007,L4,L4,L4 IT,L4 IT
+145008,L4,L4,L4 IT,L4 IT
+145009,L4,L2/3,OPC,OPC
+145010,L4,L5,Astrocyte,Astrocyte
+145011,L4,L4,L4 IT,L4 IT
+145012,L5,L5,L5 IT,L5 IT
+145013,L4,L4,L4 IT,L5 IT
+145014,L4,L5,L5 IT,L5 IT
+145015,L4,L4,L5 IT,L5 IT
+145016,L4,L5,L4 IT,L5 IT
+145017,L4,L4,L4 IT,L4 IT
+145018,L4,L5,Lamp5 Lhx6,Oligodendrocyte
+145019,L5,L2/3,Astrocyte,Astrocyte
+145020,L4,L4,L4 IT,L4 IT
+145021,L4,L5,L6 IT,L6 IT
+145022,L5,L5,Sst,Sst
+145023,L5,L4,Oligodendrocyte,Oligodendrocyte
+145024,L5,L5,L5/6 NP,L5/6 NP
+145025,L5,L5,L5 IT,L5 IT
+145026,L5,L4,Pvalb,Pvalb
+145027,L5,L5,L5 IT,L5 IT
+145028,L4,L5,L5 ET,L5 ET
+145029,L5,L5,L5/6 NP,L5/6 NP
+145030,L4,L5,Astrocyte,Astrocyte
+145031,L4,L5,L5 ET,L5 ET
+145032,L5,L5,Oligodendrocyte,Oligodendrocyte
+145033,L5,L5,L5 IT,L5 IT
+145034,L5,L4,L5 IT,L4 IT
+145035,L5,L5,L5 IT,L5 IT
+145036,L5,L5,L5 IT,L5 IT
+145037,L4,L5,L4 IT,L5 IT
+145038,L5,L5,L5 IT,L5 IT
+145039,L5,L5,Sst,Sst
+145040,L5,L4,Pvalb,Pvalb
+145041,L4,L2/3,Astrocyte,Astrocyte
+145042,L5,L5,L5 IT,L5 IT
+145043,L5,L5,L5/6 NP,L5/6 NP
+145044,L5,L4,Lamp5 Lhx6,Lamp5 Lhx6
+145045,L5,L5,OPC,OPC
+145046,L5,L5,L5 IT,L5 IT
+145047,L5,L5,L5 IT,L5 IT
+145048,L5,L5,Astrocyte,Astrocyte
+145049,L4,L5,L5 IT,L5 IT
+145050,L5,L1,Astrocyte,Astrocyte
+145051,L4,L4,L5 IT,L5 IT
+145052,L5,L5,L5 IT,L5 IT
+145053,L5,L5,L5 IT,L5 IT
+145054,L5,L5,OPC,OPC
+145055,L5,L6,Astrocyte,Astrocyte
+145056,L5,L5,L5 IT,L5 IT
+145057,L5,L5,Astrocyte,Astrocyte
+145058,L5,L5,Astrocyte,Astrocyte
+145059,L5,L5,Oligodendrocyte,Oligodendrocyte
+145060,L5,L6,Oligodendrocyte,Oligodendrocyte
+145061,L5,L6,Astrocyte,Astrocyte
+145062,L5,L5,L5 IT,L5 IT
+145063,L5,L6,Oligodendrocyte,Oligodendrocyte
+145064,L5,L5,L5 IT,L5 IT
+145065,L4,L4,L5 IT,L5 IT
+145066,L5,L6,OPC,OPC
+145067,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+145068,L5,L5,Pvalb,Pvalb
+145069,L5,L5,Endothelial,Endothelial
+145070,L4,L5,L5 IT,L5 IT
+145071,L5,L5,L5 ET,L5 ET
+145072,L5,L2/3,Microglia-PVM,Microglia-PVM
+145073,L5,L2/3,Microglia-PVM,Microglia-PVM
+145074,L4,L4,L4 IT,L4 IT
+145075,L5,L5,L5 IT,L5 IT
+145076,L4,L4,L5 ET,L5 ET
+145077,L4,L5,OPC,OPC
+145078,L5,L5,L5/6 NP,L5/6 NP
+145079,L5,L1,Endothelial,Endothelial
+145080,L5,L4,Sst,Sst
+145081,L5,L6,Microglia-PVM,Sst Chodl
+145082,L5,L5,Astrocyte,Astrocyte
+145083,L5,L6,Oligodendrocyte,Oligodendrocyte
+145084,L5,L5,Endothelial,Endothelial
+145085,L5,L4,VLMC,VLMC
+145086,L5,L5,VLMC,VLMC
+145087,L5,L5,OPC,OPC
+145088,L4,L4,Endothelial,Endothelial
+145089,L5,L2/3,Endothelial,Endothelial
+145090,L5,L5,L5 IT,L5 IT
+145091,L5,L5,L5 IT,L5 IT
+145092,L5,L5,L5 IT,L5 IT
+145093,L4,L1,Endothelial,Endothelial
+145094,L5,L5,VLMC,VLMC
+145095,L5,L5,L5 IT,L5 IT
+145096,L5,L5,Pvalb,Pvalb
+145097,L5,L5,VLMC,VLMC
+145098,L5,L5,L5 IT,L5 IT
+145099,L5,L5,Astrocyte,Astrocyte
+145100,L5,L5,L5 IT,L5 IT
+145101,L5,L5,L5 IT,L5 IT
+145102,L5,L5,L5 IT,L5 IT
+145103,L5,L4,Microglia-PVM,Microglia-PVM
+145104,L5,L5,VLMC,VLMC
+145105,L5,L6,Oligodendrocyte,Oligodendrocyte
+145106,L5,L4,L5 IT,L5 IT
+145107,L4,L6,Astrocyte,Astrocyte
+145108,L5,L2/3,Astrocyte,Astrocyte
+145109,L5,L5,Endothelial,Endothelial
+145110,L5,L4,L5 IT,L5 IT
+145111,L5,L4,L5 IT,L5 IT
+145112,L5,L2/3,Astrocyte,Astrocyte
+145113,L4,L4,Pvalb,Pvalb
+145114,L5,L4,L5 IT,L5 IT
+145115,L5,L6,Endothelial,Endothelial
+145116,L5,L5,L5 IT,L5 IT
+145117,L5,L4,Astrocyte,Astrocyte
+145118,L5,L5,L5 IT,L5 IT
+145119,L4,L5,Astrocyte,Astrocyte
+145120,L5,L5,VLMC,VLMC
+145131,L4,L4,L4 IT,L4 IT
+145132,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145140,L4,L4,Sst,Sst
+145142,L4,L4,Oligodendrocyte,Oligodendrocyte
+145147,L4,L2/3,L4 IT,L4 IT
+145148,L4,L2/3,Sst,Sst
+145149,L4,L5,Oligodendrocyte,Sst
+145153,L4,L4,L4 IT,L4 IT
+145154,L4,L2/3,OPC,OPC
+145158,L2/3,L2/3,L2/3 IT,L2/3 IT
+145159,L4,L4,Astrocyte,Astrocyte
+145160,L4,L4,Microglia-PVM,Microglia-PVM
+145161,L4,L5,OPC,OPC
+145163,L4,L4,L4 IT,L4 IT
+145165,L4,L4,L4 IT,L4 IT
+145166,L2/3,L2/3,L2/3 IT,L2/3 IT
+145167,L4,L6,Endothelial,Endothelial
+145169,L2/3,L2/3,L2/3 IT,L2/3 IT
+145170,L2/3,L2/3,L2/3 IT,L2/3 IT
+145171,L4,L4,L4 IT,L4 IT
+145172,L4,L2/3,Microglia-PVM,Microglia-PVM
+145175,L2/3,L2/3,Microglia-PVM,Oligodendrocyte
+145176,L4,L4,L4 IT,L4 IT
+145177,L4,L4,Microglia-PVM,Microglia-PVM
+145179,L4,L4,VLMC,VLMC
+145181,L4,L4,Pvalb,Pvalb
+145182,L4,L2/3,VLMC,VLMC
+145183,L4,L2/3,Astrocyte,Astrocyte
+145186,L4,L1,Endothelial,Endothelial
+145189,L4,L6,Oligodendrocyte,Oligodendrocyte
+145190,L2/3,L4,L4 IT,L4 IT
+145191,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145192,L4,L4,Oligodendrocyte,Microglia-PVM
+145193,L2/3,L5,L6 IT Car3,L6 IT Car3
+145194,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145195,L2/3,L2/3,L2/3 IT,L2/3 IT
+145196,L2/3,L4,Lamp5,Lamp5
+145197,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+145198,L4,L4,Oligodendrocyte,Oligodendrocyte
+145199,L4,L4,L4 IT,L4 IT
+145200,L2/3,L5,Endothelial,Endothelial
+145201,L2/3,L2/3,Endothelial,Endothelial
+145202,L4,L4,L4 IT,L4 IT
+145203,L4,L4,L4 IT,L4 IT
+145204,L2/3,L4,Sst Chodl,L6 IT Car3
+145205,L2/3,L4,L6 IT,L6 IT
+145206,L4,L4,L4 IT,L4 IT
+145207,L4,L4,L4 IT,L4 IT
+145208,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145209,L4,L4,Pvalb,Pvalb
+145210,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145211,L4,L2/3,Astrocyte,Astrocyte
+145212,L4,L2/3,Sst,Sst
+145213,L2/3,L4,Endothelial,Endothelial
+145214,L2/3,L2/3,Endothelial,Endothelial
+145215,L2/3,L2/3,L2/3 IT,L2/3 IT
+145217,L4,L4,L4 IT,L4 IT
+145218,L4,L2/3,L4 IT,L2/3 IT
+145219,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145220,L4,L6,Endothelial,Endothelial
+145221,L4,L2/3,L2/3 IT,L2/3 IT
+145222,L4,L4,L4 IT,L4 IT
+145223,L4,L4,Oligodendrocyte,Oligodendrocyte
+145224,L4,L4,Endothelial,Microglia-PVM
+145225,L4,L4,L4 IT,L4 IT
+145226,L4,L4,OPC,OPC
+145227,L4,L5,L4 IT,L5 IT
+145228,L4,L4,L4 IT,L4 IT
+145230,L2/3,L2/3,Astrocyte,Astrocyte
+145231,L2/3,L2/3,Astrocyte,Astrocyte
+145232,L2/3,L2/3,L2/3 IT,L2/3 IT
+145233,L4,L4,L4 IT,Oligodendrocyte
+145234,L4,L4,L4 IT,L4 IT
+145235,L4,L4,L4 IT,L4 IT
+145236,L4,L2/3,Astrocyte,Astrocyte
+145237,L4,L4,Oligodendrocyte,Oligodendrocyte
+145238,L4,L4,L4 IT,L4 IT
+145239,L4,L4,L4 IT,L4 IT
+145240,L2/3,L2/3,Astrocyte,Astrocyte
+145241,L4,L2/3,Microglia-PVM,Microglia-PVM
+145242,L4,L6,OPC,OPC
+145243,L4,L4,L4 IT,L4 IT
+145244,L4,L5,Oligodendrocyte,Oligodendrocyte
+145245,L2/3,L1,Vip,Vip
+145246,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145247,L2/3,L5,Vip,Vip
+145248,L4,L4,L4 IT,L4 IT
+145249,L2/3,L2/3,Astrocyte,Astrocyte
+145250,L2/3,L4,Pvalb,Pvalb
+145251,L4,L5,Microglia-PVM,Microglia-PVM
+145252,L4,L6,Sst,Sst
+145253,L4,L4,L4 IT,L4 IT
+145254,L4,L4,Oligodendrocyte,Oligodendrocyte
+145255,L4,L4,Astrocyte,Astrocyte
+145256,L4,L2/3,Microglia-PVM,Microglia-PVM
+145257,L4,L4,Lamp5 Lhx6,Lamp5 Lhx6
+145258,L2/3,L2/3,L2/3 IT,L2/3 IT
+145259,L4,L4,Endothelial,Endothelial
+145260,L4,L4,L4 IT,L4 IT
+145261,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145262,L2/3,L2/3,L2/3 IT,L2/3 IT
+145263,L4,L4,L4 IT,L4 IT
+145264,L4,L4,VLMC,VLMC
+145265,L4,L5,Microglia-PVM,Microglia-PVM
+145266,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145267,L2/3,L2/3,Lamp5,Lamp5
+145268,L4,L2/3,Astrocyte,Astrocyte
+145269,L2/3,L4,Pvalb,Pvalb
+145270,L2/3,L2/3,L2/3 IT,L2/3 IT
+145271,L4,L6,Microglia-PVM,Microglia-PVM
+145272,L4,L5,Oligodendrocyte,Oligodendrocyte
+145273,L4,L2/3,L2/3 IT,L2/3 IT
+145274,L2/3,L4,Pvalb,Pvalb
+145275,L4,L2/3,L2/3 IT,L2/3 IT
+145276,L2/3,L2/3,L2/3 IT,L2/3 IT
+145277,L4,L4,L5 IT,L5 IT
+145278,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+145279,L4,L4,Oligodendrocyte,Oligodendrocyte
+145280,L4,L4,L4 IT,L4 IT
+145281,L4,L4,Oligodendrocyte,Oligodendrocyte
+145282,L2/3,L2/3,Chandelier,Sncg
+145283,L2/3,L2/3,Endothelial,Endothelial
+145284,L2/3,L2/3,Vip,Vip
+145285,L4,L4,L4 IT,L4 IT
+145286,L4,L4,Pvalb,Pvalb
+145287,L4,L1,Astrocyte,Astrocyte
+145288,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145289,L2/3,L2/3,Sst,Sst
+145290,L4,L4,OPC,Oligodendrocyte
+145291,L4,L4,L4 IT,L4 IT
+145292,L2/3,L4,L4 IT,L4 IT
+145293,L2/3,L2/3,Endothelial,Endothelial
+145294,L2/3,L2/3,L2/3 IT,L2/3 IT
+145295,L2/3,L1,Astrocyte,Astrocyte
+145296,L2/3,L2/3,L2/3 IT,L2/3 IT
+145297,L2/3,L2/3,L2/3 IT,L2/3 IT
+145298,L4,L4,L4 IT,L4 IT
+145299,L2/3,L2/3,L2/3 IT,L2/3 IT
+145300,L2/3,L2/3,Vip,Vip
+145301,L2/3,L1,Astrocyte,Astrocyte
+145302,L4,L2/3,Lamp5,Lamp5
+145303,L2/3,L2/3,Endothelial,Endothelial
+145304,L4,L4,Oligodendrocyte,Oligodendrocyte
+145305,L4,L4,Pvalb,Pvalb
+145306,L4,L4,L4 IT,L4 IT
+145307,L4,L4,Chandelier,Chandelier
+145308,L2/3,L2/3,Lamp5 Lhx6,L2/3 IT
+145309,L4,L4,L4 IT,L4 IT
+145310,L2/3,L4,L4 IT,L4 IT
+145311,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145312,L4,L2/3,Endothelial,Endothelial
+145313,L4,L4,Astrocyte,Astrocyte
+145314,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145315,L4,L4,Oligodendrocyte,Oligodendrocyte
+145316,L2/3,L2/3,L4 IT,L4 IT
+145317,L4,L2/3,Astrocyte,Astrocyte
+145318,L2/3,L5,Astrocyte,Astrocyte
+145319,L4,L4,Sst,Sst
+145320,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+145321,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145322,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145323,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145324,L2/3,L2/3,L2/3 IT,L2/3 IT
+145325,L4,L4,L4 IT,L4 IT
+145326,L4,L4,L4 IT,L4 IT
+145327,L2/3,L4,Pvalb,Pvalb
+145328,L2/3,L4,L4 IT,L4 IT
+145329,L2/3,L5,OPC,OPC
+145330,L2/3,L2/3,L2/3 IT,L2/3 IT
+145331,L2/3,L5,Astrocyte,Astrocyte
+145332,L4,L4,L4 IT,L5 IT
+145333,L4,L2/3,L2/3 IT,L2/3 IT
+145334,L4,L2/3,L2/3 IT,L2/3 IT
+145335,L2/3,L2/3,L2/3 IT,L2/3 IT
+145336,L2/3,L2/3,Vip,Vip
+145337,L4,L4,Microglia-PVM,Microglia-PVM
+145338,L2/3,L2/3,Vip,Vip
+145339,L4,L4,L4 IT,L4 IT
+145340,L4,L4,L4 IT,L4 IT
+145341,L4,L4,L2/3 IT,L2/3 IT
+145342,L2/3,L2/3,Pvalb,Pvalb
+145343,L4,L4,L4 IT,L4 IT
+145344,L2/3,L2/3,L2/3 IT,L2/3 IT
+145345,L2/3,L2/3,L2/3 IT,L2/3 IT
+145346,L2/3,L4,VLMC,VLMC
+145347,L2/3,L6,OPC,OPC
+145348,L2/3,L2/3,VLMC,VLMC
+145349,L4,L5,L5 IT,L5 IT
+145350,L4,L2/3,Astrocyte,Astrocyte
+145351,L4,L4,L4 IT,L4 IT
+145352,L4,L2/3,Endothelial,Endothelial
+145353,L4,L4,Endothelial,Endothelial
+145354,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145355,L4,L4,L4 IT,L4 IT
+145356,L4,L5,Oligodendrocyte,Oligodendrocyte
+145357,L4,L6,Oligodendrocyte,Oligodendrocyte
+145358,L4,L5,Astrocyte,Astrocyte
+145359,L2/3,L2/3,L4 IT,L4 IT
+145360,L4,L5,Sst,Sst
+145361,L4,L2/3,Lamp5,Lamp5
+145362,L2/3,L2/3,Astrocyte,Astrocyte
+145363,L4,L4,Astrocyte,Astrocyte
+145364,L4,L4,L4 IT,L4 IT
+145365,L2/3,L4,L6 IT Car3,L5/6 NP
+145366,L2/3,L4,L4 IT,L4 IT
+145367,L4,L4,Pvalb,Pvalb
+145368,L4,L2/3,OPC,OPC
+145369,L4,L2/3,VLMC,VLMC
+145370,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145371,L4,L4,L4 IT,L4 IT
+145372,L2/3,L4,Lamp5 Lhx6,L4 IT
+145373,L4,L4,L4 IT,L4 IT
+145374,L4,L4,L4 IT,L4 IT
+145375,L4,L4,L4 IT,L5 IT
+145376,L4,L5,Oligodendrocyte,Oligodendrocyte
+145377,L4,L4,L4 IT,L4 IT
+145378,L2/3,L2/3,Astrocyte,Astrocyte
+145379,L4,L4,Oligodendrocyte,Oligodendrocyte
+145380,L4,L2/3,Sst,Sst
+145381,L4,L4,Endothelial,Endothelial
+145382,L4,L2/3,Astrocyte,Astrocyte
+145383,L4,L4,L4 IT,Microglia-PVM
+145384,L4,L4,L4 IT,L4 IT
+145385,L4,L4,Sst,Sst
+145386,L4,L4,Lamp5 Lhx6,Lamp5 Lhx6
+145387,L4,L4,L4 IT,L4 IT
+145388,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145389,L4,L4,L4 IT,L4 IT
+145390,L2/3,L2/3,L2/3 IT,L2/3 IT
+145391,L4,L2/3,Astrocyte,Astrocyte
+145392,L4,L4,L4 IT,L6 IT Car3
+145393,L4,L4,L4 IT,L4 IT
+145394,L2/3,L2/3,L2/3 IT,L2/3 IT
+145395,L4,L4,L4 IT,L5 IT
+145396,L2/3,L6,Microglia-PVM,Microglia-PVM
+145397,L4,L4,L4 IT,L4 IT
+145398,L4,L4,L4 IT,L4 IT
+145399,L4,L1,Microglia-PVM,Microglia-PVM
+145400,L2/3,L1,Microglia-PVM,Microglia-PVM
+145401,L4,L2/3,VLMC,VLMC
+145402,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+145403,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145404,L4,L4,L4 IT,L5 IT
+145405,L4,L4,L4 IT,L4 IT
+145406,L4,L5,L4 IT,L5 IT
+145407,L4,L2/3,Astrocyte,Astrocyte
+145408,L4,L2/3,VLMC,VLMC
+145409,L4,L4,L5 IT,L5 IT
+145410,L4,L2/3,Sst,Sst
+145411,L4,L4,L4 IT,L4 IT
+145412,L2/3,L2/3,L2/3 IT,L2/3 IT
+145413,L4,L2/3,Pvalb,Pvalb
+145414,L4,L2/3,L2/3 IT,L2/3 IT
+145415,L4,L4,VLMC,VLMC
+145416,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+145417,L4,L4,L4 IT,L4 IT
+145418,L2/3,L2/3,Lamp5 Lhx6,L4 IT
+145419,L4,L2/3,L4 IT,L4 IT
+145420,L2/3,L4,L2/3 IT,L2/3 IT
+145421,L4,L5,Pvalb,Pvalb
+145422,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+145423,L2/3,L2/3,L2/3 IT,L2/3 IT
+145424,L4,L4,L5 IT,L5 IT
+145425,L4,L4,Sst,Sst
+145426,L2/3,L4,L4 IT,L4 IT
+145525,L2/3,L2/3,L2/3 IT,L2/3 IT
+145530,L2/3,L2/3,L2/3 IT,L2/3 IT
+145540,L2/3,L2/3,OPC,OPC
+145551,L2/3,L2/3,L2/3 IT,L2/3 IT
+145553,L2/3,L2/3,Endothelial,Endothelial
+145554,L2/3,L2/3,Astrocyte,Astrocyte
+145555,L2/3,L1,VLMC,VLMC
+145556,L2/3,L2/3,Lamp5 Lhx6,Astrocyte
+145560,L2/3,L2/3,Endothelial,Endothelial
+145563,L2/3,L2/3,L2/3 IT,L2/3 IT
+145566,L2/3,L1,Astrocyte,Astrocyte
+145568,L2/3,L2/3,Endothelial,Endothelial
+145570,L2/3,L2/3,Pvalb,Pvalb
+145571,L2/3,L2/3,OPC,OPC
+145573,L2/3,L2/3,L2/3 IT,L2/3 IT
+145577,L2/3,L2/3,Astrocyte,Astrocyte
+145579,L2/3,L2/3,L2/3 IT,L2/3 IT
+145580,L2/3,L2/3,OPC,OPC
+145588,L2/3,L1,Microglia-PVM,Microglia-PVM
+145593,L2/3,L2/3,L2/3 IT,L2/3 IT
+145594,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+145597,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145598,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145599,L2/3,L2/3,OPC,OPC
+145600,L2/3,L2/3,L2/3 IT,L2/3 IT
+145603,L2/3,L2/3,Astrocyte,Astrocyte
+145605,L2/3,L1,Oligodendrocyte,Sst Chodl
+145607,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+145608,L2/3,L2/3,L2/3 IT,L2/3 IT
+145609,L2/3,L2/3,Astrocyte,Astrocyte
+145610,L2/3,L4,Sst,Sst
+145611,L2/3,L2/3,VLMC,VLMC
+145612,L2/3,L2/3,L6 IT,L6 IT
+145613,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145615,L2/3,L4,Astrocyte,Astrocyte
+145616,L2/3,L2/3,Pvalb,Pvalb
+145617,L2/3,L2/3,Vip,Vip
+145618,L2/3,L2/3,L2/3 IT,L2/3 IT
+145619,L2/3,L2/3,L2/3 IT,L2/3 IT
+145621,L2/3,L6,Microglia-PVM,Microglia-PVM
+145622,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145623,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145625,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+145626,L2/3,L2/3,Lamp5 Lhx6,L2/3 IT
+145627,L2/3,L1,Microglia-PVM,Microglia-PVM
+145628,L2/3,L2/3,VLMC,VLMC
+145629,L2/3,L2/3,L2/3 IT,L2/3 IT
+145630,L2/3,L4,Pvalb,Pvalb
+145631,L2/3,L2/3,L2/3 IT,L2/3 IT
+145632,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145633,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145634,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+145635,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+145636,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+145637,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145638,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145639,L2/3,L2/3,Endothelial,Endothelial
+145640,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+145641,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145642,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+145643,L2/3,L2/3,Astrocyte,Astrocyte
+145644,L2/3,L2/3,L2/3 IT,L2/3 IT
+145645,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145646,L2/3,L2/3,L2/3 IT,L2/3 IT
+145647,L2/3,L2/3,L2/3 IT,L2/3 IT
+145648,L2/3,L2/3,L2/3 IT,L2/3 IT
+145649,L2/3,L4,Endothelial,Endothelial
+145650,L2/3,L2/3,Vip,Vip
+145651,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+145652,L2/3,L2/3,Vip,Vip
+145653,L2/3,L2/3,L2/3 IT,L2/3 IT
+145654,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+145655,L2/3,L2/3,Sst,Chandelier
+145656,L2/3,L2/3,Astrocyte,Astrocyte
+145657,L2/3,L2/3,L2/3 IT,L2/3 IT
+145658,L2/3,L4,Microglia-PVM,Microglia-PVM
+145659,L2/3,L2/3,Endothelial,Endothelial
+145660,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+145661,L2/3,L2/3,Vip,Vip
+145662,L2/3,L2/3,Endothelial,Endothelial
+145663,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+145947,L2/3,L2/3,Lamp5 Lhx6,Lamp5
+145952,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+147305,L6,L6,Oligodendrocyte,Oligodendrocyte
+147311,L6,L6,Oligodendrocyte,Oligodendrocyte
+147312,L6,L6,L6b,L6b
+147315,L6,L6,Oligodendrocyte,Oligodendrocyte
+147320,L6,L6,Oligodendrocyte,Oligodendrocyte
+147327,L6,L6,Sst Chodl,Microglia-PVM
+147344,L6,L6,Oligodendrocyte,Oligodendrocyte
+147347,L6,L6,Oligodendrocyte,Oligodendrocyte
+147348,L6,L6,L6 IT,L6 IT
+147351,L6,L6,L6 CT,L6 CT
+147361,L6,L6,L6 IT,L6 IT
+147364,L6,L1,Microglia-PVM,Sst Chodl
+147367,L6,L6,L6 IT,L6 IT
+147374,L6,L6,Astrocyte,Astrocyte
+147376,L6,L6,Astrocyte,Astrocyte
+147390,L6,L6,Sst,Sst
+147404,L6,L6,Oligodendrocyte,Oligodendrocyte
+147437,L6,L6,VLMC,VLMC
+147617,L6,L6,Astrocyte,Astrocyte
+147618,L6,L6,Oligodendrocyte,Oligodendrocyte
+147619,L6,L6,Microglia-PVM,Microglia-PVM
+147620,L6,L6,L6 IT,L6 IT
+147621,L6,L6,L6 IT,L6 IT
+147622,L6,L6,Microglia-PVM,Microglia-PVM
+147623,L6,L6,Oligodendrocyte,Oligodendrocyte
+147624,L6,L6,Microglia-PVM,L6 CT
+147625,L6,L6,L6 IT,L6 IT
+147626,L6,L6,L6 IT Car3,L6 IT Car3
+147627,L6,L6,L6 IT Car3,L6 IT Car3
+147628,L6,L6,L6 IT Car3,L6 IT Car3
+147629,L6,L1,Microglia-PVM,Microglia-PVM
+147630,L6,L6,L6 CT,L6 CT
+147631,L6,L6,L6 IT,L6 IT
+147632,L6,L6,Oligodendrocyte,Oligodendrocyte
+147633,L6,L6,L6 CT,L5 ET
+147634,L6,L6,L6 IT,L6 IT
+147635,L6,L6,L6 IT,L6 IT
+147636,L6,L6,L6 IT Car3,L6 IT Car3
+147637,L6,L6,Oligodendrocyte,Oligodendrocyte
+147638,L6,L6,OPC,OPC
+147639,L6,L6,L6 CT,L6 CT
+147640,L6,L6,L6b,L6 CT
+147641,L6,L6,Astrocyte,Astrocyte
+147642,L6,L6,Endothelial,Endothelial
+147643,L6,L6,L6 IT,L6 IT
+147644,L6,L6,L6 IT,L6 IT
+147645,L6,L4,Microglia-PVM,Microglia-PVM
+147646,L6,L6,L6 IT,L6 IT
+147647,L6,L5,L6 IT Car3,L6 IT Car3
+147648,L6,L6,Oligodendrocyte,Oligodendrocyte
+147649,L6,L6,L6 IT,L6 IT
+147650,L6,L6,L6 CT,L6 CT
+147651,L6,L4,Vip,Vip
+147652,L6,L6,L6 IT,L6 IT
+147653,L6,L6,Endothelial,Endothelial
+147654,L6,L6,Oligodendrocyte,Oligodendrocyte
+147655,L6,L6,VLMC,VLMC
+147656,L6,L6,Microglia-PVM,Microglia-PVM
+147657,L6,L6,Pax6,Pax6
+147658,L6,L6,Oligodendrocyte,Oligodendrocyte
+147659,L6,L6,L6 IT,L6 IT
+147660,L6,L6,OPC,OPC
+147661,L6,L6,Oligodendrocyte,Oligodendrocyte
+147662,L6,L6,L6b,L6b
+147663,L6,L6,L6 IT,L6 IT
+147664,L6,L4,Vip,Vip
+147665,L6,L6,Astrocyte,Astrocyte
+147666,L6,L6,L6 IT,L6 IT
+147667,L6,L6,L6 IT,L6 IT
+147668,L6,L6,Oligodendrocyte,Oligodendrocyte
+147669,L6,L6,L6b,L6b
+147670,L6,L4,Astrocyte,Astrocyte
+147671,L6,L6,L6b,L6b
+147672,L6,L6,L6b,L6b
+147673,L6,L6,Oligodendrocyte,Oligodendrocyte
+147674,L6,L6,Astrocyte,Astrocyte
+147675,L6,L6,L6 IT Car3,L6 IT Car3
+147676,L6,L6,L6b,L6b
+147677,L6,L6,Oligodendrocyte,Oligodendrocyte
+147678,L6,L6,L6 IT,L6 IT
+147679,L6,L6,L6 IT,L6 IT
+147680,L6,L6,Microglia-PVM,Microglia-PVM
+147681,L6,L6,Oligodendrocyte,Oligodendrocyte
+147682,L6,L6,L6b,L6b
+147683,L6,L6,Endothelial,Endothelial
+147684,L6,L6,Microglia-PVM,Microglia-PVM
+147685,L6,L6,L6 IT Car3,L6 IT Car3
+147686,L6,L6,L6 IT,L6 IT
+147687,L6,L6,Astrocyte,Astrocyte
+147688,L6,L6,Endothelial,Endothelial
+147689,L6,L6,L6 IT Car3,L6 IT Car3
+147690,L6,L6,Oligodendrocyte,Oligodendrocyte
+147691,L6,L6,Oligodendrocyte,Oligodendrocyte
+147692,L6,L6,Oligodendrocyte,Oligodendrocyte
+147693,L6,L6,L6 IT Car3,L6 IT Car3
+147694,L6,L1,Oligodendrocyte,Oligodendrocyte
+147695,L6,L6,Oligodendrocyte,Oligodendrocyte
+147696,L6,L6,Oligodendrocyte,Oligodendrocyte
+147697,L6,L6,Astrocyte,Astrocyte
+147698,L6,L6,Astrocyte,Astrocyte
+147699,L6,L6,OPC,OPC
+147700,L6,L6,L6 IT,L6 IT
+147701,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+147702,L6,L6,L5 IT,L5 IT
+147703,L6,L6,Oligodendrocyte,Oligodendrocyte
+147704,L6,L6,L6 IT,L6 IT
+147705,L6,L6,Oligodendrocyte,Oligodendrocyte
+147706,L6,L6,L6 CT,L6 CT
+147707,L6,L4,Astrocyte,Astrocyte
+147708,L6,L6,L6 CT,L6 CT
+147709,L6,L6,L6 IT,L6 IT
+147710,L6,L5,L5 IT,L5 IT
+147711,L6,L6,VLMC,Microglia-PVM
+147712,L6,L6,Oligodendrocyte,Lamp5 Lhx6
+147713,L6,L5,Endothelial,Endothelial
+147714,L6,L6,L6b,L6b
+147715,L6,L6,L5 IT,L5 IT
+147716,L6,L6,L6 IT Car3,L6 IT Car3
+147717,L6,L6,L6 CT,L6 CT
+147718,L6,L6,VLMC,VLMC
+147719,L6,L6,VLMC,VLMC
+147720,L6,L6,Oligodendrocyte,Oligodendrocyte
+147721,L6,L6,VLMC,VLMC
+147722,L6,L6,L6 IT,L6 IT
+147723,L6,L6,VLMC,VLMC
+147724,L6,L6,L6 CT,L6 CT
+147725,L6,L6,Oligodendrocyte,Oligodendrocyte
+147726,L6,L6,L6 IT,L6 IT
+147727,L6,L6,Oligodendrocyte,Oligodendrocyte
+147728,L6,L6,L6 IT,L6 IT
+147729,L6,L6,Microglia-PVM,Microglia-PVM
+147730,L6,L6,Oligodendrocyte,Oligodendrocyte
+147731,L6,L6,L6 IT,L6 IT
+147732,L6,L6,VLMC,VLMC
+147733,L6,L6,Astrocyte,Astrocyte
+147734,L6,L6,Microglia-PVM,Microglia-PVM
+147735,L6,L6,Oligodendrocyte,Oligodendrocyte
+147736,L6,L6,Oligodendrocyte,Oligodendrocyte
+147737,L6,L6,L6 IT,L6 IT
+147738,L6,L5,Sst,Sst Chodl
+147739,L6,L6,Astrocyte,Sst Chodl
+147740,L6,L6,Oligodendrocyte,Oligodendrocyte
+147741,L6,L4,Astrocyte,Astrocyte
+147742,L6,L6,Astrocyte,Astrocyte
+147743,L6,L6,L6 IT,L6 IT
+147744,L6,L6,Oligodendrocyte,Oligodendrocyte
+147745,L6,L6,Oligodendrocyte,Oligodendrocyte
+147746,L6,L6,Oligodendrocyte,Oligodendrocyte
+147747,L6,L6,Oligodendrocyte,Oligodendrocyte
+147748,L6,L6,L6 IT,L6 IT
+147749,L6,L6,Oligodendrocyte,Oligodendrocyte
+147750,L6,L6,Oligodendrocyte,Oligodendrocyte
+147751,L6,L6,Oligodendrocyte,Oligodendrocyte
+147752,L6,L6,Oligodendrocyte,Oligodendrocyte
+147753,L6,L6,L6 IT,L6 IT
+147754,L6,L6,L6 CT,L6 CT
+147755,L6,L6,L6b,L6b
+147756,L6,L5,Pvalb,Pvalb
+147757,L6,L6,L6 IT,L6 IT
+147758,L6,L6,L6 CT,L6 CT
+147759,L6,L2/3,Astrocyte,Astrocyte
+147760,L6,L6,Microglia-PVM,Microglia-PVM
+147761,L6,L6,Oligodendrocyte,Oligodendrocyte
+147762,L6,L6,L6 CT,L6 CT
+147763,L6,L6,L6 CT,L6 CT
+147764,L6,L6,L6 CT,L6 CT
+147765,L6,L5,L5 IT,L5 IT
+147766,L6,L6,L6 IT Car3,L6 IT Car3
+147767,L6,L4,Astrocyte,Astrocyte
+147768,L6,L6,L6 IT Car3,L6 IT Car3
+147769,L6,L6,L6 IT,L6 IT
+147770,L6,L6,L6 IT Car3,L6 IT Car3
+147771,L6,L6,L6b,L6b
+147773,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+147774,L6,L6,L6 CT,L6 CT
+147775,L6,L6,Oligodendrocyte,Oligodendrocyte
+147776,L6,L6,Oligodendrocyte,Oligodendrocyte
+147778,L6,L6,L6 IT Car3,L6 IT Car3
+147779,L6,L6,L6 IT,L6 IT
+147780,L6,L6,Pvalb,Pvalb
+147781,L6,L1,Microglia-PVM,Microglia-PVM
+147782,L6,L6,L6 IT,L6 IT
+147783,L6,L6,Astrocyte,Astrocyte
+147784,L6,L6,VLMC,VLMC
+147785,L6,L5,Endothelial,Endothelial
+147786,L6,L6,VLMC,VLMC
+147787,L6,L6,Oligodendrocyte,Oligodendrocyte
+147788,L6,L6,L6b,L6b
+147789,L6,L6,L6 IT Car3,L6 IT Car3
+147791,L6,L6,Oligodendrocyte,Oligodendrocyte
+147792,L6,L6,L6 IT,L6 IT
+147793,L6,L1,Oligodendrocyte,Oligodendrocyte
+147795,L6,L6,L6 IT Car3,L6 IT Car3
+147797,L6,L5,Astrocyte,Astrocyte
+147798,L6,L6,L6 IT,L6 IT
+147799,L6,L5,L5 IT,L5 IT
+147801,L6,L6,Astrocyte,Astrocyte
+147802,L6,L6,L6 IT,L6 IT
+147803,L6,L6,Microglia-PVM,Microglia-PVM
+147805,L6,L6,L6 IT,L6 IT Car3
+147806,L6,L2/3,Oligodendrocyte,Astrocyte
+147807,L6,L6,Oligodendrocyte,Oligodendrocyte
+147808,L6,L5,Astrocyte,Astrocyte
+147809,L6,L6,Pvalb,Pvalb
+147811,L6,L6,Oligodendrocyte,Oligodendrocyte
+147813,L6,L6,L6 IT,L6 IT
+147814,L6,L6,Microglia-PVM,Microglia-PVM
+147816,L6,L6,L6 CT,L6 CT
+147821,L6,L6,L6 CT,L6 CT
+147823,L6,L5,Astrocyte,Astrocyte
+147826,L6,L4,Vip,Vip
+147838,L6,L6,Endothelial,Endothelial
+147839,L6,L6,L6b,L5/6 NP
+147840,L6,L6,L6 IT Car3,L6 IT Car3
+147842,L6,L6,L6 IT,L6 IT
+147844,L6,L6,L6 IT Car3,L6 IT Car3
+147845,L6,L6,Oligodendrocyte,Oligodendrocyte
+147846,L6,L6,L6b,L6b
+147848,L6,L6,L6b,L6 CT
+147852,L6,L6,L6 IT Car3,L6 IT Car3
+147855,L6,L6,Oligodendrocyte,Oligodendrocyte
+147857,L6,L6,L6 IT Car3,L6 IT Car3
+147862,L6,L5,Lamp5 Lhx6,Lamp5 Lhx6
+147866,L6,L6,Astrocyte,Astrocyte
+147870,L6,L6,L6b,L6b
+147871,L6,L6,L6 IT Car3,L6 IT Car3
+147874,L6,L6,L6b,L6b
+147875,L6,L6,L6 IT Car3,L6 IT Car3
+147883,L6,L2/3,Oligodendrocyte,Oligodendrocyte
+147884,L6,L6,Oligodendrocyte,Oligodendrocyte
+147885,L6,L6,L6 IT,L6 IT
+147889,L6,L6,Sst,Sst
+147897,L6,L6,L6 IT,L6 IT
+147900,L6,L6,L6b,L6b
+147941,L6,L6,Microglia-PVM,Microglia-PVM
+147942,L6,L6,L5 IT,L5 IT
+147943,L6,L6,Astrocyte,Astrocyte
+147944,L5,L6,L6b,L6b
+147945,L5,L6,Oligodendrocyte,Oligodendrocyte
+147946,L6,L6,OPC,OPC
+147947,L6,L5,L5 IT,L5 IT
+147948,L6,L6,Endothelial,Endothelial
+147949,L6,L5,Pvalb,Pvalb
+147950,L5,L5,Oligodendrocyte,Oligodendrocyte
+147951,L5,L5,VLMC,VLMC
+147952,L6,L1,Microglia-PVM,Microglia-PVM
+147953,L6,L4,Microglia-PVM,Microglia-PVM
+147954,L6,L5,Oligodendrocyte,Oligodendrocyte
+147955,L6,L5,Sst,Sst
+147956,L6,L5,L5/6 NP,L5/6 NP
+147957,L6,L6,Oligodendrocyte,Oligodendrocyte
+147958,L6,L5,L5 IT,L5 IT
+147959,L6,L6,L6 IT Car3,L6 IT Car3
+147960,L5,L5,L5 IT,L5 IT
+147961,L6,L6,L6 IT Car3,L6 IT Car3
+147962,L6,L6,L6 IT Car3,L6 IT Car3
+147963,L5,L5,Oligodendrocyte,Oligodendrocyte
+147964,L5,L5,L5 IT,L5 IT
+147965,L6,L1,Sst Chodl,Sst Chodl
+147966,L5,L6,Endothelial,Endothelial
+147967,L6,L6,Oligodendrocyte,Oligodendrocyte
+147968,L5,L6,Astrocyte,Astrocyte
+147969,L5,L5,L5 IT,L5 IT
+147970,L6,L6,L5 IT,L5 IT
+147971,L5,L5,L5 IT,L5 IT
+147972,L6,L6,L6 IT,L6 IT
+147973,L6,L6,Oligodendrocyte,Oligodendrocyte
+147974,L5,L6,Astrocyte,Astrocyte
+147975,L6,L6,L6 IT,L6 IT
+147976,L6,L6,Microglia-PVM,Microglia-PVM
+147977,L5,L5,Oligodendrocyte,Oligodendrocyte
+147978,L5,L5,Astrocyte,Astrocyte
+147979,L6,L5,L5 IT,L5 IT
+147980,L5,L6,Oligodendrocyte,Oligodendrocyte
+147981,L5,L5,L5 IT,L5 IT
+147982,L6,L5,Astrocyte,Astrocyte
+147983,L5,L5,Pvalb,Pvalb
+147984,L5,L6,Oligodendrocyte,Oligodendrocyte
+147985,L6,L5,L6 IT,L5 IT
+147986,L6,L6,L6b,L6b
+147987,L5,L5,Pvalb,Pvalb
+147988,L6,L6,L6 IT,L6 IT
+147989,L6,L5,L6 IT,L5 ET
+147990,L6,L4,Microglia-PVM,Microglia-PVM
+147991,L5,L5,L5 IT,L5 IT
+147992,L6,L5,VLMC,VLMC
+147993,L6,L5,L5 IT,L5 IT
+147994,L5,L6,Oligodendrocyte,Oligodendrocyte
+147995,L5,L4,Oligodendrocyte,Oligodendrocyte
+147996,L5,L6,Microglia-PVM,Microglia-PVM
+147997,L5,L5,Astrocyte,Astrocyte
+147998,L6,L5,L5 IT,L5 IT
+147999,L6,L6,L6 IT,L6 IT
+148000,L6,L6,L6 IT,L6 IT
+148001,L5,L5,L5 IT,L5 IT
+148002,L6,L6,Astrocyte,Astrocyte
+148003,L6,L6,Microglia-PVM,Microglia-PVM
+148004,L6,L6,L6 IT Car3,L6 IT Car3
+148005,L6,L6,Oligodendrocyte,Oligodendrocyte
+148006,L6,L5,Microglia-PVM,Microglia-PVM
+148007,L6,L5,Oligodendrocyte,Oligodendrocyte
+148008,L6,L6,Oligodendrocyte,Oligodendrocyte
+148009,L6,L6,Oligodendrocyte,Oligodendrocyte
+148010,L5,L6,Oligodendrocyte,Oligodendrocyte
+148011,L6,L6,L6 IT Car3,L6 IT Car3
+148012,L5,L5,Astrocyte,Astrocyte
+148013,L5,L5,L5 IT,L5 IT
+148014,L5,L5,Oligodendrocyte,Oligodendrocyte
+148015,L6,L6,L6 CT,L6 CT
+148016,L6,L6,L6b,L6b
+148017,L6,L6,L6 IT,L6 IT
+148018,L6,L6,L6 IT Car3,L6 IT Car3
+148019,L5,L5,L5 IT,L5 IT
+148020,L6,L1,Oligodendrocyte,Oligodendrocyte
+148021,L6,L6,Oligodendrocyte,Oligodendrocyte
+148022,L6,L6,VLMC,VLMC
+148023,L6,L6,L6 IT Car3,L6 IT Car3
+148024,L6,L6,Astrocyte,Astrocyte
+148025,L6,L6,L6 IT Car3,L6 IT Car3
+148026,L6,L6,Oligodendrocyte,Oligodendrocyte
+148027,L5,L5,L5 IT,L5 IT
+148028,L6,L6,Microglia-PVM,Microglia-PVM
+148029,L6,L6,Endothelial,Astrocyte
+148030,L6,L5,Oligodendrocyte,Oligodendrocyte
+148031,L5,L5,L5 IT,L5 IT
+148032,L6,L6,L6b,L6 CT
+148033,L6,L6,VLMC,VLMC
+148034,L6,L5,L5 IT,L5 IT
+148035,L6,L2/3,L5 ET,L5 ET
+148036,L6,L6,L6 IT Car3,L6 IT Car3
+148037,L5,L5,L5 IT,L5 IT
+148038,L6,L6,Microglia-PVM,Microglia-PVM
+148039,L5,L4,Oligodendrocyte,Oligodendrocyte
+148040,L6,L6,L6 IT,L6 IT
+148041,L5,L6,Endothelial,Endothelial
+148042,L5,L5,Sst,Sst
+148043,L5,L6,Microglia-PVM,Microglia-PVM
+148044,L5,L5,Endothelial,Endothelial
+148045,L5,L6,Oligodendrocyte,Oligodendrocyte
+148046,L6,L4,Astrocyte,Astrocyte
+148047,L5,L6,Oligodendrocyte,Oligodendrocyte
+148048,L5,L5,L5 IT,L5 IT
+148049,L6,L5,L5 IT,L5 ET
+148050,L5,L2/3,Astrocyte,Astrocyte
+148051,L5,L5,Microglia-PVM,Microglia-PVM
+148052,L6,L6,L6 IT Car3,L6 IT Car3
+148053,L5,L4,Endothelial,Endothelial
+148054,L5,L6,L6b,Oligodendrocyte
+148055,L5,L4,Oligodendrocyte,Oligodendrocyte
+148056,L6,L5,L5 ET,L5 ET
+148057,L5,L4,L5 ET,Oligodendrocyte
+148058,L6,L6,Astrocyte,Astrocyte
+148059,L5,L5,Astrocyte,Astrocyte
+148060,L5,L5,L5/6 NP,L5/6 NP
+148061,L5,L2/3,Oligodendrocyte,Oligodendrocyte
+148062,L5,L5,Sst,Sst
+148063,L5,L6,Oligodendrocyte,Oligodendrocyte
+148064,L6,L6,L6b,L6b
+148065,L6,L5,Astrocyte,Astrocyte
+148066,L5,L6,Microglia-PVM,Microglia-PVM
+148067,L5,L1,Oligodendrocyte,Oligodendrocyte
+148068,L5,L5,Endothelial,Endothelial
+148069,L5,L5,L5 IT,L5 IT
+148070,L6,L6,L5 ET,L5 ET
+148071,L6,L6,L6 IT Car3,L6 IT Car3
+148072,L5,L4,Microglia-PVM,Microglia-PVM
+148073,L6,L1,Astrocyte,Astrocyte
+148074,L5,L4,L5 IT,L5 IT
+148075,L6,L6,Oligodendrocyte,Oligodendrocyte
+148076,L6,L5,L5 IT,L5 IT
+148077,L5,L4,Endothelial,Endothelial
+148078,L5,L5,Sst,Sst
+148079,L5,L5,L6 IT,L6 IT
+148080,L6,L6,L6 IT,L6 IT
+148081,L5,L5,L5 IT,L5 IT
+148082,L5,L5,L5/6 NP,L5/6 NP
+148083,L6,L6,L6 IT Car3,L6 IT Car3
+148084,L6,L6,Oligodendrocyte,L6b
+148085,L6,L6,Astrocyte,Astrocyte
+148086,L6,L6,Astrocyte,Astrocyte
+148087,L6,L6,Endothelial,Endothelial
+148088,L5,L5,L5 IT,L5 IT
+148089,L5,L4,Oligodendrocyte,Oligodendrocyte
+148090,L6,L6,Astrocyte,Astrocyte
+148091,L6,L6,L6b,L6b
+148092,L5,L6,Microglia-PVM,Microglia-PVM
+148093,L5,L5,Oligodendrocyte,Oligodendrocyte
+148094,L5,L5,L5 IT,L5 IT
+148095,L6,L5,L5/6 NP,L5/6 NP
+148096,L5,L6,L6 IT Car3,L6 IT Car3
+148097,L5,L2/3,Astrocyte,Astrocyte
+148098,L6,L5,Oligodendrocyte,Oligodendrocyte
+148099,L5,L5,Oligodendrocyte,Oligodendrocyte
+148100,L5,L6,VLMC,Microglia-PVM
+148101,L6,L6,Lamp5 Lhx6,Lamp5 Lhx6
+148102,L6,L5,L5 IT,L5 IT
+148103,L5,L5,L5 IT,L5 IT
+148104,L5,L6,Oligodendrocyte,Oligodendrocyte
+148105,L6,L6,Oligodendrocyte,Oligodendrocyte
+148106,L5,L5,L5 IT,L5 IT
+148107,L6,L5,L5 IT,L5 IT
+148108,L5,L5,Astrocyte,Astrocyte
+148109,L5,L6,Oligodendrocyte,Oligodendrocyte
+148110,L5,L6,VLMC,VLMC
+148111,L5,L5,L5 IT,L5 IT
+148112,L6,L6,Oligodendrocyte,Oligodendrocyte
+148113,L5,L5,L6 IT Car3,L6 IT Car3
+148114,L5,L5,Endothelial,Endothelial
+148115,L5,L5,L5 IT,L5 IT
+148116,L6,L6,Oligodendrocyte,Oligodendrocyte
+148117,L5,L5,Oligodendrocyte,Oligodendrocyte
+148118,L5,L6,Astrocyte,Astrocyte
+148119,L5,L6,OPC,OPC
+148120,L5,L2/3,Pvalb,Chandelier
+148121,L6,L6,Oligodendrocyte,Oligodendrocyte
+148122,L5,L5,L5 IT,L5 IT
+148123,L6,L6,Sst,Sst
+148124,L6,L5,Endothelial,Endothelial
+148125,L5,L4,L5 IT,L4 IT
+148126,L5,L6,Astrocyte,Astrocyte
+148127,L6,L5,L5 IT,L6 IT Car3
+148128,L5,L5,L5 IT,L5 IT
+148129,L6,L6,Oligodendrocyte,Oligodendrocyte
+148130,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148131,L6,L6,VLMC,VLMC
+148132,L6,L6,Microglia-PVM,Microglia-PVM
+148133,L6,L5,Oligodendrocyte,Oligodendrocyte
+148134,L5,L5,L5 IT,L5 IT
+148135,L5,L5,L5 IT,L5 IT
+148136,L5,L5,Oligodendrocyte,Oligodendrocyte
+148137,L5,L5,L5 IT,L5 IT
+148138,L6,L6,L6 CT,L6 CT
+148139,L6,L6,Pvalb,Pvalb
+148140,L6,L6,Endothelial,Endothelial
+148141,L5,L5,L5 IT,L5 IT
+148142,L5,L4,Pvalb,Pvalb
+148143,L5,L5,L6 IT,Oligodendrocyte
+148144,L6,L6,Astrocyte,Astrocyte
+148145,L6,L6,Oligodendrocyte,Oligodendrocyte
+148146,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148147,L5,L5,L6 IT,L6 IT
+148148,L5,L5,L5 IT,L5 IT
+148149,L6,L6,Astrocyte,Astrocyte
+148150,L5,L2/3,Pvalb,Pvalb
+148151,L5,L6,Astrocyte,Astrocyte
+148152,L6,L6,L6 CT,L6 CT
+148153,L5,L5,Endothelial,Endothelial
+148154,L5,L5,L6 IT,L6 IT
+148155,L5,L4,Microglia-PVM,Microglia-PVM
+148156,L5,L5,Astrocyte,Astrocyte
+148157,L6,L6,L6 IT Car3,L6 IT Car3
+148158,L6,L6,OPC,OPC
+148159,L6,L6,L6 IT Car3,L6 IT Car3
+148160,L5,L5,Endothelial,Endothelial
+148161,L5,L6,Oligodendrocyte,Oligodendrocyte
+148162,L5,L5,L5 IT,L5 IT
+148163,L5,L2/3,Endothelial,Endothelial
+148164,L6,L5,Sst,Sst
+148165,L6,L6,Astrocyte,Astrocyte
+148166,L5,L5,Oligodendrocyte,Oligodendrocyte
+148167,L5,L5,L5/6 NP,L5/6 NP
+148168,L5,L1,Microglia-PVM,Microglia-PVM
+148169,L5,L6,Oligodendrocyte,Oligodendrocyte
+148170,L5,L5,L5 IT,L5 IT
+148171,L5,L5,Endothelial,VLMC
+148172,L6,L6,Lamp5 Lhx6,Sst Chodl
+148173,L6,L6,Microglia-PVM,Microglia-PVM
+148174,L5,L5,L5 IT,L5 IT
+148175,L5,L5,L5/6 NP,L5/6 NP
+148176,L6,L6,Vip,Vip
+148177,L5,L5,Oligodendrocyte,Oligodendrocyte
+148178,L5,L5,L6b,L6b
+148179,L5,L5,L5 IT,L5 ET
+148180,L5,L4,Pvalb,Pvalb
+148181,L5,L5,L5 IT,L5 IT
+148182,L6,L4,VLMC,VLMC
+148183,L5,L5,Microglia-PVM,Microglia-PVM
+148184,L5,L6,L6 IT,L6 IT
+148185,L5,L5,VLMC,VLMC
+148186,L5,L4,Microglia-PVM,Microglia-PVM
+148187,L5,L5,L5 IT,L5 IT
+148188,L5,L5,Oligodendrocyte,Oligodendrocyte
+148189,L6,L6,Pvalb,Pvalb
+148190,L6,L2/3,Endothelial,Endothelial
+148191,L5,L5,Astrocyte,Astrocyte
+148192,L5,L4,Pvalb,Pvalb
+148193,L5,L5,L5 IT,L5 IT
+148194,L5,L5,Microglia-PVM,Microglia-PVM
+148195,L5,L5,L5 IT,L5 IT
+148196,L6,L6,Astrocyte,Microglia-PVM
+148197,L5,L4,Microglia-PVM,Microglia-PVM
+148198,L6,L6,L6b,L6b
+148199,L5,L5,L5 IT,L5 IT
+148200,L5,L5,L5 IT,L5 IT
+148201,L6,L6,Astrocyte,Astrocyte
+148202,L6,L6,Astrocyte,Astrocyte
+148203,L5,L4,Microglia-PVM,Microglia-PVM
+148204,L5,L6,L5 IT,L5 IT
+148205,L5,L4,Lamp5 Lhx6,Lamp5 Lhx6
+148206,L5,L5,Oligodendrocyte,Oligodendrocyte
+148207,L6,L6,Oligodendrocyte,Oligodendrocyte
+148208,L5,L4,Astrocyte,Astrocyte
+148209,L5,L5,L5 IT,L5 IT
+148210,L5,L6,Oligodendrocyte,Oligodendrocyte
+148211,L5,L4,Oligodendrocyte,Oligodendrocyte
+148212,L5,L5,Sst,Sst
+148213,L6,L6,Astrocyte,Astrocyte
+148214,L5,L4,Endothelial,Endothelial
+148215,L6,L6,Astrocyte,Astrocyte
+148216,L5,L5,L5/6 NP,L5/6 NP
+148217,L5,L6,Oligodendrocyte,Oligodendrocyte
+148218,L5,L5,L5 IT,L5 IT
+148219,L6,L6,Sst,Sst
+148220,L5,L5,Microglia-PVM,Microglia-PVM
+148221,L5,L6,Microglia-PVM,Microglia-PVM
+148222,L5,L6,Oligodendrocyte,Oligodendrocyte
+148223,L5,L2/3,Endothelial,Endothelial
+148224,L6,L6,L6 IT Car3,L6 IT Car3
+148225,L6,L5,L5 IT,L5 IT
+148226,L5,L5,L5 IT,L5 IT
+148227,L5,L5,VLMC,VLMC
+148228,L5,L5,L5 IT,L5 IT
+148229,L5,L5,Oligodendrocyte,Oligodendrocyte
+148230,L5,L5,L5 IT,L5 IT
+148231,L5,L5,Pvalb,Pvalb
+148232,L5,L6,Sst,Sst
+148233,L5,L5,Oligodendrocyte,Oligodendrocyte
+148234,L5,L5,L6 IT,L6 IT
+148235,L5,L6,Sst,Vip
+148236,L5,L4,L5 IT,L5 IT
+148237,L5,L4,Oligodendrocyte,Oligodendrocyte
+148238,L5,L6,Oligodendrocyte,Oligodendrocyte
+148239,L5,L6,OPC,OPC
+148240,L5,L5,Oligodendrocyte,Oligodendrocyte
+148241,L6,L6,L6 IT,L6 IT
+148242,L5,L5,L5 IT,L5 IT
+148243,L5,L5,Oligodendrocyte,Oligodendrocyte
+148244,L4,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148245,L4,L4,L4 IT,L4 IT
+148246,L4,L4,L4 IT,L4 IT
+148247,L5,L5,Sst,Sst
+148248,L5,L4,Oligodendrocyte,Oligodendrocyte
+148249,L5,L5,L5 IT,L5 IT
+148250,L5,L2/3,Vip,Vip
+148251,L4,L5,Astrocyte,Astrocyte
+148252,L4,L4,Pvalb,Pvalb
+148253,L5,L5,Oligodendrocyte,Oligodendrocyte
+148254,L4,L4,Oligodendrocyte,Oligodendrocyte
+148255,L5,L5,Oligodendrocyte,Oligodendrocyte
+148256,L4,L5,L5 IT,L5 IT
+148257,L4,L6,OPC,OPC
+148258,L5,L5,L5 IT,L5 IT
+148259,L5,L4,L5 IT,L5 IT
+148260,L5,L5,Endothelial,Endothelial
+148261,L5,L5,L5 IT,L5 IT
+148262,L5,L5,VLMC,VLMC
+148263,L5,L4,VLMC,VLMC
+148264,L4,L4,L4 IT,L5 IT
+148265,L5,L2/3,Astrocyte,Astrocyte
+148266,L5,L5,L5 IT,L5 IT
+148267,L5,L5,Oligodendrocyte,Oligodendrocyte
+148268,L4,L1,Astrocyte,Astrocyte
+148269,L4,L4,Oligodendrocyte,Oligodendrocyte
+148270,L4,L5,Oligodendrocyte,Oligodendrocyte
+148271,L4,L4,L4 IT,L4 IT
+148272,L5,L5,L5 IT,L5 IT
+148273,L5,L5,L5 IT,L5 IT
+148274,L5,L4,Vip,Vip
+148275,L5,L4,L5 IT,L5 IT
+148276,L5,L1,Microglia-PVM,Microglia-PVM
+148277,L4,L4,Oligodendrocyte,Oligodendrocyte
+148278,L5,L4,Oligodendrocyte,Oligodendrocyte
+148279,L4,L4,L4 IT,L4 IT
+148280,L5,L4,Oligodendrocyte,Oligodendrocyte
+148281,L4,L4,L4 IT,L4 IT
+148282,L5,L6,Microglia-PVM,Microglia-PVM
+148283,L4,L5,L5 IT,L5 IT
+148284,L4,L5,L5 IT,L5 IT
+148285,L5,L5,Pvalb,Pvalb
+148286,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148287,L5,L5,Oligodendrocyte,Oligodendrocyte
+148288,L4,L5,Astrocyte,Astrocyte
+148289,L4,L4,L4 IT,L4 IT
+148290,L4,L4,L5 IT,L5 IT
+148291,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148292,L4,L5,Oligodendrocyte,Oligodendrocyte
+148293,L5,L5,L5/6 NP,L5/6 NP
+148294,L4,L4,L4 IT,L4 IT
+148295,L5,L4,L5 IT,L5 IT
+148296,L5,L5,L5 IT,L5 IT
+148297,L4,L4,L4 IT,L4 IT
+148298,L4,L4,L4 IT,L4 IT
+148299,L5,L5,Astrocyte,Astrocyte
+148300,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148301,L4,L4,Oligodendrocyte,Oligodendrocyte
+148302,L5,L5,L5/6 NP,L5/6 NP
+148303,L5,L6,Lamp5 Lhx6,Lamp5 Lhx6
+148304,L5,L5,L5 IT,L5 IT
+148305,L5,L6,L6 IT Car3,L6 IT Car3
+148306,L4,L4,Oligodendrocyte,Oligodendrocyte
+148307,L5,L4,Oligodendrocyte,Oligodendrocyte
+148308,L4,L5,L4 IT,L4 IT
+148309,L5,L5,L5/6 NP,L5/6 NP
+148310,L5,L5,L5/6 NP,L5/6 NP
+148311,L4,L4,L4 IT,L4 IT
+148312,L4,L4,L5 IT,L4 IT
+148313,L4,L5,L5 IT,L5 IT
+148314,L5,L5,L5 IT,L5 IT
+148315,L5,L6,Astrocyte,Astrocyte
+148316,L4,L4,L4 IT,L4 IT
+148317,L5,L5,L5 IT,L5 IT
+148318,L4,L5,L5 IT,L5 IT
+148319,L4,L5,L5 IT,L5 IT
+148320,L4,L4,L4 IT,L4 IT
+148321,L5,L6,Astrocyte,Astrocyte
+148322,L4,L4,L4 IT,L4 IT
+148323,L4,L5,OPC,OPC
+148324,L5,L6,Oligodendrocyte,Oligodendrocyte
+148325,L5,L5,Sst,Sst
+148326,L4,L5,L5 ET,L5 ET
+148327,L5,L4,Microglia-PVM,Microglia-PVM
+148328,L4,L5,L5 IT,L5 IT
+148329,L4,L5,L5 IT,L5 IT
+148330,L4,L4,L4 IT,L4 IT
+148331,L4,L4,VLMC,VLMC
+148332,L4,L5,L5 ET,L5 ET
+148333,L5,L4,Endothelial,Endothelial
+148334,L4,L4,L4 IT,L4 IT
+148335,L5,L4,Endothelial,Endothelial
+148336,L5,L5,Lamp5,Sst Chodl
+148337,L4,L5,L5 IT,L5 IT
+148338,L4,L5,Oligodendrocyte,Oligodendrocyte
+148339,L4,L5,L5 IT,L5 IT
+148340,L5,L5,Oligodendrocyte,Oligodendrocyte
+148341,L5,L5,L5 IT,L5 IT
+148342,L4,L4,L4 IT,L5 IT
+148343,L5,L5,L5 IT,L5 ET
+148344,L5,L1,Microglia-PVM,Microglia-PVM
+148345,L4,L4,L4 IT,L4 IT
+148346,L4,L4,L5 IT,L5 IT
+148347,L5,L6,Oligodendrocyte,Oligodendrocyte
+148348,L4,L2/3,Sst,Sst
+148349,L4,L4,L4 IT,L4 IT
+148350,L5,L5,L5 IT,L5 IT
+148351,L4,L4,L4 IT,L4 IT
+148352,L5,L2/3,Astrocyte,Astrocyte
+148353,L5,L5,Oligodendrocyte,Oligodendrocyte
+148354,L5,L5,Pvalb,Pvalb
+148355,L5,L6,Endothelial,L6 IT
+148356,L5,L5,L5 IT,L5 IT
+148357,L4,L5,L5 IT,L5 IT
+148358,L4,L4,L4 IT,L4 IT
+148359,L4,L5,L5 IT,L5 IT
+148360,L5,L4,Sst Chodl,Microglia-PVM
+148361,L5,L4,Oligodendrocyte,Oligodendrocyte
+148362,L4,L4,L4 IT,L4 IT
+148363,L5,L5,Oligodendrocyte,Oligodendrocyte
+148364,L5,L5,L5 IT,L5 IT
+148365,L4,L4,L4 IT,L4 IT
+148366,L5,L5,Oligodendrocyte,Oligodendrocyte
+148367,L5,L5,L5 IT,L5 IT
+148368,L4,L4,Lamp5,Lamp5
+148369,L5,L6,Oligodendrocyte,Oligodendrocyte
+148370,L4,L4,L4 IT,L4 IT
+148371,L5,L5,L5 IT,L5 IT
+148372,L5,L2/3,Microglia-PVM,Microglia-PVM
+148373,L5,L5,L5 IT,L5 IT
+148374,L5,L5,Microglia-PVM,Microglia-PVM
+148375,L5,L5,Astrocyte,Astrocyte
+148376,L5,L5,L5 IT,L5 IT
+148377,L5,L5,L5 IT,L5 IT
+148378,L4,L1,Microglia-PVM,Astrocyte
+148379,L5,L5,L5 IT,L5 IT
+148380,L4,L4,L4 IT,L5 IT
+148381,L5,L4,L5 IT,L4 IT
+148382,L5,L6,Astrocyte,Astrocyte
+148383,L5,L5,L5 IT,L5 IT
+148384,L5,L2/3,OPC,OPC
+148385,L4,L5,Microglia-PVM,Microglia-PVM
+148386,L4,L4,L4 IT,L4 IT
+148387,L5,L5,L5 IT,L5 IT
+148388,L4,L5,Pvalb,Pvalb
+148389,L5,L5,L5 IT,L5 IT
+148390,L4,L5,OPC,OPC
+148391,L4,L4,Sst,Sst
+148392,L5,L5,L5 IT,L5 IT
+148393,L4,L4,Pvalb,Pvalb
+148394,L5,L5,L5 IT,L5 IT
+148395,L5,L4,L5 IT,L4 IT
+148396,L4,L5,Oligodendrocyte,Oligodendrocyte
+148397,L4,L4,L4 IT,L4 IT
+148398,L5,L5,L5 IT,L5 IT
+148399,L4,L5,L5 IT,L5 IT
+148400,L4,L4,L4 IT,L4 IT
+148401,L5,L5,L5 IT,L5 IT
+148402,L5,L5,Endothelial,Endothelial
+148403,L5,L5,L5 IT,L5 IT
+148404,L5,L5,Endothelial,Endothelial
+148405,L5,L5,L5 IT,L5 IT
+148406,L4,L4,L4 IT,L4 IT
+148407,L4,L4,L4 IT,L4 IT
+148408,L5,L5,L6 IT Car3,L6 IT Car3
+148409,L5,L4,Lamp5 Lhx6,Lamp5 Lhx6
+148410,L4,L4,L4 IT,L4 IT
+148411,L5,L5,Astrocyte,Astrocyte
+148412,L5,L2/3,Astrocyte,Astrocyte
+148413,L4,L4,Oligodendrocyte,Oligodendrocyte
+148414,L5,L5,L5 IT,L5 IT
+148415,L5,L5,Oligodendrocyte,Oligodendrocyte
+148416,L5,L5,Oligodendrocyte,Oligodendrocyte
+148417,L5,L5,L5 IT,L5 IT
+148418,L4,L4,Oligodendrocyte,Oligodendrocyte
+148419,L4,L4,Sst,Sst
+148420,L4,L4,L4 IT,L4 IT
+148421,L4,L4,Oligodendrocyte,Oligodendrocyte
+148422,L5,L5,Astrocyte,Astrocyte
+148423,L4,L4,L4 IT,L4 IT
+148424,L5,L5,Oligodendrocyte,Oligodendrocyte
+148425,L5,L1,OPC,OPC
+148426,L4,L4,L4 IT,L4 IT
+148427,L5,L6,Oligodendrocyte,Oligodendrocyte
+148428,L4,L4,L4 IT,L4 IT
+148429,L5,L5,Astrocyte,Astrocyte
+148430,L5,L4,L5 IT,L5 IT
+148431,L4,L5,Endothelial,Endothelial
+148432,L5,L5,Oligodendrocyte,Oligodendrocyte
+148433,L4,L4,Microglia-PVM,Microglia-PVM
+148434,L5,L5,Oligodendrocyte,Oligodendrocyte
+148435,L4,L5,L5 IT,L5 IT
+148436,L4,L4,OPC,OPC
+148437,L4,L4,L5 IT,L5 IT
+148438,L5,L5,L5 IT,Vip
+148439,L4,L5,L5 IT,L5 IT
+148440,L5,L5,L5 IT,L5 IT
+148441,L5,L4,VLMC,VLMC
+148442,L4,L5,Oligodendrocyte,Oligodendrocyte
+148443,L5,L5,Sst,Pvalb
+148444,L5,L4,Astrocyte,Astrocyte
+148445,L5,L5,L5 IT,L5 IT
+148446,L5,L5,Oligodendrocyte,Oligodendrocyte
+148447,L4,L4,Oligodendrocyte,Oligodendrocyte
+148448,L4,L5,Oligodendrocyte,Oligodendrocyte
+148449,L4,L5,Oligodendrocyte,Oligodendrocyte
+148450,L4,L5,L5 IT,L5 IT
+148451,L5,L6,Oligodendrocyte,Oligodendrocyte
+148452,L5,L4,Sst,Sst
+148453,L5,L5,L5 IT,L5 IT
+148454,L4,L4,Astrocyte,Astrocyte
+148455,L5,L5,Oligodendrocyte,Oligodendrocyte
+148456,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148457,L4,L4,L4 IT,L4 IT
+148458,L4,L4,Oligodendrocyte,Oligodendrocyte
+148459,L5,L5,L5 IT,L5 IT
+148460,L5,L4,Oligodendrocyte,Oligodendrocyte
+148461,L4,L4,L4 IT,L4 IT
+148462,L5,L4,Oligodendrocyte,Oligodendrocyte
+148463,L5,L5,L5 IT,L5 IT
+148464,L5,L4,Sst,Sst Chodl
+148465,L4,L6,Oligodendrocyte,Oligodendrocyte
+148466,L5,L4,Microglia-PVM,Microglia-PVM
+148467,L5,L6,Astrocyte,Astrocyte
+148468,L5,L5,VLMC,VLMC
+148469,L4,L4,L4 IT,L4 IT
+148470,L4,L4,Oligodendrocyte,Oligodendrocyte
+148471,L5,L4,Pvalb,Pvalb
+148472,L4,L5,L4 IT,L5 IT
+148473,L4,L5,L5 IT,L5 IT
+148474,L4,L4,L5 IT,L5 IT
+148475,L4,L5,Oligodendrocyte,Oligodendrocyte
+148476,L4,L4,L4 IT,L4 IT
+148477,L4,L5,Astrocyte,Astrocyte
+148478,L5,L5,L5 IT,L5 IT
+148479,L4,L4,Lamp5 Lhx6,Oligodendrocyte
+148480,L5,L5,L5/6 NP,L5/6 NP
+148481,L4,L4,L4 IT,L4 IT
+148482,L5,L5,L5 IT,L5 IT
+148483,L4,L2/3,Endothelial,Endothelial
+148484,L5,L6,Oligodendrocyte,Oligodendrocyte
+148485,L4,L4,L5 IT,L5 IT
+148486,L4,L5,L4 IT,Oligodendrocyte
+148487,L4,L4,L4 IT,L4 IT
+148488,L5,L5,L5 IT,L5 IT
+148489,L5,L5,Astrocyte,Astrocyte
+148490,L5,L5,Vip,Vip
+148491,L5,L5,Microglia-PVM,Microglia-PVM
+148492,L4,L4,L4 IT,L4 IT
+148493,L4,L4,Microglia-PVM,Microglia-PVM
+148494,L4,L5,Oligodendrocyte,Oligodendrocyte
+148495,L4,L4,L4 IT,L4 IT
+148496,L4,L5,L5 ET,L5 ET
+148497,L4,L5,Oligodendrocyte,Oligodendrocyte
+148498,L5,L5,L5 IT,L5 IT
+148499,L5,L5,Lamp5,Microglia-PVM
+148500,L5,L5,L5 IT,L5 IT
+148501,L4,L4,Oligodendrocyte,Oligodendrocyte
+148502,L5,L6,Microglia-PVM,Microglia-PVM
+148503,L4,L4,L4 IT,L4 IT
+148504,L4,L4,L4 IT,L4 IT
+148505,L4,L5,Astrocyte,VLMC
+148506,L5,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+148507,L5,L5,Endothelial,Endothelial
+148508,L5,L4,L5 IT,L4 IT
+148509,L4,L4,L4 IT,L4 IT
+148510,L5,L2/3,Lamp5,Lamp5
+148511,L5,L5,L5 IT,L5 IT
+148512,L4,L4,Lamp5 Lhx6,Lamp5 Lhx6
+148513,L4,L4,Astrocyte,Astrocyte
+148514,L4,L5,L4 IT,L5 IT
+148515,L4,L4,L4 IT,L4 IT
+148516,L5,L5,Microglia-PVM,Microglia-PVM
+148517,L5,L5,Sst,Sst
+148518,L4,L5,L5 IT,L5 IT
+148519,L4,L5,L5 IT,L5 IT
+148520,L4,L4,L4 IT,L4 IT
+148521,L4,L5,VLMC,VLMC
+148522,L4,L4,L4 IT,L4 IT
+148523,L5,L6,Oligodendrocyte,Oligodendrocyte
+148524,L5,L5,L5 ET,L5 ET
+148525,L5,L5,L6 IT Car3,L6 IT Car3
+148526,L5,L5,L6 IT Car3,L6 IT Car3
+148527,L4,L4,Vip,Vip
+148528,L5,L4,Astrocyte,Astrocyte
+148529,L4,L5,L5 IT,L5 IT
+148530,L5,L4,VLMC,VLMC
+148531,L4,L4,L4 IT,L5 IT
+148532,L5,L5,Oligodendrocyte,Oligodendrocyte
+148533,L5,L5,Oligodendrocyte,Oligodendrocyte
+148534,L4,L4,Sst,Sst
+148535,L4,L4,L4 IT,L4 IT
+148536,L4,L4,L4 IT,L4 IT
+148537,L4,L2/3,Microglia-PVM,Microglia-PVM
+148538,L4,L4,Astrocyte,Astrocyte
+148539,L4,L5,Oligodendrocyte,Oligodendrocyte
+148540,L5,L5,Astrocyte,Astrocyte
+148541,L5,L5,L5 IT,L5 IT
+148542,L5,L4,Oligodendrocyte,Oligodendrocyte
+148543,L4,L5,Oligodendrocyte,Oligodendrocyte
+148544,L5,L4,Pvalb,Pvalb
+148545,L5,L5,Sst,Sst
+148546,L4,L4,L4 IT,L4 IT
+148547,L4,L5,L5 IT,L5 IT
+148548,L4,L6,Astrocyte,Astrocyte
+148549,L5,L5,Vip,Vip
+148550,L5,L5,L5 IT,L5 IT
+148551,L4,L4,L4 IT,L4 IT
+148552,L4,L5,Sst,Sst
+148553,L4,L4,L4 IT,L4 IT
+148554,L4,L4,L4 IT,L4 IT
+148555,L5,L5,Astrocyte,Astrocyte
+148556,L4,L4,L5 IT,L5 IT
+148557,L5,L5,L5 IT,L5 IT
+148558,L4,L4,Endothelial,Endothelial
+148559,L5,L5,L5 IT,L5 IT
+148560,L4,L4,Endothelial,Endothelial
+148561,L4,L5,L5 IT,L5 IT
+148562,L4,L5,VLMC,VLMC
+148563,L4,L4,L4 IT,L4 IT
+148564,L5,L5,L5 IT,L5 IT
+148565,L4,L5,Astrocyte,Astrocyte
+148566,L4,L5,L5 IT,L5 IT
+148567,L4,L2/3,Endothelial,Endothelial
+148568,L4,L5,L5 IT,L5 IT
+148569,L5,L6,Astrocyte,Astrocyte
+148570,L4,L5,Endothelial,Endothelial
+148571,L4,L5,Oligodendrocyte,Oligodendrocyte
+148572,L4,L5,L5 IT,L5 IT
+148573,L4,L4,L4 IT,L4 IT
+148574,L5,L6,Oligodendrocyte,Oligodendrocyte
+148575,L4,L4,Oligodendrocyte,Oligodendrocyte
+148576,L4,L4,Oligodendrocyte,Oligodendrocyte
+148577,L5,L5,L5 IT,L5 IT
+148578,L4,L4,L4 IT,L4 IT
+148579,L4,L2/3,Endothelial,Endothelial
+148580,L4,L4,Oligodendrocyte,Oligodendrocyte
+148581,L4,L4,Oligodendrocyte,Oligodendrocyte
+148582,L5,L6,Oligodendrocyte,Oligodendrocyte
+148583,L5,L5,Oligodendrocyte,Oligodendrocyte
+148584,L4,L1,Oligodendrocyte,Oligodendrocyte
+148585,L4,L4,L4 IT,L4 IT
+148586,L4,L4,Pvalb,L4 IT
+148587,L4,L5,L5 IT,L5 IT
+148588,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+148589,L5,L6,Astrocyte,Astrocyte
+148590,L4,L5,L5 IT,L5 IT
+148591,L5,L5,Astrocyte,Astrocyte
+148592,L5,L5,L5 IT,L5 IT
+148593,L4,L5,L5 IT,L5 IT
+148594,L4,L5,L5 IT,L5 IT
+148595,L2/3,L2/3,Astrocyte,Astrocyte
+148596,L4,L5,Oligodendrocyte,Oligodendrocyte
+148597,L4,L1,Microglia-PVM,Microglia-PVM
+148598,L4,L4,Pvalb,Pvalb
+148599,L4,L2/3,L2/3 IT,L2/3 IT
+148600,L4,L5,VLMC,VLMC
+148601,L4,L4,L4 IT,L4 IT
+148602,L4,L4,L5 IT,L4 IT
+148603,L2/3,L1,Astrocyte,Astrocyte
+148604,L4,L5,L5 IT,L5 IT
+148605,L4,L4,L2/3 IT,L4 IT
+148606,L4,L4,L4 IT,L4 IT
+148607,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148608,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148609,L4,L1,Oligodendrocyte,Oligodendrocyte
+148610,L4,L5,L5 IT,L5 IT
+148611,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148612,L4,L4,Pvalb,Pvalb
+148613,L4,L5,L5 IT,L5 IT
+148614,L4,L2/3,Lamp5,Lamp5
+148615,L4,L5,Oligodendrocyte,Oligodendrocyte
+148616,L4,L4,VLMC,VLMC
+148617,L4,L2/3,OPC,OPC
+148618,L4,L4,L4 IT,L4 IT
+148619,L2/3,L4,Endothelial,Endothelial
+148620,L4,L2/3,Microglia-PVM,Microglia-PVM
+148621,L2/3,L2/3,L2/3 IT,L2/3 IT
+148622,L4,L4,L4 IT,L4 IT
+148623,L4,L2/3,L2/3 IT,L2/3 IT
+148624,L4,L4,L4 IT,L4 IT
+148625,L4,L2/3,Sst,Pax6
+148626,L4,L2/3,L2/3 IT,L2/3 IT
+148627,L2/3,L4,L4 IT,L4 IT
+148628,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+148629,L4,L6,Oligodendrocyte,Oligodendrocyte
+148630,L2/3,L2/3,Astrocyte,Astrocyte
+148631,L4,L4,L5 IT,L4 IT
+148632,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148633,L4,L4,Pvalb,Pvalb
+148634,L4,L4,L4 IT,L4 IT
+148635,L2/3,L2/3,VLMC,VLMC
+148636,L4,L1,Oligodendrocyte,Oligodendrocyte
+148637,L4,L6,Microglia-PVM,Microglia-PVM
+148638,L2/3,L2/3,L4 IT,L4 IT
+148639,L4,L4,L5 IT,L5 IT
+148640,L4,L2/3,VLMC,VLMC
+148641,L4,L4,L4 IT,L4 IT
+148642,L4,L2/3,Astrocyte,Astrocyte
+148643,L4,L2/3,Sst,Sst
+148644,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148645,L4,L2/3,L2/3 IT,L2/3 IT
+148646,L2/3,L2/3,VLMC,VLMC
+148647,L4,L5,OPC,OPC
+148648,L2/3,L2/3,Pvalb,Pvalb
+148649,L4,L4,L4 IT,L4 IT
+148650,L4,L5,L5 ET,L5 ET
+148651,L4,L2/3,L4 IT,L4 IT
+148652,L2/3,L2/3,L2/3 IT,L2/3 IT
+148653,L2/3,L2/3,L2/3 IT,L2/3 IT
+148654,L4,L5,L5 ET,L5 ET
+148655,L4,L4,VLMC,VLMC
+148656,L4,L2/3,L2/3 IT,L2/3 IT
+148657,L2/3,L2/3,Sst,Sst
+148658,L2/3,L2/3,L2/3 IT,L4 IT
+148659,L4,L4,L4 IT,L4 IT
+148660,L4,L2/3,L2/3 IT,L2/3 IT
+148661,L4,L2/3,L4 IT,L4 IT
+148662,L4,L5,Endothelial,Endothelial
+148663,L4,L2/3,L2/3 IT,L2/3 IT
+148664,L4,L2/3,Microglia-PVM,Microglia-PVM
+148665,L4,L4,L4 IT,L4 IT
+148666,L4,L2/3,L2/3 IT,L2/3 IT
+148667,L4,L2/3,Microglia-PVM,Microglia-PVM
+148668,L4,L5,VLMC,VLMC
+148669,L4,L4,Sst,Sst
+148670,L4,L4,L2/3 IT,L6 IT Car3
+148671,L4,L4,Sst,Sst
+148672,L4,L2/3,Astrocyte,Astrocyte
+148673,L4,L4,L5 ET,L5 ET
+148674,L4,L2/3,L4 IT,L4 IT
+148675,L2/3,L2/3,Endothelial,Endothelial
+148676,L4,L2/3,Microglia-PVM,Microglia-PVM
+148677,L4,L4,L4 IT,L4 IT
+148678,L2/3,L2/3,Pvalb,Pvalb
+148679,L4,L4,Oligodendrocyte,Oligodendrocyte
+148680,L4,L4,Microglia-PVM,Microglia-PVM
+148681,L4,L4,L4 IT,L4 IT
+148682,L4,L4,Oligodendrocyte,Oligodendrocyte
+148683,L4,L4,Microglia-PVM,Microglia-PVM
+148684,L4,L5,Astrocyte,Astrocyte
+148685,L2/3,L4,L2/3 IT,L2/3 IT
+148686,L4,L2/3,L4 IT,L4 IT
+148687,L4,L5,L4 IT,L4 IT
+148688,L4,L2/3,Astrocyte,Astrocyte
+148689,L4,L4,L4 IT,L4 IT
+148690,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+148691,L4,L4,Oligodendrocyte,Oligodendrocyte
+148692,L4,L4,L4 IT,L4 IT
+148693,L2/3,L1,VLMC,VLMC
+148694,L4,L4,L4 IT,L4 IT
+148695,L4,L2/3,L6 IT Car3,L6 IT Car3
+148696,L4,L4,Sst,Sst
+148697,L4,L1,Astrocyte,Astrocyte
+148698,L4,L4,L4 IT,L4 IT
+148699,L4,L2/3,L4 IT,L4 IT
+148700,L2/3,L2/3,L2/3 IT,L2/3 IT
+148701,L4,L4,L4 IT,L4 IT
+148702,L4,L4,L4 IT,L4 IT
+148703,L4,L4,L4 IT,L4 IT
+148704,L4,L4,L4 IT,L4 IT
+148705,L2/3,L2/3,L2/3 IT,Vip
+148706,L4,L2/3,Astrocyte,Astrocyte
+148707,L4,L4,Oligodendrocyte,Oligodendrocyte
+148708,L4,L4,L4 IT,L4 IT
+148709,L4,L4,Oligodendrocyte,Oligodendrocyte
+148710,L2/3,L2/3,L6 IT Car3,L2/3 IT
+148711,L4,L2/3,L4 IT,L4 IT
+148712,L2/3,L2/3,Endothelial,Endothelial
+148713,L4,L2/3,Astrocyte,Astrocyte
+148714,L2/3,L2/3,VLMC,VLMC
+148715,L4,L4,Pvalb,Pvalb
+148716,L2/3,L4,Microglia-PVM,L6 IT
+148717,L2/3,L5,Microglia-PVM,Microglia-PVM
+148718,L4,L4,Chandelier,Chandelier
+148719,L4,L1,Oligodendrocyte,Oligodendrocyte
+148720,L4,L4,L4 IT,L4 IT
+148721,L4,L4,Oligodendrocyte,Oligodendrocyte
+148722,L4,L4,L4 IT,L4 IT
+148723,L4,L5,Sst,Sst
+148724,L4,L2/3,Microglia-PVM,Microglia-PVM
+148725,L4,L2/3,L2/3 IT,L2/3 IT
+148726,L4,L4,Oligodendrocyte,L5 IT
+148727,L4,L4,L4 IT,L4 IT
+148728,L4,L2/3,VLMC,VLMC
+148729,L2/3,L5,OPC,OPC
+148730,L2/3,L2/3,L2/3 IT,L2/3 IT
+148731,L4,L4,Pvalb,Pvalb
+148732,L4,L4,L4 IT,L4 IT
+148733,L2/3,L2/3,L2/3 IT,L2/3 IT
+148734,L2/3,L2/3,Endothelial,Endothelial
+148735,L4,L4,Oligodendrocyte,Oligodendrocyte
+148736,L4,L5,Lamp5 Lhx6,Oligodendrocyte
+148737,L4,L4,Astrocyte,Astrocyte
+148738,L4,L2/3,Astrocyte,Astrocyte
+148739,L4,L4,L4 IT,L4 IT
+148740,L2/3,L2/3,L2/3 IT,L2/3 IT
+148741,L4,L4,L4 IT,L4 IT
+148742,L4,L4,Oligodendrocyte,Oligodendrocyte
+148743,L2/3,L2/3,L2/3 IT,L2/3 IT
+148744,L2/3,L2/3,L2/3 IT,L2/3 IT
+148745,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148746,L4,L6,Microglia-PVM,Pax6
+148747,L2/3,L2/3,Endothelial,Endothelial
+148748,L2/3,L4,L2/3 IT,L2/3 IT
+148749,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148750,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+148751,L4,L6,Oligodendrocyte,Oligodendrocyte
+148752,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148753,L4,L4,L4 IT,L4 IT
+148754,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148755,L4,L4,L4 IT,L5 IT
+148756,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+148757,L4,L4,Endothelial,Endothelial
+148758,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148759,L2/3,L2/3,Pvalb,Pvalb
+148760,L4,L2/3,Microglia-PVM,Microglia-PVM
+148761,L4,L1,Endothelial,Endothelial
+148762,L4,L2/3,Vip,Vip
+148763,L2/3,L2/3,Astrocyte,Astrocyte
+148764,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148765,L4,L4,L4 IT,L4 IT
+148766,L2/3,L2/3,Oligodendrocyte,L2/3 IT
+148767,L2/3,L2/3,Oligodendrocyte,Astrocyte
+148768,L4,L4,Sst,Sst
+148769,L2/3,L2/3,Astrocyte,Astrocyte
+148770,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148771,L2/3,L2/3,L2/3 IT,L2/3 IT
+148772,L4,L4,Oligodendrocyte,Oligodendrocyte
+148773,L2/3,L5,Astrocyte,Astrocyte
+148774,L4,L4,L4 IT,L4 IT
+148775,L2/3,L4,L2/3 IT,L4 IT
+148776,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+148777,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148778,L2/3,L2/3,Astrocyte,Astrocyte
+148779,L4,L4,L4 IT,L4 IT
+148780,L2/3,L2/3,OPC,OPC
+148781,L4,L4,Lamp5 Lhx6,Oligodendrocyte
+148782,L4,L5,Lamp5 Lhx6,Oligodendrocyte
+148783,L2/3,L4,Endothelial,Endothelial
+148784,L4,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+148785,L2/3,L2/3,Astrocyte,Astrocyte
+148786,L4,L2/3,Astrocyte,Astrocyte
+148787,L4,L4,L4 IT,L4 IT
+148788,L2/3,L4,Sst,Sst
+148789,L4,L4,Astrocyte,Astrocyte
+148790,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148791,L4,L5,L4 IT,L5 IT
+148792,L2/3,L6,Astrocyte,Astrocyte
+148793,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148794,L4,L4,L5 IT,L5 IT
+148795,L4,L5,Sst,Sst
+148796,L4,L2/3,Astrocyte,Astrocyte
+148797,L4,L1,Astrocyte,Astrocyte
+148798,L4,L4,Astrocyte,Astrocyte
+148799,L4,L4,Oligodendrocyte,Oligodendrocyte
+148800,L4,L5,Astrocyte,Astrocyte
+148801,L2/3,L4,L4 IT,L4 IT
+148802,L4,L4,L4 IT,L4 IT
+148803,L4,L4,L4 IT,L4 IT
+148804,L4,L4,L4 IT,L4 IT
+148805,L4,L4,Oligodendrocyte,Oligodendrocyte
+148806,L4,L5,Astrocyte,Astrocyte
+148807,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148808,L4,L4,L4 IT,L4 IT
+148809,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148810,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148811,L4,L4,Astrocyte,Astrocyte
+148812,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148813,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148814,L4,L4,Pvalb,Pvalb
+148815,L4,L5,Endothelial,Endothelial
+148816,L4,L4,L4 IT,L4 IT
+148817,L4,L4,L4 IT,L4 IT
+148818,L4,L4,L4 IT,L4 IT
+148819,L2/3,L2/3,VLMC,VLMC
+148820,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148821,L4,L4,L4 IT,L4 IT
+148822,L4,L2/3,Astrocyte,Astrocyte
+148823,L4,L2/3,L4 IT,L4 IT
+148824,L4,L2/3,Microglia-PVM,Microglia-PVM
+148825,L2/3,L2/3,OPC,OPC
+148826,L4,L4,L4 IT,L4 IT
+148827,L2/3,L2/3,Endothelial,Endothelial
+148828,L4,L4,L4 IT,L4 IT
+148829,L2/3,L4,L4 IT,L4 IT
+148830,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148831,L2/3,L1,Microglia-PVM,Microglia-PVM
+148832,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148833,L2/3,L6,Astrocyte,Astrocyte
+148834,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148835,L4,L5,L4 IT,L5 IT
+148836,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148837,L2/3,L2/3,L2/3 IT,L2/3 IT
+148838,L4,L5,Pvalb,Pvalb
+148839,L4,L2/3,Sst Chodl,Sst Chodl
+148840,L4,L4,Pvalb,Pvalb
+148841,L4,L4,L4 IT,L4 IT
+148842,L4,L4,L4 IT,L4 IT
+148843,L4,L4,L4 IT,L4 IT
+148844,L4,L4,Microglia-PVM,Microglia-PVM
+148845,L2/3,L5,VLMC,VLMC
+148846,L4,L5,Astrocyte,Astrocyte
+148847,L4,L6,Oligodendrocyte,Oligodendrocyte
+148848,L4,L1,Microglia-PVM,Microglia-PVM
+148849,L2/3,L4,L4 IT,L4 IT
+148850,L4,L1,Oligodendrocyte,Oligodendrocyte
+148851,L4,L2/3,Vip,Pax6
+148852,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148853,L4,L2/3,Sst,Sst
+148854,L4,L2/3,Astrocyte,Astrocyte
+148855,L2/3,L2/3,Astrocyte,Astrocyte
+148856,L4,L4,Sst,Oligodendrocyte
+148857,L4,L1,Astrocyte,Astrocyte
+148858,L4,L4,Pvalb,Pvalb
+148859,L4,L2/3,VLMC,VLMC
+148860,L4,L4,L4 IT,L4 IT
+148861,L4,L2/3,Pvalb,Pvalb
+148862,L2/3,L2/3,Astrocyte,Astrocyte
+148863,L4,L1,Oligodendrocyte,Oligodendrocyte
+148864,L4,L4,L4 IT,L4 IT
+148865,L2/3,L1,Endothelial,Endothelial
+148866,L2/3,L2/3,Endothelial,Endothelial
+148867,L4,L4,L4 IT,L4 IT
+148868,L2/3,L2/3,VLMC,VLMC
+148869,L4,L4,L4 IT,L4 IT
+148870,L4,L2/3,VLMC,VLMC
+148871,L4,L4,L4 IT,L4 IT
+148872,L4,L4,L4 IT,L4 IT
+148873,L4,L4,L4 IT,L4 IT
+148874,L4,L5,Vip,Vip
+148875,L4,L2/3,Vip,Vip
+148876,L4,L4,L4 IT,L4 IT
+148877,L4,L1,Endothelial,Endothelial
+148878,L2/3,L2/3,Endothelial,Endothelial
+148879,L2/3,L5,VLMC,VLMC
+148880,L2/3,L4,Endothelial,Endothelial
+148881,L4,L5,Microglia-PVM,Microglia-PVM
+148882,L4,L2/3,Lamp5,L2/3 IT
+148883,L4,L4,L4 IT,L4 IT
+148884,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+148885,L2/3,L2/3,Lamp5 Lhx6,Sst Chodl
+148886,L4,L2/3,Endothelial,Endothelial
+148887,L4,L4,L4 IT,L4 IT
+148888,L4,L2/3,Pvalb,Pvalb
+148889,L2/3,L2/3,L4 IT,L4 IT
+148890,L2/3,L2/3,OPC,OPC
+148891,L4,L5,Oligodendrocyte,Oligodendrocyte
+148892,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148893,L4,L1,Oligodendrocyte,Oligodendrocyte
+148894,L4,L5,Astrocyte,Astrocyte
+148895,L4,L4,Oligodendrocyte,Oligodendrocyte
+148896,L2/3,L2/3,VLMC,VLMC
+148897,L4,L5,Astrocyte,Astrocyte
+148898,L4,L4,OPC,OPC
+148899,L2/3,L2/3,Astrocyte,Astrocyte
+148900,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148901,L4,L6,Oligodendrocyte,Oligodendrocyte
+148902,L4,L4,L4 IT,L4 IT
+148903,L4,L4,L4 IT,L4 IT
+148904,L4,L4,Oligodendrocyte,Oligodendrocyte
+148905,L4,L4,L4 IT,L4 IT
+148906,L2/3,L2/3,L2/3 IT,L2/3 IT
+148907,L2/3,L2/3,Endothelial,Endothelial
+148908,L4,L5,Oligodendrocyte,Oligodendrocyte
+148909,L4,L2/3,Lamp5,Lamp5
+148910,L4,L4,Oligodendrocyte,Oligodendrocyte
+148911,L4,L4,L2/3 IT,L2/3 IT
+148912,L4,L4,L4 IT,L4 IT
+148913,L4,L4,Lamp5 Lhx6,Oligodendrocyte
+148914,L4,L4,L5 ET,L5 ET
+148915,L4,L2/3,L6 IT,L6 IT
+148916,L2/3,L2/3,L2/3 IT,L2/3 IT
+148917,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+148918,L4,L2/3,Astrocyte,Astrocyte
+148919,L4,L2/3,Endothelial,Endothelial
+148920,L4,L4,L4 IT,L4 IT
+148921,L4,L4,L4 IT,L4 IT
+148922,L2/3,L2/3,Microglia-PVM,Astrocyte
+148923,L4,L4,Oligodendrocyte,Oligodendrocyte
+148924,L4,L2/3,L2/3 IT,L2/3 IT
+148925,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148926,L4,L4,Pvalb,Pvalb
+148927,L2/3,L2/3,Lamp5,Lamp5
+148928,L4,L2/3,L4 IT,L4 IT
+148929,L2/3,L4,L4 IT,L4 IT
+148930,L4,L2/3,Microglia-PVM,Microglia-PVM
+148931,L4,L2/3,Vip,Vip
+148932,L2/3,L2/3,Endothelial,Endothelial
+148933,L4,L4,L4 IT,L4 IT
+148934,L4,L2/3,L2/3 IT,L2/3 IT
+148935,L4,L4,Pvalb,Pvalb
+148936,L2/3,L2/3,VLMC,VLMC
+148937,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+148938,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+148939,L2/3,L1,Microglia-PVM,Microglia-PVM
+148940,L2/3,L2/3,OPC,OPC
+148941,L2/3,L2/3,L2/3 IT,L2/3 IT
+148942,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148943,L2/3,L2/3,Lamp5 Lhx6,Microglia-PVM
+148944,L2/3,L2/3,L2/3 IT,L2/3 IT
+148945,L2/3,L2/3,L2/3 IT,L2/3 IT
+148946,L2/3,L1,Endothelial,Endothelial
+148947,L2/3,L2/3,L2/3 IT,L2/3 IT
+148948,L2/3,L2/3,Astrocyte,Astrocyte
+148949,L2/3,L2/3,L2/3 IT,L2/3 IT
+148950,L2/3,L1,Microglia-PVM,Microglia-PVM
+148951,L2/3,L2/3,Endothelial,Endothelial
+148952,L2/3,L1,Lamp5,Lamp5
+148953,L2/3,L1,Astrocyte,Astrocyte
+148954,L2/3,L2/3,L2/3 IT,L2/3 IT
+148955,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+148956,L2/3,L1,Endothelial,Endothelial
+148957,L2/3,L4,Endothelial,Endothelial
+148958,L2/3,L2/3,Astrocyte,Astrocyte
+148959,L2/3,L2/3,OPC,OPC
+148960,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148961,L2/3,L2/3,L2/3 IT,L2/3 IT
+148962,L2/3,L2/3,Endothelial,Endothelial
+148963,L2/3,L2/3,Endothelial,Endothelial
+148964,L2/3,L2/3,L2/3 IT,L2/3 IT
+148965,L2/3,L2/3,L2/3 IT,L2/3 IT
+148966,L2/3,L2/3,Astrocyte,Astrocyte
+148967,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148968,L2/3,L1,Microglia-PVM,Microglia-PVM
+148969,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+148970,L2/3,L1,Astrocyte,Astrocyte
+148971,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+148972,L2/3,L2/3,Astrocyte,Astrocyte
+148973,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148974,L2/3,L4,L4 IT,L4 IT
+148975,L2/3,L2/3,Astrocyte,Astrocyte
+148976,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+148977,L2/3,L2/3,L2/3 IT,L2/3 IT
+148978,L2/3,L1,VLMC,VLMC
+148979,L2/3,L2/3,Vip,Vip
+148980,L2/3,L4,Astrocyte,Astrocyte
+148981,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148982,L2/3,L1,Astrocyte,Astrocyte
+148983,L2/3,L2/3,OPC,OPC
+148984,L2/3,L2/3,VLMC,VLMC
+148985,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+148986,L2/3,L2/3,L2/3 IT,L2/3 IT
+148987,L2/3,L2/3,Astrocyte,Astrocyte
+148988,L2/3,L1,Microglia-PVM,Microglia-PVM
+148989,L2/3,L2/3,L2/3 IT,L2/3 IT
+148990,L2/3,L2/3,L2/3 IT,L2/3 IT
+148991,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+148992,L2/3,L2/3,Vip,Vip
+148993,L2/3,L1,Astrocyte,Astrocyte
+148994,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+148995,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+148996,L2/3,L4,L4 IT,L4 IT
+148997,L2/3,L2/3,Endothelial,Endothelial
+148998,L2/3,L2/3,OPC,OPC
+148999,L2/3,L1,Astrocyte,Astrocyte
+149000,L2/3,L1,Microglia-PVM,Astrocyte
+149001,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149002,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149003,L2/3,L1,VLMC,VLMC
+149004,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149005,L2/3,L2/3,Vip,Vip
+149006,L2/3,L1,Microglia-PVM,Microglia-PVM
+149007,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+149008,L2/3,L1,Microglia-PVM,Microglia-PVM
+149009,L2/3,L2/3,Sst,Sst
+149010,L2/3,L2/3,L2/3 IT,L2/3 IT
+149011,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149012,L2/3,L2/3,L2/3 IT,L2/3 IT
+149013,L2/3,L2/3,Pvalb,Pvalb
+149014,L2/3,L2/3,L2/3 IT,L2/3 IT
+149015,L2/3,L5,Microglia-PVM,Microglia-PVM
+149016,L2/3,L2/3,L2/3 IT,L2/3 IT
+149017,L2/3,L1,Microglia-PVM,Microglia-PVM
+149018,L2/3,L4,Vip,Vip
+149019,L2/3,L2/3,L2/3 IT,L2/3 IT
+149020,L2/3,L1,Microglia-PVM,Microglia-PVM
+149021,L2/3,L1,Microglia-PVM,Microglia-PVM
+149022,L2/3,L2/3,L2/3 IT,L2/3 IT
+149023,L2/3,L2/3,L2/3 IT,L2/3 IT
+149024,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+149025,L2/3,L2/3,L2/3 IT,L2/3 IT
+149026,L2/3,L2/3,L2/3 IT,L2/3 IT
+149027,L2/3,L2/3,Vip,Vip
+149028,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149029,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149030,L2/3,L4,Microglia-PVM,Microglia-PVM
+149031,L2/3,L2/3,Endothelial,Endothelial
+149032,L2/3,L2/3,Pvalb,Pvalb
+149033,L2/3,L2/3,Lamp5 Lhx6,L2/3 IT
+149034,L2/3,L5,Microglia-PVM,Microglia-PVM
+149035,L2/3,L2/3,Astrocyte,Astrocyte
+149036,L2/3,L1,Microglia-PVM,Microglia-PVM
+149037,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149038,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149039,L2/3,L1,Microglia-PVM,VLMC
+149040,L2/3,L1,VLMC,VLMC
+149041,L2/3,L1,Astrocyte,Astrocyte
+149042,L2/3,L2/3,L2/3 IT,L2/3 IT
+149043,L2/3,L2/3,Astrocyte,Astrocyte
+149044,L2/3,L2/3,Sst,Sst
+149045,L2/3,L2/3,Sst,Sst
+149046,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149047,L2/3,L2/3,Astrocyte,Astrocyte
+149048,L2/3,L2/3,Astrocyte,Astrocyte
+149049,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149050,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149051,L2/3,L2/3,L2/3 IT,L2/3 IT
+149052,L2/3,L2/3,Pvalb,Pvalb
+149053,L2/3,L2/3,Endothelial,Endothelial
+149054,L2/3,L1,Microglia-PVM,Microglia-PVM
+149055,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149056,L2/3,L2/3,Sst,Sst Chodl
+149057,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149058,L2/3,L2/3,L2/3 IT,L2/3 IT
+149059,L2/3,L2/3,L2/3 IT,L2/3 IT
+149060,L2/3,L2/3,Astrocyte,Astrocyte
+149061,L2/3,L2/3,Astrocyte,Astrocyte
+149062,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149063,L2/3,L2/3,L2/3 IT,L2/3 IT
+149064,L2/3,L4,OPC,L5 IT
+149065,L2/3,L2/3,L2/3 IT,L2/3 IT
+149066,L2/3,L2/3,Astrocyte,Astrocyte
+149067,L2/3,L2/3,OPC,OPC
+149068,L2/3,L2/3,L2/3 IT,L2/3 IT
+149069,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149070,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+149071,L2/3,L2/3,L2/3 IT,L2/3 IT
+149072,L2/3,L4,Pvalb,Pvalb
+149073,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149074,L2/3,L2/3,L2/3 IT,L2/3 IT
+149075,L2/3,L2/3,L2/3 IT,L2/3 IT
+149076,L2/3,L5,Microglia-PVM,Microglia-PVM
+149077,L2/3,L1,Astrocyte,Astrocyte
+149078,L2/3,L2/3,L2/3 IT,L2/3 IT
+149079,L2/3,L2/3,Endothelial,Endothelial
+149080,L2/3,L2/3,Astrocyte,Astrocyte
+149081,L2/3,L2/3,L2/3 IT,L2/3 IT
+149082,L2/3,L2/3,Astrocyte,Astrocyte
+149083,L2/3,L2/3,Astrocyte,Astrocyte
+149084,L2/3,L2/3,L2/3 IT,L2/3 IT
+149085,L2/3,L2/3,L2/3 IT,L2/3 IT
+149086,L2/3,L1,Astrocyte,Astrocyte
+149087,L2/3,L2/3,L2/3 IT,L2/3 IT
+149088,L2/3,L1,Lamp5,Lamp5
+149089,L2/3,L2/3,L2/3 IT,L2/3 IT
+149090,L2/3,L2/3,L2/3 IT,L2/3 IT
+149091,L2/3,L2/3,L2/3 IT,L2/3 IT
+149092,L2/3,L2/3,OPC,OPC
+149093,L2/3,L2/3,L2/3 IT,L2/3 IT
+149094,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149095,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149096,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149097,L2/3,L2/3,L2/3 IT,L2/3 IT
+149098,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149099,L2/3,L2/3,OPC,OPC
+149100,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+149101,L2/3,L2/3,Astrocyte,Astrocyte
+149102,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149103,L2/3,L4,Sst,Sst
+149104,L2/3,L2/3,Astrocyte,Astrocyte
+149105,L2/3,L2/3,Endothelial,Endothelial
+149106,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149107,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149108,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149109,L2/3,L1,Endothelial,Endothelial
+149110,L2/3,L1,Microglia-PVM,Microglia-PVM
+149111,L2/3,L2/3,L2/3 IT,L2/3 IT
+149112,L2/3,L1,Astrocyte,Astrocyte
+149113,L2/3,L2/3,L2/3 IT,L2/3 IT
+149114,L2/3,L1,Endothelial,Endothelial
+149115,L2/3,L2/3,Sst,Sst
+149116,L2/3,L2/3,OPC,OPC
+149117,L2/3,L1,Microglia-PVM,Microglia-PVM
+149118,L2/3,L2/3,L2/3 IT,L2/3 IT
+149119,L2/3,L2/3,L2/3 IT,L2/3 IT
+149120,L2/3,L1,VLMC,VLMC
+149121,L2/3,L2/3,L2/3 IT,L2/3 IT
+149122,L2/3,L2/3,L2/3 IT,L2/3 IT
+149123,L2/3,L2/3,L2/3 IT,L2/3 IT
+149124,L2/3,L2/3,Microglia-PVM,Astrocyte
+149125,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149126,L2/3,L2/3,L2/3 IT,L2/3 IT
+149127,L2/3,L2/3,L2/3 IT,L2/3 IT
+149128,L2/3,L2/3,Astrocyte,Astrocyte
+149129,L2/3,L2/3,Astrocyte,Astrocyte
+149130,L2/3,L2/3,Vip,Vip
+149131,L2/3,L2/3,Astrocyte,Astrocyte
+149132,L2/3,L4,L4 IT,L4 IT
+149133,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149134,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149135,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149136,L2/3,L2/3,L2/3 IT,L2/3 IT
+149137,L2/3,L2/3,L2/3 IT,L2/3 IT
+149138,L2/3,L4,VLMC,VLMC
+149139,L2/3,L2/3,L2/3 IT,L2/3 IT
+149140,L2/3,L4,Sst,Sst
+149141,L2/3,L6,Astrocyte,Astrocyte
+149142,L2/3,L2/3,L2/3 IT,L2/3 IT
+149143,L2/3,L2/3,L2/3 IT,L2/3 IT
+149144,L2/3,L2/3,Astrocyte,Astrocyte
+149145,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149146,L2/3,L2/3,Vip,Vip
+149147,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149148,L2/3,L2/3,L2/3 IT,L2/3 IT
+149149,L2/3,L1,Astrocyte,Astrocyte
+149150,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149151,L2/3,L2/3,OPC,OPC
+149152,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149153,L2/3,L2/3,Vip,Vip
+149154,L2/3,L2/3,L2/3 IT,L2/3 IT
+149155,L2/3,L2/3,Pvalb,Pvalb
+149156,L2/3,L2/3,L6 IT Car3,L2/3 IT
+149157,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+149158,L2/3,L2/3,L2/3 IT,L2/3 IT
+149159,L2/3,L1,Microglia-PVM,Microglia-PVM
+149160,L2/3,L2/3,Vip,Vip
+149161,L2/3,L2/3,L2/3 IT,L2/3 IT
+149162,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149163,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149164,L2/3,L2/3,Astrocyte,Astrocyte
+149165,L2/3,L2/3,L2/3 IT,L2/3 IT
+149166,L2/3,L2/3,Astrocyte,Astrocyte
+149167,L2/3,L2/3,Astrocyte,Astrocyte
+149168,L2/3,L2/3,Astrocyte,Astrocyte
+149169,L2/3,L2/3,Astrocyte,Astrocyte
+149170,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149171,L2/3,L2/3,Astrocyte,Astrocyte
+149172,L2/3,L2/3,Vip,Vip
+149173,L2/3,L2/3,Pvalb,Pvalb
+149174,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149175,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+149176,L2/3,L2/3,Vip,Vip
+149177,L2/3,L2/3,L2/3 IT,L2/3 IT
+149178,L2/3,L2/3,L2/3 IT,L2/3 IT
+149179,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+149180,L2/3,L2/3,OPC,OPC
+149181,L2/3,L2/3,L2/3 IT,L2/3 IT
+149182,L2/3,L2/3,L2/3 IT,L2/3 IT
+149183,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149184,L2/3,L2/3,L2/3 IT,L2/3 IT
+149185,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149186,L2/3,L2/3,Endothelial,Endothelial
+149187,L2/3,L2/3,L2/3 IT,L2/3 IT
+149188,L2/3,L2/3,Sst,Sst
+149189,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149190,L2/3,L4,Sst,Sst
+149191,L2/3,L2/3,Pvalb,Pvalb
+149192,L2/3,L6,Astrocyte,Astrocyte
+149193,L2/3,L2/3,L2/3 IT,L2/3 IT
+149194,L2/3,L2/3,L2/3 IT,L2/3 IT
+149195,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149196,L2/3,L2/3,L2/3 IT,L2/3 IT
+149197,L2/3,L2/3,Astrocyte,Astrocyte
+149198,L2/3,L2/3,Lamp5,Lamp5
+149199,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149200,L2/3,L2/3,Endothelial,Endothelial
+149201,L2/3,L2/3,L2/3 IT,L2/3 IT
+149202,L2/3,L2/3,Endothelial,Endothelial
+149203,L2/3,L2/3,L2/3 IT,L2/3 IT
+149204,L2/3,L1,Astrocyte,Astrocyte
+149205,L2/3,L2/3,L2/3 IT,L2/3 IT
+149206,L2/3,L2/3,OPC,OPC
+149207,L2/3,L2/3,L2/3 IT,L2/3 IT
+149208,L2/3,L2/3,L2/3 IT,L2/3 IT
+149209,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149210,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149211,L2/3,L2/3,Astrocyte,Astrocyte
+149212,L2/3,L2/3,L2/3 IT,L2/3 IT
+149213,L2/3,L2/3,L2/3 IT,L2/3 IT
+149214,L2/3,L2/3,Endothelial,Endothelial
+149215,L2/3,L4,Chandelier,Chandelier
+149216,L2/3,L2/3,L2/3 IT,L2/3 IT
+149217,L2/3,L2/3,Pvalb,Pvalb
+149218,L2/3,L2/3,Astrocyte,Astrocyte
+149221,L2/3,L2/3,L2/3 IT,L2/3 IT
+149225,L2/3,L2/3,Pvalb,Pvalb
+149227,L2/3,L2/3,L2/3 IT,L2/3 IT
+149230,L2/3,L2/3,L2/3 IT,L2/3 IT
+149239,L2/3,L2/3,VLMC,VLMC
+149240,L2/3,L2/3,L2/3 IT,L2/3 IT
+149244,L2/3,L2/3,VLMC,VLMC
+149248,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149254,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149255,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149257,L2/3,L6,VLMC,VLMC
+149258,L2/3,L5,Lamp5,Lamp5
+149259,L2/3,L4,Microglia-PVM,Microglia-PVM
+149263,L2/3,L1,Microglia-PVM,Microglia-PVM
+149265,L2/3,L2/3,OPC,OPC
+149266,L2/3,L2/3,OPC,OPC
+149267,L2/3,L2/3,Lamp5,Lamp5
+149269,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149271,L2/3,L5,Endothelial,Endothelial
+149275,L2/3,L5,Microglia-PVM,Microglia-PVM
+149277,L2/3,L2/3,L2/3 IT,L2/3 IT
+149280,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149283,L2/3,L1,Lamp5,Microglia-PVM
+149284,L2/3,L1,Astrocyte,Astrocyte
+149286,L2/3,L1,OPC,OPC
+149289,L2/3,L2/3,Vip,Vip
+149294,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149295,L2/3,L1,Endothelial,Endothelial
+149296,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149297,L2/3,L2/3,Astrocyte,Astrocyte
+149298,L2/3,L2/3,L2/3 IT,L2/3 IT
+149300,L2/3,L2/3,L2/3 IT,L2/3 IT
+149302,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+149303,L2/3,L1,VLMC,VLMC
+149304,L2/3,L1,Microglia-PVM,Microglia-PVM
+149305,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149306,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149307,L2/3,L1,Sncg,Sncg
+149308,L2/3,L5,Lamp5 Lhx6,Lamp5 Lhx6
+149309,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149311,L2/3,L2/3,L2/3 IT,L2/3 IT
+149312,L2/3,L1,Astrocyte,Astrocyte
+149313,L2/3,L6,Microglia-PVM,Microglia-PVM
+149314,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149315,L2/3,L2/3,L2/3 IT,L2/3 IT
+149316,L2/3,L2/3,L2/3 IT,L2/3 IT
+149317,L2/3,L2/3,Sst,Sst
+149318,L2/3,L2/3,Astrocyte,Astrocyte
+149320,L2/3,L1,Astrocyte,Astrocyte
+149322,L2/3,L1,OPC,OPC
+149323,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149324,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149326,L2/3,L2/3,L2/3 IT,L2/3 IT
+149327,L2/3,L2/3,Astrocyte,Astrocyte
+149328,L2/3,L1,OPC,OPC
+149329,L2/3,L1,OPC,OPC
+149330,L2/3,L2/3,OPC,OPC
+149331,L2/3,L6,Astrocyte,Astrocyte
+149332,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149333,L2/3,L2/3,Sst,Sst
+149334,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149335,L2/3,L2/3,L2/3 IT,L2/3 IT
+149336,L2/3,L2/3,L2/3 IT,L2/3 IT
+149337,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149338,L2/3,L2/3,Astrocyte,Astrocyte
+149339,L2/3,L2/3,L2/3 IT,L2/3 IT
+149340,L2/3,L2/3,L2/3 IT,L2/3 IT
+149341,L2/3,L2/3,L2/3 IT,L2/3 IT
+149342,L2/3,L2/3,L2/3 IT,L2/3 IT
+149343,L2/3,L2/3,L2/3 IT,L2/3 IT
+149344,L2/3,L2/3,L2/3 IT,L2/3 IT
+149345,L2/3,L2/3,L2/3 IT,L2/3 IT
+149346,L2/3,L2/3,OPC,OPC
+149347,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149348,L2/3,L2/3,L2/3 IT,L2/3 IT
+149349,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149350,L2/3,L1,Astrocyte,Astrocyte
+149351,L2/3,L5,Astrocyte,Astrocyte
+149352,L2/3,L1,OPC,OPC
+149353,L2/3,L2/3,Vip,Vip
+149354,L2/3,L1,Microglia-PVM,Microglia-PVM
+149355,L2/3,L1,Astrocyte,Astrocyte
+149356,L2/3,L2/3,L2/3 IT,L2/3 IT
+149357,L2/3,L2/3,Astrocyte,Astrocyte
+149358,L2/3,L1,Lamp5,Lamp5
+149359,L2/3,L2/3,L2/3 IT,L2/3 IT
+149360,L2/3,L2/3,L2/3 IT,L2/3 IT
+149361,L2/3,L1,Microglia-PVM,Microglia-PVM
+149362,L2/3,L2/3,L2/3 IT,L2/3 IT
+149363,L2/3,L2/3,L2/3 IT,L2/3 IT
+149364,L2/3,L1,VLMC,VLMC
+149365,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149366,L2/3,L2/3,Oligodendrocyte,L2/3 IT
+149367,L2/3,L2/3,L2/3 IT,L2/3 IT
+149368,L2/3,L1,Endothelial,Endothelial
+149369,L2/3,L2/3,L2/3 IT,L2/3 IT
+149370,L2/3,L2/3,Astrocyte,Astrocyte
+149371,L2/3,L2/3,L2/3 IT,L2/3 IT
+149372,L2/3,L1,Endothelial,Endothelial
+149373,L2/3,L2/3,Lamp5 Lhx6,Microglia-PVM
+149374,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149375,L2/3,L2/3,Astrocyte,Astrocyte
+149376,L2/3,L5,L6 IT Car3,L6 IT Car3
+149377,L2/3,L6,VLMC,VLMC
+149378,L2/3,L2/3,L2/3 IT,L2/3 IT
+149379,L2/3,L2/3,VLMC,VLMC
+149380,L2/3,L1,Microglia-PVM,Microglia-PVM
+149381,L2/3,L2/3,L2/3 IT,L2/3 IT
+149382,L2/3,L2/3,VLMC,VLMC
+149383,L2/3,L2/3,L2/3 IT,L2/3 IT
+149384,L2/3,L6,OPC,OPC
+149385,L2/3,L2/3,L2/3 IT,L2/3 IT
+149386,L2/3,L2/3,Vip,Vip
+149387,L2/3,L2/3,OPC,OPC
+149388,L2/3,L2/3,L2/3 IT,L2/3 IT
+149389,L2/3,L6,OPC,OPC
+149390,L2/3,L2/3,L2/3 IT,L2/3 IT
+149391,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149392,L2/3,L2/3,L2/3 IT,L2/3 IT
+149393,L2/3,L2/3,L2/3 IT,L2/3 IT
+149394,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149395,L2/3,L1,Microglia-PVM,Microglia-PVM
+149396,L2/3,L2/3,Sst,Sst
+149397,L2/3,L2/3,Vip,Vip
+149398,L2/3,L2/3,Vip,Vip
+149399,L2/3,L2/3,L2/3 IT,L2/3 IT
+149400,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149401,L2/3,L2/3,L2/3 IT,L2/3 IT
+149402,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+149403,L2/3,L2/3,L2/3 IT,L2/3 IT
+149404,L2/3,L5,Endothelial,Endothelial
+149405,L2/3,L2/3,L2/3 IT,L2/3 IT
+149406,L2/3,L2/3,Vip,Vip
+149407,L2/3,L1,Pax6,Pax6
+149408,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149409,L2/3,L1,Vip,Sncg
+149410,L2/3,L2/3,Pvalb,Pvalb
+149411,L2/3,L2/3,OPC,OPC
+149412,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149413,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149414,L2/3,L1,Microglia-PVM,Microglia-PVM
+149415,L2/3,L2/3,L2/3 IT,L2/3 IT
+149416,L2/3,L2/3,L2/3 IT,L2/3 IT
+149417,L2/3,L2/3,Astrocyte,Astrocyte
+149418,L2/3,L2/3,Astrocyte,Astrocyte
+149419,L2/3,L2/3,OPC,OPC
+149420,L2/3,L2/3,L2/3 IT,L2/3 IT
+149421,L2/3,L2/3,L2/3 IT,L2/3 IT
+149422,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+149423,L2/3,L2/3,Astrocyte,Astrocyte
+149424,L2/3,L1,Microglia-PVM,Microglia-PVM
+149425,L2/3,L2/3,Microglia-PVM,VLMC
+149426,L2/3,L2/3,L2/3 IT,L2/3 IT
+149427,L2/3,L2/3,L2/3 IT,L2/3 IT
+149428,L2/3,L2/3,L2/3 IT,L2/3 IT
+149429,L2/3,L2/3,Sst Chodl,Sst Chodl
+149430,L2/3,L4,Endothelial,Endothelial
+149431,L2/3,L2/3,Vip,Vip
+149432,L2/3,L2/3,L2/3 IT,L2/3 IT
+149433,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149434,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149435,L2/3,L2/3,L2/3 IT,L2/3 IT
+149436,L2/3,L2/3,L2/3 IT,L2/3 IT
+149437,L2/3,L2/3,Sst Chodl,Pvalb
+149438,L2/3,L2/3,Pax6,Microglia-PVM
+149439,L2/3,L6,Lamp5 Lhx6,Lamp5 Lhx6
+149440,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149441,L2/3,L2/3,Astrocyte,Astrocyte
+149442,L2/3,L2/3,L2/3 IT,L2/3 IT
+149443,L2/3,L2/3,Sst,Sst
+149444,L2/3,L1,Microglia-PVM,Microglia-PVM
+149445,L2/3,L2/3,Astrocyte,Astrocyte
+149446,L2/3,L2/3,L2/3 IT,L2/3 IT
+149447,L2/3,L6,Sst Chodl,Astrocyte
+149448,L2/3,L6,Sst Chodl,Microglia-PVM
+149449,L2/3,L2/3,L2/3 IT,L2/3 IT
+149450,L2/3,L2/3,Astrocyte,Astrocyte
+149451,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+149452,L2/3,L2/3,Endothelial,Endothelial
+149453,L2/3,L1,Microglia-PVM,Microglia-PVM
+149454,L2/3,L2/3,Pvalb,Pvalb
+149455,L2/3,L2/3,L2/3 IT,L2/3 IT
+149456,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149457,L2/3,L2/3,L2/3 IT,L2/3 IT
+149458,L2/3,L2/3,L2/3 IT,L2/3 IT
+149459,L2/3,L2/3,Lamp5,Lamp5
+149460,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+149461,L2/3,L2/3,L2/3 IT,L2/3 IT
+149462,L2/3,L1,Astrocyte,Astrocyte
+149463,L2/3,L1,Microglia-PVM,Microglia-PVM
+149464,L2/3,L2/3,L2/3 IT,L2/3 IT
+149465,L2/3,L2/3,L2/3 IT,L2/3 IT
+149466,L2/3,L2/3,L2/3 IT,L2/3 IT
+149467,L2/3,L4,Microglia-PVM,Microglia-PVM
+149468,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149469,L2/3,L2/3,L2/3 IT,L2/3 IT
+149470,L2/3,L2/3,L2/3 IT,L2/3 IT
+149471,L2/3,L2/3,L2/3 IT,L2/3 IT
+149472,L2/3,L2/3,L2/3 IT,L2/3 IT
+149473,L2/3,L2/3,L2/3 IT,L2/3 IT
+149474,L2/3,L1,Microglia-PVM,Microglia-PVM
+149475,L2/3,L2/3,L2/3 IT,L2/3 IT
+149476,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149477,L2/3,L1,Microglia-PVM,Microglia-PVM
+149478,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+149479,L2/3,L2/3,L2/3 IT,L2/3 IT
+149480,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149481,L2/3,L2/3,Vip,Vip
+149482,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149483,L2/3,L2/3,Sst,Sst
+149484,L2/3,L2/3,L2/3 IT,L2/3 IT
+149485,L2/3,L2/3,L2/3 IT,L2/3 IT
+149596,L2/3,L1,VLMC,VLMC
+149602,L2/3,L1,Endothelial,Endothelial
+149604,L2/3,L1,VLMC,VLMC
+149605,L2/3,L2/3,Endothelial,Endothelial
+149621,L2/3,L2/3,Sst,Sst
+149622,L2/3,L1,Vip,Sncg
+149628,L2/3,L1,Microglia-PVM,Microglia-PVM
+149634,L2/3,L2/3,L2/3 IT,L2/3 IT
+149636,L2/3,L2/3,L2/3 IT,L2/3 IT
+149641,L2/3,L2/3,L2/3 IT,L2/3 IT
+149643,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149644,L2/3,L2/3,L2/3 IT,L2/3 IT
+149646,L2/3,L2/3,Astrocyte,Astrocyte
+149652,L2/3,L2/3,L2/3 IT,L2/3 IT
+149654,L2/3,L2/3,Astrocyte,Astrocyte
+149655,L2/3,L1,VLMC,VLMC
+149656,L2/3,L2/3,L2/3 IT,L2/3 IT
+149658,L2/3,L2/3,Astrocyte,Astrocyte
+149659,L2/3,L1,Astrocyte,Astrocyte
+149660,L2/3,L2/3,Lamp5,Lamp5
+149662,L2/3,L1,Pax6,Pax6
+149664,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149665,L2/3,L1,Microglia-PVM,Microglia-PVM
+149666,L2/3,L2/3,Astrocyte,Astrocyte
+149667,L2/3,L2/3,Astrocyte,Astrocyte
+149668,L2/3,L2/3,L2/3 IT,L2/3 IT
+149669,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+149670,L2/3,L2/3,L2/3 IT,L2/3 IT
+149671,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+149672,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+149674,L2/3,L2/3,Vip,Vip
+149675,L2/3,L1,Astrocyte,Astrocyte
+149676,L2/3,L2/3,Astrocyte,Astrocyte
+149677,L2/3,L2/3,Endothelial,Endothelial
+149678,L2/3,L2/3,L2/3 IT,L2/3 IT
+149679,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149680,L2/3,L2/3,Astrocyte,Astrocyte
+149681,L2/3,L2/3,L2/3 IT,L2/3 IT
+149682,L2/3,L2/3,L2/3 IT,L2/3 IT
+149684,L2/3,L2/3,L2/3 IT,L2/3 IT
+149685,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+149686,L2/3,L1,Astrocyte,Astrocyte
+149687,L2/3,L5,Endothelial,Endothelial
+149688,L2/3,L2/3,L2/3 IT,L2/3 IT
+149689,L2/3,L2/3,Sst,Sst
+149690,L2/3,L2/3,Pvalb,Pvalb
+149691,L2/3,L2/3,L2/3 IT,L2/3 IT
+149692,L2/3,L2/3,Sst,Sst
+149693,L2/3,L2/3,VLMC,VLMC
+149694,L2/3,L1,VLMC,VLMC
+149695,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+149696,L2/3,L2/3,L2/3 IT,L2/3 IT
+149697,L2/3,L2/3,L2/3 IT,L2/3 IT
+149698,L2/3,L1,Microglia-PVM,Microglia-PVM
+149699,L2/3,L2/3,Vip,Vip
+149700,L2/3,L2/3,L2/3 IT,L2/3 IT
+149701,L2/3,L2/3,L2/3 IT,L2/3 IT
+149702,L2/3,L2/3,L2/3 IT,L2/3 IT
+149703,L2/3,L2/3,L2/3 IT,L2/3 IT
+149704,L2/3,L2/3,Lamp5 Lhx6,Sst Chodl
+149705,L2/3,L2/3,L2/3 IT,L2/3 IT
+149706,L2/3,L2/3,L2/3 IT,L2/3 IT
+149707,L2/3,L5,Astrocyte,Astrocyte
+151388,L5,L6,VLMC,VLMC
+151389,L5,L4,L5 IT,L5 IT
+151391,L5,L6,L6 IT,L6 IT
+151392,L5,L6,L6 IT,L6 IT
+151394,L5,L5,L5/6 NP,L5/6 NP
+151395,L5,L4,L5 IT,L5 IT
+151397,L5,L6,VLMC,VLMC
+151398,L5,L4,L5 IT,L5 IT
+151399,L5,L6,Oligodendrocyte,Oligodendrocyte
+151400,L5,L5,L6 IT Car3,L6 IT Car3
+151401,L5,L5,L5 IT,L5 IT
+151402,L5,L5,Microglia-PVM,Microglia-PVM
+151403,L5,L6,Astrocyte,Astrocyte
+151404,L5,L4,Sst,Sst
+151405,L5,L6,Oligodendrocyte,Oligodendrocyte
+151406,L5,L2/3,Sst,Sst
+151407,L5,L4,L5 IT,L5 IT
+151408,L5,L6,Astrocyte,Astrocyte
+151409,L5,L5,VLMC,VLMC
+151410,L5,L5,L5 IT,L5 IT
+151411,L5,L5,L5 IT,L5 IT
+151413,L5,L5,L5 IT,L5 IT
+151414,L5,L6,Microglia-PVM,Microglia-PVM
+151417,L5,L5,Oligodendrocyte,Oligodendrocyte
+151418,L5,L6,Astrocyte,Astrocyte
+151419,L5,L2/3,VLMC,VLMC
+151420,L5,L4,VLMC,VLMC
+151422,L5,L5,L5 IT,L5 IT
+151423,L5,L6,Oligodendrocyte,Oligodendrocyte
+151425,L5,L5,L5 IT,L5 IT
+151427,L5,L5,L5 IT,L5 IT
+151428,L5,L6,Sst,Sst
+151430,L5,L5,L5 IT,L5 IT
+151431,L5,L4,Astrocyte,Astrocyte
+151434,L5,L5,L5/6 NP,L5/6 NP
+151435,L5,L5,L5 IT,L5 IT
+151438,L5,L6,Endothelial,Microglia-PVM
+151440,L5,L5,VLMC,VLMC
+151442,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+151443,L5,L2/3,Microglia-PVM,Microglia-PVM
+151445,L5,L5,L5 IT,L5 IT
+151446,L5,L5,L5 IT,L5 IT
+151448,L5,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+151449,L5,L4,OPC,OPC
+151453,L5,L5,L5 IT,L5 IT
+151454,L5,L4,Lamp5 Lhx6,Lamp5 Lhx6
+151455,L5,L5,Endothelial,Endothelial
+151460,L5,L5,Endothelial,Endothelial
+151462,L5,L4,Endothelial,Endothelial
+151468,L5,L5,L5 IT,L5 IT
+151469,L5,L5,L5 IT,L5 IT
+151473,L5,L5,L5 IT,L5 IT
+151475,L5,L5,Astrocyte,Astrocyte
+151477,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+151479,L5,L5,L5 IT,L5 IT
+151482,L5,L5,L5 IT,L5 IT
+151487,L5,L6,Astrocyte,Astrocyte
+151491,L5,L4,Pvalb,Pvalb
+151494,L5,L5,L5 IT,L5 IT
+151498,L5,L5,L5 ET,L5 ET
+151500,L5,L4,Oligodendrocyte,Oligodendrocyte
+151502,L5,L4,L5 IT,L4 IT
+151506,L5,L5,L5 IT,L5 IT
+151513,L5,L6,Endothelial,Endothelial
+151694,L5,L5,L5 IT,L5 IT
+151695,L4,L4,Endothelial,Endothelial
+151696,L4,L6,Microglia-PVM,Microglia-PVM
+151697,L4,L4,Pvalb,Pvalb
+151698,L4,L4,L4 IT,L4 IT
+151699,L5,L1,Endothelial,Microglia-PVM
+151700,L4,L4,Sst,Sst
+151701,L4,L4,L4 IT,L4 IT
+151702,L5,L5,Oligodendrocyte,Oligodendrocyte
+151703,L4,L4,L5 IT,L5 IT
+151704,L4,L4,L4 IT,L4 IT
+151705,L4,L4,L4 IT,L4 IT
+151706,L4,L4,Lamp5,Lamp5
+151707,L4,L5,Pvalb,Pvalb
+151708,L4,L4,L4 IT,L5 IT
+151709,L4,L4,Sst,Sst
+151710,L4,L4,L4 IT,L4 IT
+151711,L4,L4,Pvalb,Pvalb
+151712,L4,L5,Microglia-PVM,Microglia-PVM
+151713,L4,L4,L4 IT,L4 IT
+151714,L4,L4,L2/3 IT,L2/3 IT
+151715,L4,L4,Sst,Sst
+151716,L4,L4,Endothelial,Endothelial
+151717,L5,L5,L5 IT,L5 IT
+151718,L5,L5,L5 IT,L4 IT
+151719,L4,L5,L5 IT,L5 IT
+151720,L4,L4,Oligodendrocyte,Oligodendrocyte
+151721,L5,L5,L5 IT,L4 IT
+151722,L4,L2/3,Endothelial,Endothelial
+151723,L4,L2/3,Endothelial,Endothelial
+151724,L4,L4,Astrocyte,Astrocyte
+151725,L4,L4,L4 IT,L4 IT
+151726,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+151727,L4,L5,L5 IT,L5 IT
+151728,L4,L4,L4 IT,L4 IT
+151729,L4,L5,L5 IT,L5 IT
+151730,L4,L4,L5 IT,L5 IT
+151731,L4,L4,Endothelial,Endothelial
+151732,L5,L5,Oligodendrocyte,Oligodendrocyte
+151733,L4,L6,OPC,OPC
+151734,L4,L4,L4 IT,L4 IT
+151735,L5,L5,Microglia-PVM,Sst Chodl
+151736,L4,L4,L4 IT,L4 IT
+151737,L4,L4,L4 IT,L5 IT
+151738,L4,L4,L4 IT,L4 IT
+151739,L4,L4,Oligodendrocyte,Oligodendrocyte
+151740,L4,L4,L4 IT,L4 IT
+151741,L4,L4,L4 IT,L4 IT
+151742,L4,L6,Oligodendrocyte,Oligodendrocyte
+151743,L5,L6,Microglia-PVM,Microglia-PVM
+151744,L4,L4,Astrocyte,Astrocyte
+151745,L4,L4,L4 IT,L4 IT
+151746,L4,L5,Endothelial,Endothelial
+151747,L4,L4,L4 IT,L4 IT
+151748,L5,L5,L5 IT,L5 IT
+151749,L4,L4,L4 IT,L4 IT
+151750,L5,L5,L5 IT,L5 IT
+151751,L4,L4,L4 IT,L4 IT
+151752,L5,L2/3,Microglia-PVM,Microglia-PVM
+151753,L5,L6,Endothelial,Endothelial
+151754,L4,L4,L4 IT,Microglia-PVM
+151755,L4,L5,Oligodendrocyte,L6 IT
+151756,L4,L4,Pvalb,Pvalb
+151757,L4,L5,L5 IT,L5 IT
+151758,L4,L4,Astrocyte,Astrocyte
+151759,L4,L4,L4 IT,L4 IT
+151760,L4,L4,L4 IT,L4 IT
+151761,L4,L4,Oligodendrocyte,Oligodendrocyte
+151762,L5,L5,L5 IT,L5 IT
+151763,L4,L5,Pvalb,Pvalb
+151764,L4,L4,L4 IT,L4 IT
+151765,L4,L5,Astrocyte,Astrocyte
+151766,L5,L5,L5 ET,L5 ET
+151767,L4,L4,L4 IT,L4 IT
+151768,L5,L5,Endothelial,Endothelial
+151769,L5,L5,L5 ET,L5 ET
+151770,L4,L5,L4 IT,L5 IT
+151771,L4,L5,L5 IT,L5 IT
+151772,L4,L5,L5 IT,L5 IT
+151773,L5,L5,L5 IT,L5 IT
+151774,L4,L5,Endothelial,Endothelial
+151775,L5,L5,Astrocyte,Astrocyte
+151776,L4,L4,L4 IT,L4 IT
+151777,L4,L4,L4 IT,L4 IT
+151778,L4,L4,L4 IT,L4 IT
+151779,L4,L4,L4 IT,L4 IT
+151780,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+151781,L4,L4,L4 IT,L4 IT
+151782,L4,L5,L5 IT,L5 IT
+151783,L4,L5,Lamp5 Lhx6,Lamp5 Lhx6
+151784,L4,L4,L4 IT,L5 IT
+151785,L4,L4,L4 IT,L4 IT
+151786,L5,L5,L5 IT,L5 IT
+151787,L4,L4,L4 IT,L4 IT
+151788,L4,L4,Sst,Sst
+151789,L4,L4,L4 IT,L4 IT
+151790,L4,L5,Oligodendrocyte,Oligodendrocyte
+151791,L4,L4,Pvalb,Pvalb
+151792,L4,L4,L4 IT,L4 IT
+151793,L5,L5,L5 IT,L5 IT
+151794,L5,L4,L5 IT,L5 IT
+151795,L4,L4,Oligodendrocyte,Oligodendrocyte
+151796,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+151797,L4,L4,L5 IT,L5 IT
+151798,L4,L4,L4 IT,L4 IT
+151799,L5,L5,Microglia-PVM,Microglia-PVM
+151800,L4,L5,Oligodendrocyte,Oligodendrocyte
+151801,L4,L4,L4 IT,L4 IT
+151802,L4,L4,L4 IT,L4 IT
+151803,L4,L4,L4 IT,L4 IT
+151804,L4,L4,L4 IT,L4 IT
+151805,L4,L4,L4 IT,L4 IT
+151806,L4,L4,Astrocyte,Astrocyte
+151807,L4,L4,Oligodendrocyte,Oligodendrocyte
+151808,L5,L5,Endothelial,Endothelial
+151809,L4,L2/3,Lamp5,Lamp5
+151810,L4,L4,Oligodendrocyte,Oligodendrocyte
+151811,L4,L4,L5 IT,L5 IT
+151812,L4,L1,Lamp5 Lhx6,Lamp5 Lhx6
+151813,L4,L4,Chandelier,Chandelier
+151814,L4,L4,L4 IT,L4 IT
+151815,L4,L4,Endothelial,Endothelial
+151816,L4,L2/3,Lamp5,Lamp5 Lhx6
+151817,L4,L4,L4 IT,L4 IT
+151818,L5,L5,L5 IT,L5 IT
+151819,L4,L4,L2/3 IT,L2/3 IT
+151820,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+151821,L5,L5,Lamp5 Lhx6,Lamp5 Lhx6
+151822,L4,L4,L4 IT,L4 IT
+151823,L4,L4,L5 IT,L5 IT
+151824,L4,L4,L4 IT,L4 IT
+151825,L5,L6,L6 IT,L6 IT
+151826,L4,L4,L4 IT,L4 IT
+151827,L4,L1,Astrocyte,Astrocyte
+151828,L4,L4,L2/3 IT,L2/3 IT
+151829,L5,L5,L5 IT,L5 IT
+151830,L4,L4,L4 IT,L4 IT
+151831,L4,L5,L4 IT,L5 IT
+151832,L5,L4,L4 IT,L4 IT
+151833,L4,L4,Pvalb,Pvalb
+151834,L4,L5,Endothelial,Endothelial
+151835,L4,L4,Endothelial,Endothelial
+151836,L4,L4,L4 IT,L4 IT
+151837,L4,L5,Microglia-PVM,Microglia-PVM
+151838,L4,L5,L5 IT,L5 IT
+151839,L5,L5,L5 ET,L5 ET
+151840,L4,L6,L6 IT,L6 IT
+151841,L5,L5,L5 ET,L5 ET
+151842,L4,L5,L5 IT,L5 IT
+151843,L5,L5,L5 IT,L5 IT
+151844,L4,L2/3,Astrocyte,Astrocyte
+151845,L4,L5,L5 IT,L5 ET
+151846,L4,L5,L5 IT,L5 IT
+151847,L4,L4,L4 IT,L4 IT
+151848,L4,L4,L4 IT,L4 IT
+151849,L4,L5,Astrocyte,Astrocyte
+151850,L5,L5,L5 IT,L5 IT
+151851,L4,L4,L4 IT,L4 IT
+151852,L4,L4,Endothelial,Endothelial
+151853,L5,L5,L5 IT,L5 IT
+151854,L4,L4,L4 IT,L4 IT
+151855,L4,L4,Microglia-PVM,Microglia-PVM
+151856,L4,L4,L4 IT,L4 IT
+151857,L5,L5,L5 IT,L5 IT
+151858,L4,L4,Sst,Sst
+151859,L4,L4,Pax6,Pax6
+151860,L4,L1,Astrocyte,Astrocyte
+151861,L4,L4,L4 IT,L4 IT
+151862,L5,L5,L5 IT,L5 IT
+151863,L4,L5,Astrocyte,Astrocyte
+151864,L4,L5,L4 IT,L5 IT
+151865,L5,L5,L5 IT,L4 IT
+151866,L4,L4,L4 IT,L4 IT
+151867,L4,L4,L4 IT,L4 IT
+151868,L4,L4,L4 IT,L4 IT
+151869,L5,L5,Microglia-PVM,Microglia-PVM
+151870,L4,L4,Endothelial,Endothelial
+151871,L4,L4,L5 ET,L5 ET
+151873,L4,L6,Lamp5 Lhx6,L6 IT
+151874,L4,L4,Astrocyte,Astrocyte
+151875,L4,L4,L4 IT,L4 IT
+151876,L4,L4,Pvalb,Pvalb
+151878,L4,L4,Endothelial,Endothelial
+151879,L4,L4,L4 IT,L4 IT
+151880,L4,L5,VLMC,VLMC
+151882,L4,L5,L5 ET,L5 ET
+151883,L4,L4,Astrocyte,Astrocyte
+151884,L4,L5,Sst,Sst
+151885,L4,L2/3,Microglia-PVM,Microglia-PVM
+151887,L4,L5,Oligodendrocyte,Oligodendrocyte
+151889,L4,L4,L4 IT,L4 IT
+151890,L4,L4,Microglia-PVM,Microglia-PVM
+151891,L4,L4,L4 IT,L4 IT
+151892,L4,L5,VLMC,VLMC
+151893,L4,L4,L4 IT,L4 IT
+151895,L4,L4,L4 IT,L4 IT
+151896,L4,L4,Microglia-PVM,L4 IT
+151897,L4,L4,L4 IT,L4 IT
+151898,L4,L2/3,VLMC,VLMC
+151900,L4,L4,L4 IT,L4 IT
+151902,L4,L5,Astrocyte,Astrocyte
+151903,L4,L4,L4 IT,L4 IT
+151904,L4,L4,Pvalb,Pvalb
+151905,L4,L4,Oligodendrocyte,Oligodendrocyte
+151907,L4,L5,Oligodendrocyte,Oligodendrocyte
+151908,L4,L5,Endothelial,Endothelial
+151909,L4,L4,L4 IT,L4 IT
+151910,L4,L4,L4 IT,L4 IT
+151911,L4,L2/3,Pvalb,Pvalb
+151912,L4,L5,L4 IT,L5 IT
+151913,L4,L2/3,Vip,Vip
+151914,L4,L4,Oligodendrocyte,Oligodendrocyte
+151916,L4,L5,Oligodendrocyte,Oligodendrocyte
+151918,L4,L4,Oligodendrocyte,Oligodendrocyte
+151919,L4,L4,Sst,Sst
+151920,L4,L5,Oligodendrocyte,Oligodendrocyte
+151921,L4,L1,VLMC,VLMC
+151923,L4,L4,Lamp5 Lhx6,L4 IT
+151924,L4,L5,VLMC,VLMC
+151925,L4,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+151926,L4,L1,Astrocyte,Astrocyte
+151927,L4,L4,Sst,Sst
+151928,L4,L4,L4 IT,L4 IT
+151929,L4,L4,L4 IT,L4 IT
+151930,L4,L2/3,Endothelial,Endothelial
+151932,L4,L2/3,Endothelial,Endothelial
+151934,L4,L4,L4 IT,Vip
+151936,L4,L4,L4 IT,L4 IT
+151938,L4,L4,L4 IT,L4 IT
+151939,L4,L4,Astrocyte,Astrocyte
+151940,L4,L1,Oligodendrocyte,Oligodendrocyte
+151942,L4,L4,Oligodendrocyte,Oligodendrocyte
+151944,L4,L5,Astrocyte,Astrocyte
+151946,L4,L4,Sst,Sst
+151955,L4,L2/3,Endothelial,Endothelial
+151957,L4,L5,Oligodendrocyte,Oligodendrocyte
+151959,L4,L6,Oligodendrocyte,Oligodendrocyte
+151963,L4,L2/3,L2/3 IT,L2/3 IT
+151964,L4,L2/3,Sst Chodl,Sst Chodl
+151965,L4,L4,L6 IT Car3,Oligodendrocyte
+151968,L4,L4,L4 IT,L4 IT
+151969,L4,L4,Lamp5 Lhx6,Lamp5 Lhx6
+151973,L4,L4,Astrocyte,Astrocyte
+151974,L4,L4,L5 IT,L5 IT
+151980,L4,L2/3,VLMC,VLMC
+151983,L4,L4,L4 IT,L4 IT
+151989,L4,L6,Oligodendrocyte,Oligodendrocyte
+151991,L4,L4,Chandelier,Chandelier
+151994,L4,L4,Sst,Pvalb
+151995,L4,L4,Pvalb,Pvalb
+151999,L4,L4,Oligodendrocyte,Oligodendrocyte
+152007,L4,L2/3,Vip,Sncg
+152009,L4,L4,L4 IT,L4 IT
+152011,L4,L4,Sst,Sst
+152016,L4,L4,L4 IT,L4 IT
+152049,L2/3,L6,Astrocyte,Astrocyte
+152050,L2/3,L2/3,L2/3 IT,L2/3 IT
+152051,L4,L4,Pvalb,Pvalb
+152052,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152053,L2/3,L1,Astrocyte,Astrocyte
+152054,L2/3,L4,Astrocyte,Astrocyte
+152055,L2/3,L2/3,L2/3 IT,L2/3 IT
+152056,L2/3,L2/3,Lamp5,Lamp5
+152057,L4,L4,Oligodendrocyte,Oligodendrocyte
+152058,L2/3,L2/3,L2/3 IT,L4 IT
+152059,L2/3,L2/3,Astrocyte,Astrocyte
+152060,L2/3,L2/3,VLMC,VLMC
+152061,L4,L4,Astrocyte,Astrocyte
+152062,L2/3,L1,Astrocyte,Astrocyte
+152063,L2/3,L2/3,L2/3 IT,L2/3 IT
+152064,L4,L2/3,L2/3 IT,L2/3 IT
+152065,L2/3,L2/3,L2/3 IT,L2/3 IT
+152066,L4,L4,Astrocyte,Astrocyte
+152067,L4,L4,Pvalb,Pvalb
+152068,L4,L4,L4 IT,L4 IT
+152069,L4,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152070,L4,L4,Oligodendrocyte,Oligodendrocyte
+152071,L4,L4,L4 IT,L4 IT
+152072,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152073,L2/3,L2/3,Vip,Vip
+152074,L4,L4,L4 IT,L4 IT
+152075,L4,L2/3,Sst Chodl,Sst Chodl
+152076,L4,L2/3,L2/3 IT,L4 IT
+152077,L4,L4,L4 IT,L4 IT
+152078,L4,L2/3,L2/3 IT,L2/3 IT
+152079,L4,L6,Oligodendrocyte,Oligodendrocyte
+152080,L2/3,L4,Sst,Sst
+152081,L4,L4,VLMC,VLMC
+152082,L4,L4,L4 IT,L4 IT
+152083,L2/3,L2/3,Sst,Sst
+152084,L4,L2/3,L4 IT,L2/3 IT
+152085,L2/3,L2/3,L2/3 IT,L2/3 IT
+152086,L4,L4,Pvalb,Pvalb
+152087,L4,L2/3,L4 IT,L4 IT
+152088,L4,L4,L4 IT,L4 IT
+152089,L2/3,L2/3,L2/3 IT,L2/3 IT
+152090,L4,L5,Astrocyte,Astrocyte
+152091,L4,L2/3,Endothelial,Endothelial
+152092,L2/3,L2/3,L4 IT,L4 IT
+152093,L4,L2/3,L6 IT Car3,L6 IT Car3
+152094,L4,L4,L4 IT,L4 IT
+152095,L4,L4,L4 IT,L4 IT
+152096,L2/3,L2/3,L2/3 IT,L2/3 IT
+152097,L4,L4,L2/3 IT,L2/3 IT
+152098,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152099,L4,L2/3,OPC,OPC
+152100,L2/3,L2/3,L2/3 IT,L2/3 IT
+152101,L4,L4,L2/3 IT,L2/3 IT
+152102,L4,L4,Oligodendrocyte,Oligodendrocyte
+152103,L4,L4,L4 IT,L4 IT
+152104,L4,L2/3,L4 IT,L4 IT
+152105,L4,L2/3,OPC,OPC
+152106,L4,L1,Microglia-PVM,Microglia-PVM
+152107,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152108,L2/3,L1,Microglia-PVM,Microglia-PVM
+152109,L2/3,L4,VLMC,VLMC
+152110,L2/3,L2/3,L2/3 IT,L2/3 IT
+152111,L4,L4,Oligodendrocyte,Oligodendrocyte
+152112,L4,L6,Oligodendrocyte,Oligodendrocyte
+152113,L2/3,L1,Endothelial,Endothelial
+152114,L2/3,L2/3,Lamp5,Lamp5
+152115,L2/3,L2/3,Astrocyte,Astrocyte
+152116,L4,L2/3,Sst,Sst
+152117,L2/3,L4,Astrocyte,Astrocyte
+152118,L4,L2/3,Endothelial,Astrocyte
+152119,L4,L5,Astrocyte,Astrocyte
+152120,L2/3,L2/3,L4 IT,L4 IT
+152121,L2/3,L1,VLMC,VLMC
+152122,L4,L4,L4 IT,L4 IT
+152123,L2/3,L4,Microglia-PVM,Microglia-PVM
+152124,L4,L1,VLMC,VLMC
+152125,L2/3,L2/3,VLMC,VLMC
+152126,L4,L4,L4 IT,L4 IT
+152127,L4,L1,Microglia-PVM,Microglia-PVM
+152128,L4,L1,Oligodendrocyte,Oligodendrocyte
+152129,L4,L4,L4 IT,L4 IT
+152130,L2/3,L4,L4 IT,L4 IT
+152131,L4,L2/3,Sst,Sst
+152132,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152133,L4,L4,L4 IT,L4 IT
+152134,L2/3,L2/3,L4 IT,L4 IT
+152135,L4,L4,L4 IT,L4 IT
+152136,L4,L1,Oligodendrocyte,Oligodendrocyte
+152137,L4,L4,L4 IT,L4 IT
+152138,L2/3,L2/3,Astrocyte,Astrocyte
+152139,L4,L2/3,Endothelial,Endothelial
+152140,L2/3,L2/3,L2/3 IT,L2/3 IT
+152141,L4,L1,Oligodendrocyte,Oligodendrocyte
+152142,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152143,L2/3,L2/3,Lamp5,Lamp5
+152144,L4,L4,L4 IT,L5 ET
+152145,L4,L4,L4 IT,L4 IT
+152146,L4,L4,L4 IT,L4 IT
+152147,L4,L4,L4 IT,L4 IT
+152148,L2/3,L2/3,L2/3 IT,L2/3 IT
+152149,L2/3,L1,Endothelial,Endothelial
+152150,L4,L2/3,L4 IT,L4 IT
+152151,L4,L5,Lamp5 Lhx6,Lamp5 Lhx6
+152152,L4,L4,Lamp5,Lamp5
+152153,L4,L5,Oligodendrocyte,Oligodendrocyte
+152154,L4,L4,L2/3 IT,L2/3 IT
+152155,L4,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152156,L2/3,L4,Sst,Sst
+152157,L4,L2/3,L2/3 IT,L4 IT
+152158,L4,L1,Oligodendrocyte,Oligodendrocyte
+152159,L2/3,L2/3,L2/3 IT,L2/3 IT
+152160,L4,L4,Lamp5,Lamp5
+152161,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152162,L4,L1,Astrocyte,Astrocyte
+152163,L4,L4,Oligodendrocyte,Oligodendrocyte
+152164,L4,L2/3,L4 IT,L4 IT
+152165,L2/3,L2/3,L2/3 IT,L2/3 IT
+152166,L2/3,L2/3,VLMC,VLMC
+152167,L2/3,L2/3,Sncg,Sncg
+152168,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152169,L4,L1,Microglia-PVM,Microglia-PVM
+152170,L4,L4,Endothelial,Endothelial
+152171,L2/3,L2/3,L2/3 IT,L2/3 IT
+152172,L2/3,L2/3,OPC,OPC
+152173,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152174,L2/3,L5,Microglia-PVM,Microglia-PVM
+152175,L4,L2/3,L2/3 IT,L2/3 IT
+152176,L4,L1,Microglia-PVM,Microglia-PVM
+152177,L4,L4,Microglia-PVM,Microglia-PVM
+152178,L4,L1,Oligodendrocyte,Oligodendrocyte
+152179,L4,L4,Microglia-PVM,Microglia-PVM
+152180,L4,L4,OPC,OPC
+152181,L4,L1,OPC,OPC
+152182,L4,L4,L4 IT,L4 IT
+152183,L2/3,L2/3,L2/3 IT,L2/3 IT
+152184,L4,L4,Endothelial,Endothelial
+152185,L4,L2/3,Pvalb,Pvalb
+152186,L4,L4,Microglia-PVM,Oligodendrocyte
+152187,L4,L4,Lamp5 Lhx6,Lamp5 Lhx6
+152188,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152189,L4,L4,Oligodendrocyte,Oligodendrocyte
+152190,L4,L4,L4 IT,L4 IT
+152191,L4,L4,Endothelial,Endothelial
+152192,L2/3,L2/3,VLMC,VLMC
+152193,L2/3,L2/3,L2/3 IT,L2/3 IT
+152194,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+152195,L4,L1,Astrocyte,Astrocyte
+152196,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152197,L4,L1,Astrocyte,Astrocyte
+152198,L4,L6,Oligodendrocyte,Oligodendrocyte
+152199,L2/3,L2/3,Pvalb,Pvalb
+152200,L4,L5,Oligodendrocyte,Oligodendrocyte
+152201,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152202,L2/3,L4,Pax6,Vip
+152203,L2/3,L1,Astrocyte,Astrocyte
+152204,L4,L4,L2/3 IT,L2/3 IT
+152205,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152206,L2/3,L2/3,Pvalb,Pvalb
+152207,L4,L2/3,L6 IT Car3,L6 IT Car3
+152208,L2/3,L2/3,L2/3 IT,L4 IT
+152209,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152210,L2/3,L2/3,L2/3 IT,L2/3 IT
+152211,L4,L2/3,L6 IT Car3,L6 IT Car3
+152212,L4,L4,Oligodendrocyte,Oligodendrocyte
+152213,L4,L4,L4 IT,L4 IT
+152214,L2/3,L5,Microglia-PVM,Oligodendrocyte
+152215,L4,L1,Microglia-PVM,Microglia-PVM
+152216,L2/3,L2/3,Lamp5,Lamp5
+152217,L4,L4,Oligodendrocyte,Oligodendrocyte
+152218,L2/3,L2/3,L2/3 IT,L2/3 IT
+152219,L4,L4,L4 IT,L4 IT
+152220,L2/3,L2/3,Pvalb,Pvalb
+152221,L2/3,L2/3,L2/3 IT,Lamp5 Lhx6
+152222,L4,L4,L2/3 IT,L2/3 IT
+152223,L4,L2/3,Astrocyte,Astrocyte
+152224,L2/3,L2/3,Astrocyte,Astrocyte
+152225,L4,L4,L4 IT,L4 IT
+152226,L4,L1,Endothelial,Endothelial
+152227,L4,L2/3,Astrocyte,Astrocyte
+152228,L2/3,L2/3,VLMC,VLMC
+152229,L4,L6,Endothelial,Endothelial
+152230,L2/3,L2/3,L2/3 IT,L2/3 IT
+152231,L2/3,L1,Astrocyte,Astrocyte
+152232,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152233,L4,L4,Oligodendrocyte,Oligodendrocyte
+152234,L2/3,L4,L2/3 IT,L2/3 IT
+152235,L4,L5,Oligodendrocyte,Oligodendrocyte
+152236,L2/3,L1,VLMC,VLMC
+152237,L2/3,L2/3,Vip,Vip
+152238,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152239,L4,L4,Vip,Vip
+152240,L4,L1,Oligodendrocyte,Oligodendrocyte
+152241,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+152242,L2/3,L2/3,L2/3 IT,L2/3 IT
+152243,L4,L5,Astrocyte,Astrocyte
+152244,L2/3,L4,Pvalb,Pvalb
+152245,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152246,L2/3,L2/3,VLMC,VLMC
+152247,L4,L1,Oligodendrocyte,Oligodendrocyte
+152248,L2/3,L6,Astrocyte,Astrocyte
+152249,L2/3,L2/3,L2/3 IT,L2/3 IT
+152250,L2/3,L2/3,Vip,Vip
+152251,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152252,L2/3,L2/3,L2/3 IT,L2/3 IT
+152253,L4,L6,Microglia-PVM,Microglia-PVM
+152254,L2/3,L2/3,VLMC,VLMC
+152255,L2/3,L2/3,Astrocyte,Astrocyte
+152256,L2/3,L2/3,Vip,Vip
+152257,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152258,L2/3,L2/3,L2/3 IT,L2/3 IT
+152259,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152260,L4,L2/3,Lamp5,Lamp5
+152261,L2/3,L2/3,L2/3 IT,L2/3 IT
+152262,L2/3,L2/3,L2/3 IT,L2/3 IT
+152263,L4,L2/3,Vip,Vip
+152264,L2/3,L2/3,L2/3 IT,L2/3 IT
+152265,L2/3,L2/3,VLMC,VLMC
+152266,L2/3,L2/3,L2/3 IT,L2/3 IT
+152267,L2/3,L5,Astrocyte,Astrocyte
+152268,L2/3,L2/3,L2/3 IT,L2/3 IT
+152269,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152270,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152271,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152272,L2/3,L1,Microglia-PVM,Microglia-PVM
+152273,L2/3,L1,Astrocyte,Astrocyte
+152274,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152275,L2/3,L2/3,Endothelial,Endothelial
+152276,L2/3,L2/3,L2/3 IT,L2/3 IT
+152277,L2/3,L4,Endothelial,Endothelial
+152278,L2/3,L2/3,L2/3 IT,L2/3 IT
+152279,L2/3,L1,Microglia-PVM,Microglia-PVM
+152280,L2/3,L1,Microglia-PVM,Microglia-PVM
+152281,L4,L4,L2/3 IT,L4 IT
+152282,L2/3,L2/3,Lamp5,Lamp5
+152283,L2/3,L2/3,VLMC,VLMC
+152284,L2/3,L2/3,Sst,Sst
+152285,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152286,L2/3,L2/3,L2/3 IT,L2/3 IT
+152287,L2/3,L4,L2/3 IT,L2/3 IT
+152288,L2/3,L2/3,Astrocyte,Astrocyte
+152289,L2/3,L2/3,Astrocyte,Astrocyte
+152290,L2/3,L2/3,L4 IT,L4 IT
+152291,L2/3,L1,OPC,OPC
+152292,L2/3,L5,L6 IT Car3,L6 IT Car3
+152293,L4,L2/3,L2/3 IT,L2/3 IT
+152294,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152295,L2/3,L1,Endothelial,Endothelial
+152296,L2/3,L2/3,L2/3 IT,L2/3 IT
+152297,L2/3,L4,Astrocyte,Astrocyte
+152298,L2/3,L2/3,L2/3 IT,L2/3 IT
+152299,L2/3,L4,Pvalb,Pvalb
+152300,L2/3,L4,OPC,OPC
+152301,L4,L2/3,Astrocyte,Astrocyte
+152302,L2/3,L2/3,L2/3 IT,L2/3 IT
+152303,L4,L4,L4 IT,L4 IT
+152304,L2/3,L2/3,L2/3 IT,L2/3 IT
+152305,L4,L2/3,Astrocyte,Astrocyte
+152306,L2/3,L4,L4 IT,L4 IT
+152307,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152308,L4,L2/3,Endothelial,Endothelial
+152309,L4,L2/3,L4 IT,L4 IT
+152310,L2/3,L4,Sst,Sst
+152311,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+152312,L2/3,L4,Microglia-PVM,Oligodendrocyte
+152313,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152314,L4,L2/3,L2/3 IT,L2/3 IT
+152315,L2/3,L2/3,L2/3 IT,L2/3 IT
+152316,L2/3,L2/3,Vip,Vip
+152317,L4,L2/3,Microglia-PVM,Microglia-PVM
+152318,L2/3,L2/3,L2/3 IT,L2/3 IT
+152319,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152320,L2/3,L2/3,Vip,Vip
+152321,L2/3,L1,Microglia-PVM,Microglia-PVM
+152322,L2/3,L2/3,L2/3 IT,L2/3 IT
+152323,L2/3,L2/3,Astrocyte,L2/3 IT
+152324,L4,L2/3,Microglia-PVM,Microglia-PVM
+152325,L2/3,L2/3,L4 IT,L4 IT
+152326,L2/3,L2/3,L2/3 IT,L4 IT
+152327,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152328,L2/3,L1,Microglia-PVM,Microglia-PVM
+152329,L4,L1,Oligodendrocyte,Oligodendrocyte
+152330,L4,L4,Sst,Sst
+152331,L2/3,L2/3,L2/3 IT,L2/3 IT
+152332,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152333,L2/3,L2/3,L2/3 IT,L2/3 IT
+152334,L2/3,L2/3,Astrocyte,Astrocyte
+152335,L2/3,L2/3,Astrocyte,Astrocyte
+152336,L2/3,L2/3,VLMC,VLMC
+152337,L2/3,L2/3,L2/3 IT,L4 IT
+152338,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152339,L4,L6,Sst,Sst
+152340,L2/3,L4,Sst,Sst
+152341,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152342,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152343,L2/3,L1,Lamp5,Lamp5
+152344,L2/3,L2/3,L2/3 IT,L2/3 IT
+152345,L2/3,L2/3,Lamp5 Lhx6,L6 IT
+152346,L2/3,L4,L4 IT,L4 IT
+152347,L2/3,L2/3,Lamp5 Lhx6,OPC
+152348,L2/3,L4,Sst,Sst
+152349,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152350,L2/3,L2/3,L2/3 IT,L2/3 IT
+152351,L4,L1,Oligodendrocyte,Oligodendrocyte
+152352,L2/3,L2/3,L2/3 IT,L2/3 IT
+152353,L4,L4,L4 IT,L4 IT
+152354,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152355,L2/3,L1,VLMC,VLMC
+152356,L2/3,L2/3,L2/3 IT,L2/3 IT
+152357,L2/3,L2/3,VLMC,VLMC
+152358,L4,L2/3,Astrocyte,Astrocyte
+152359,L2/3,L4,Lamp5 Lhx6,Microglia-PVM
+152360,L4,L1,Astrocyte,Astrocyte
+152361,L2/3,L2/3,VLMC,VLMC
+152362,L4,L2/3,Astrocyte,Astrocyte
+152363,L2/3,L1,Astrocyte,Astrocyte
+152364,L2/3,L4,VLMC,VLMC
+152365,L2/3,L2/3,L2/3 IT,L2/3 IT
+152366,L2/3,L4,Pvalb,Pvalb
+152367,L4,L4,Oligodendrocyte,Oligodendrocyte
+152368,L2/3,L4,L2/3 IT,L2/3 IT
+152369,L4,L2/3,Oligodendrocyte,Astrocyte
+152370,L2/3,L4,Astrocyte,Astrocyte
+152371,L2/3,L2/3,Vip,Vip
+152372,L2/3,L2/3,L2/3 IT,L2/3 IT
+152373,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152374,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+152375,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152376,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152377,L2/3,L4,Microglia-PVM,L5 IT
+152378,L2/3,L2/3,L2/3 IT,L2/3 IT
+152379,L2/3,L2/3,Astrocyte,Astrocyte
+152380,L2/3,L2/3,L2/3 IT,L4 IT
+152381,L2/3,L2/3,L2/3 IT,L2/3 IT
+152382,L2/3,L2/3,Pvalb,Pvalb
+152383,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152384,L2/3,L2/3,Endothelial,Endothelial
+152385,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152386,L2/3,L1,Microglia-PVM,Microglia-PVM
+152387,L2/3,L2/3,Pvalb,Pvalb
+152388,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152389,L2/3,L1,Endothelial,Endothelial
+152390,L2/3,L1,Astrocyte,Astrocyte
+152391,L2/3,L2/3,Astrocyte,Astrocyte
+152392,L2/3,L6,Endothelial,Endothelial
+152393,L2/3,L2/3,Vip,Vip
+152394,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152395,L2/3,L2/3,L2/3 IT,L2/3 IT
+152396,L2/3,L2/3,Sst Chodl,Sst Chodl
+152397,L2/3,L2/3,L2/3 IT,L2/3 IT
+152398,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152399,L2/3,L2/3,Vip,Vip
+152400,L2/3,L2/3,Sst,Sst
+152401,L2/3,L4,OPC,OPC
+152402,L2/3,L2/3,L2/3 IT,L2/3 IT
+152403,L2/3,L2/3,Astrocyte,Astrocyte
+152404,L2/3,L2/3,L6 IT,L6 IT
+152405,L2/3,L2/3,Astrocyte,Astrocyte
+152406,L2/3,L2/3,Endothelial,Endothelial
+152407,L2/3,L2/3,L2/3 IT,L2/3 IT
+152408,L2/3,L2/3,L6 IT Car3,Lamp5 Lhx6
+152409,L2/3,L2/3,Lamp5,Lamp5
+152410,L2/3,L2/3,VLMC,VLMC
+152411,L2/3,L2/3,L2/3 IT,L2/3 IT
+152412,L2/3,L2/3,Lamp5,Lamp5
+152413,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152414,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152415,L2/3,L2/3,L2/3 IT,L2/3 IT
+152416,L2/3,L4,Lamp5,Sncg
+152417,L2/3,L2/3,Endothelial,Endothelial
+152418,L2/3,L2/3,Astrocyte,Astrocyte
+152419,L2/3,L1,Endothelial,Endothelial
+152420,L2/3,L1,VLMC,VLMC
+152421,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152422,L2/3,L2/3,VLMC,VLMC
+152423,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152424,L2/3,L2/3,Endothelial,Endothelial
+152425,L2/3,L2/3,L2/3 IT,L2/3 IT
+152426,L2/3,L2/3,Astrocyte,Astrocyte
+152427,L2/3,L2/3,Vip,Sncg
+152428,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152429,L2/3,L4,Pvalb,Pvalb
+152430,L2/3,L2/3,L2/3 IT,L4 IT
+152431,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152432,L2/3,L2/3,L2/3 IT,L2/3 IT
+152433,L2/3,L2/3,L2/3 IT,L2/3 IT
+152434,L2/3,L2/3,L2/3 IT,L2/3 IT
+152435,L2/3,L2/3,Pvalb,Pvalb
+152436,L2/3,L2/3,Astrocyte,Astrocyte
+152437,L2/3,L2/3,Lamp5,Lamp5
+152438,L2/3,L2/3,Endothelial,Endothelial
+152439,L2/3,L4,Astrocyte,Astrocyte
+152440,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152441,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152442,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152443,L2/3,L2/3,Astrocyte,Astrocyte
+152444,L2/3,L4,L2/3 IT,L2/3 IT
+152445,L2/3,L2/3,L2/3 IT,L2/3 IT
+152446,L2/3,L2/3,Pvalb,Pvalb
+152447,L2/3,L2/3,Astrocyte,Astrocyte
+152448,L2/3,L2/3,L2/3 IT,L2/3 IT
+152449,L2/3,L2/3,Astrocyte,Astrocyte
+152450,L2/3,L2/3,L4 IT,L4 IT
+152451,L2/3,L2/3,L2/3 IT,Oligodendrocyte
+152452,L2/3,L2/3,Endothelial,Endothelial
+152453,L2/3,L6,Astrocyte,Astrocyte
+152454,L2/3,L2/3,Astrocyte,Astrocyte
+152455,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152456,L2/3,L1,OPC,OPC
+152457,L2/3,L2/3,L2/3 IT,L2/3 IT
+152458,L2/3,L2/3,Endothelial,Endothelial
+152459,L2/3,L2/3,Lamp5 Lhx6,Sst Chodl
+152460,L2/3,L2/3,Lamp5 Lhx6,L2/3 IT
+152461,L2/3,L1,VLMC,VLMC
+152462,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152463,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152464,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152465,L2/3,L2/3,OPC,OPC
+152466,L2/3,L1,Astrocyte,Astrocyte
+152467,L2/3,L5,Astrocyte,Astrocyte
+152468,L2/3,L2/3,L2/3 IT,L2/3 IT
+152469,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152470,L2/3,L2/3,Sst,Pvalb
+152471,L2/3,L2/3,Astrocyte,Astrocyte
+152472,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152473,L2/3,L2/3,L2/3 IT,L2/3 IT
+152474,L2/3,L2/3,L2/3 IT,L2/3 IT
+152475,L2/3,L1,Microglia-PVM,Microglia-PVM
+152476,L2/3,L1,VLMC,VLMC
+152477,L2/3,L4,Astrocyte,Astrocyte
+152478,L2/3,L2/3,VLMC,VLMC
+152479,L2/3,L2/3,Vip,Vip
+152480,L2/3,L2/3,Endothelial,Endothelial
+152481,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152482,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152483,L2/3,L5,Microglia-PVM,Microglia-PVM
+152484,L2/3,L2/3,L2/3 IT,L2/3 IT
+152485,L2/3,L2/3,Astrocyte,Astrocyte
+152486,L2/3,L2/3,Microglia-PVM,Oligodendrocyte
+152487,L2/3,L2/3,L2/3 IT,L2/3 IT
+152488,L2/3,L2/3,L2/3 IT,L2/3 IT
+152489,L2/3,L2/3,L2/3 IT,L2/3 IT
+152490,L2/3,L2/3,Endothelial,Endothelial
+152491,L2/3,L6,Astrocyte,Astrocyte
+152492,L2/3,L1,Microglia-PVM,Microglia-PVM
+152493,L2/3,L1,Microglia-PVM,Microglia-PVM
+152494,L2/3,L1,Lamp5,Lamp5
+152495,L2/3,L2/3,L2/3 IT,L2/3 IT
+152496,L2/3,L1,Microglia-PVM,Microglia-PVM
+152497,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152498,L2/3,L2/3,L2/3 IT,L2/3 IT
+152499,L2/3,L4,VLMC,VLMC
+152500,L2/3,L2/3,L2/3 IT,L2/3 IT
+152501,L2/3,L1,Microglia-PVM,Microglia-PVM
+152502,L2/3,L1,Microglia-PVM,Oligodendrocyte
+152503,L2/3,L5,Astrocyte,Astrocyte
+152504,L2/3,L1,VLMC,VLMC
+152505,L2/3,L2/3,Chandelier,Chandelier
+152506,L2/3,L2/3,L2/3 IT,L2/3 IT
+152507,L2/3,L2/3,OPC,OPC
+152508,L2/3,L2/3,L2/3 IT,L2/3 IT
+152509,L2/3,L5,VLMC,VLMC
+152510,L2/3,L2/3,Endothelial,Endothelial
+152511,L2/3,L4,Chandelier,Chandelier
+152512,L2/3,L2/3,L2/3 IT,L2/3 IT
+152513,L2/3,L2/3,VLMC,VLMC
+152514,L2/3,L4,Endothelial,Endothelial
+152515,L2/3,L1,Sst Chodl,Microglia-PVM
+152516,L2/3,L2/3,Endothelial,Endothelial
+152517,L2/3,L4,VLMC,VLMC
+152518,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152519,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152520,L2/3,L2/3,VLMC,VLMC
+152521,L2/3,L2/3,VLMC,VLMC
+152522,L2/3,L2/3,VLMC,VLMC
+152523,L2/3,L1,Microglia-PVM,Microglia-PVM
+152524,L2/3,L2/3,L2/3 IT,L2/3 IT
+152525,L2/3,L2/3,L2/3 IT,L2/3 IT
+152526,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+152527,L2/3,L2/3,VLMC,VLMC
+152528,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152529,L2/3,L2/3,L2/3 IT,L2/3 IT
+152530,L2/3,L2/3,Lamp5,Lamp5
+152531,L2/3,L2/3,L2/3 IT,L2/3 IT
+152532,L2/3,L2/3,L2/3 IT,L2/3 IT
+152533,L2/3,L4,Pvalb,Pvalb
+152534,L2/3,L2/3,Astrocyte,Astrocyte
+152535,L2/3,L2/3,Vip,Vip
+152536,L2/3,L2/3,Endothelial,Endothelial
+152537,L2/3,L4,VLMC,VLMC
+152538,L2/3,L2/3,VLMC,VLMC
+152539,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152540,L2/3,L2/3,L2/3 IT,L2/3 IT
+152541,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152542,L2/3,L2/3,Endothelial,Endothelial
+152543,L2/3,L2/3,L2/3 IT,L4 IT
+152544,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152545,L2/3,L1,Microglia-PVM,Microglia-PVM
+152546,L2/3,L1,Astrocyte,Astrocyte
+152547,L2/3,L2/3,Sncg,Pax6
+152548,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152549,L2/3,L2/3,Vip,Vip
+152550,L2/3,L2/3,L2/3 IT,L2/3 IT
+152551,L2/3,L2/3,L2/3 IT,L2/3 IT
+152552,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152553,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152554,L2/3,L2/3,Sst,Sst
+152555,L2/3,L4,Astrocyte,Astrocyte
+152556,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152557,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152558,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+152559,L2/3,L2/3,Endothelial,Endothelial
+152560,L2/3,L2/3,Astrocyte,Astrocyte
+152561,L2/3,L2/3,Vip,Vip
+152562,L2/3,L6,Pax6,Pax6
+152563,L2/3,L2/3,Vip,Vip
+152564,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152565,L2/3,L4,Astrocyte,Astrocyte
+152566,L2/3,L1,Astrocyte,Astrocyte
+152567,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152568,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152569,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152570,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152571,L2/3,L1,Microglia-PVM,Microglia-PVM
+152572,L2/3,L1,Astrocyte,Astrocyte
+152573,L2/3,L2/3,L2/3 IT,L2/3 IT
+152574,L2/3,L2/3,VLMC,VLMC
+152575,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152576,L2/3,L2/3,L2/3 IT,L2/3 IT
+152577,L2/3,L1,Astrocyte,Astrocyte
+152578,L2/3,L1,Endothelial,Endothelial
+152579,L2/3,L2/3,L2/3 IT,L2/3 IT
+152580,L2/3,L2/3,Lamp5,Lamp5
+152581,L2/3,L2/3,L2/3 IT,L2/3 IT
+152582,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152583,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152584,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152585,L2/3,L2/3,L2/3 IT,L2/3 IT
+152586,L2/3,L2/3,L2/3 IT,L2/3 IT
+152587,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152588,L2/3,L2/3,Astrocyte,Astrocyte
+152589,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152590,L2/3,L1,Astrocyte,Astrocyte
+152591,L2/3,L4,Pvalb,Pvalb
+152592,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152593,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152594,L2/3,L1,Pax6,Sst
+152595,L2/3,L5,L6 IT Car3,L6 IT Car3
+152596,L2/3,L2/3,Vip,Vip
+152597,L2/3,L1,Microglia-PVM,Sst Chodl
+152598,L2/3,L2/3,VLMC,VLMC
+152599,L2/3,L2/3,VLMC,VLMC
+152600,L2/3,L2/3,L2/3 IT,L2/3 IT
+152601,L2/3,L1,Endothelial,Endothelial
+152602,L2/3,L1,Endothelial,Endothelial
+152603,L2/3,L2/3,Astrocyte,Astrocyte
+152604,L2/3,L2/3,L2/3 IT,L2/3 IT
+152605,L2/3,L2/3,L2/3 IT,L2/3 IT
+152606,L2/3,L6,Microglia-PVM,Microglia-PVM
+152607,L2/3,L1,Astrocyte,Astrocyte
+152608,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152609,L2/3,L5,Astrocyte,Astrocyte
+152610,L2/3,L2/3,L2/3 IT,L2/3 IT
+152611,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152612,L2/3,L2/3,OPC,OPC
+152613,L2/3,L2/3,Pvalb,Pvalb
+152614,L2/3,L1,Astrocyte,Astrocyte
+152615,L2/3,L1,VLMC,VLMC
+152616,L2/3,L2/3,L2/3 IT,L2/3 IT
+152617,L2/3,L2/3,L2/3 IT,L2/3 IT
+152618,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152619,L2/3,L2/3,Sst,Sst
+152620,L2/3,L1,VLMC,VLMC
+152621,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152622,L2/3,L4,Vip,Vip
+152623,L2/3,L4,Astrocyte,Astrocyte
+152624,L2/3,L2/3,L2/3 IT,L2/3 IT
+152625,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152626,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152627,L2/3,L2/3,Endothelial,Endothelial
+152628,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152629,L2/3,L2/3,L2/3 IT,L2/3 IT
+152630,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152631,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152632,L2/3,L4,Vip,Vip
+152633,L2/3,L2/3,Astrocyte,Astrocyte
+152634,L2/3,L2/3,Chandelier,Chandelier
+152635,L2/3,L2/3,Pvalb,Pvalb
+152636,L2/3,L2/3,L2/3 IT,L2/3 IT
+152637,L2/3,L2/3,Endothelial,Endothelial
+152638,L2/3,L5,VLMC,VLMC
+152639,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152640,L2/3,L2/3,L2/3 IT,L2/3 IT
+152641,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152642,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152643,L2/3,L6,Astrocyte,Astrocyte
+152644,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152645,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152646,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152647,L2/3,L2/3,Lamp5,Lamp5
+152648,L2/3,L2/3,Pvalb,Pvalb
+152649,L2/3,L2/3,Sst,Sst
+152650,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152651,L2/3,L1,VLMC,VLMC
+152652,L2/3,L2/3,Pvalb,Pvalb
+152653,L2/3,L2/3,L2/3 IT,L2/3 IT
+152654,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152655,L2/3,L2/3,L2/3 IT,L2/3 IT
+152656,L2/3,L2/3,L2/3 IT,L2/3 IT
+152657,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152658,L2/3,L6,OPC,OPC
+152659,L2/3,L2/3,L2/3 IT,L2/3 IT
+152660,L2/3,L1,OPC,OPC
+152661,L2/3,L1,Endothelial,Endothelial
+152662,L2/3,L2/3,Pax6,Pax6
+152663,L2/3,L6,OPC,OPC
+152664,L2/3,L2/3,L2/3 IT,L2/3 IT
+152665,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+152666,L2/3,L2/3,L2/3 IT,L2/3 IT
+152667,L2/3,L2/3,L2/3 IT,L2/3 IT
+152668,L2/3,L2/3,L2/3 IT,L2/3 IT
+152669,L2/3,L1,Astrocyte,Astrocyte
+152670,L2/3,L2/3,OPC,OPC
+152671,L2/3,L5,VLMC,VLMC
+152672,L2/3,L2/3,VLMC,VLMC
+152673,L2/3,L2/3,L2/3 IT,L2/3 IT
+152674,L2/3,L2/3,L2/3 IT,L2/3 IT
+152675,L2/3,L1,Astrocyte,Astrocyte
+152676,L2/3,L1,Astrocyte,Astrocyte
+152677,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152678,L2/3,L2/3,Vip,Vip
+152679,L2/3,L1,Microglia-PVM,Microglia-PVM
+152680,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152681,L2/3,L2/3,L2/3 IT,L2/3 IT
+152682,L2/3,L2/3,OPC,OPC
+152683,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152684,L2/3,L2/3,L2/3 IT,L2/3 IT
+152685,L2/3,L2/3,Astrocyte,Astrocyte
+152686,L2/3,L1,Astrocyte,Astrocyte
+152687,L2/3,L2/3,L2/3 IT,L2/3 IT
+152688,L2/3,L2/3,Vip,Vip
+152689,L2/3,L2/3,L2/3 IT,L2/3 IT
+152690,L2/3,L2/3,Astrocyte,Astrocyte
+152691,L2/3,L2/3,L2/3 IT,L2/3 IT
+152692,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152693,L2/3,L1,Microglia-PVM,Microglia-PVM
+152694,L2/3,L2/3,Pvalb,Pvalb
+152695,L2/3,L1,Astrocyte,Astrocyte
+152696,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152697,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152698,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152699,L2/3,L1,Lamp5,Microglia-PVM
+152700,L2/3,L2/3,L2/3 IT,L2/3 IT
+152701,L2/3,L2/3,Astrocyte,Astrocyte
+152702,L2/3,L2/3,Astrocyte,Astrocyte
+152703,L2/3,L2/3,L2/3 IT,L2/3 IT
+152704,L2/3,L2/3,VLMC,VLMC
+152705,L2/3,L1,Astrocyte,Astrocyte
+152706,L2/3,L2/3,L2/3 IT,L2/3 IT
+152707,L2/3,L2/3,L2/3 IT,L2/3 IT
+152708,L2/3,L2/3,Pvalb,Pvalb
+152709,L2/3,L2/3,L2/3 IT,L2/3 IT
+152710,L2/3,L2/3,L2/3 IT,L2/3 IT
+152711,L2/3,L2/3,L2/3 IT,L2/3 IT
+152712,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152713,L2/3,L2/3,Endothelial,Endothelial
+152714,L2/3,L2/3,L2/3 IT,L2/3 IT
+152715,L2/3,L1,Microglia-PVM,Microglia-PVM
+152716,L2/3,L2/3,L2/3 IT,L2/3 IT
+152717,L2/3,L2/3,VLMC,VLMC
+152718,L2/3,L2/3,Lamp5 Lhx6,Microglia-PVM
+152719,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152720,L2/3,L1,VLMC,VLMC
+152721,L2/3,L2/3,Endothelial,Endothelial
+152722,L2/3,L1,Astrocyte,Astrocyte
+152723,L2/3,L2/3,Astrocyte,Astrocyte
+152724,L2/3,L2/3,L2/3 IT,L2/3 IT
+152725,L2/3,L2/3,L2/3 IT,L2/3 IT
+152726,L2/3,L2/3,Astrocyte,Astrocyte
+152727,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152728,L2/3,L1,Microglia-PVM,Microglia-PVM
+152729,L2/3,L2/3,L2/3 IT,L2/3 IT
+152730,L2/3,L2/3,Endothelial,Endothelial
+152731,L2/3,L2/3,L2/3 IT,L2/3 IT
+152732,L2/3,L2/3,L2/3 IT,L2/3 IT
+152733,L2/3,L2/3,L2/3 IT,L2/3 IT
+152734,L2/3,L2/3,L2/3 IT,L2/3 IT
+152735,L2/3,L2/3,Lamp5 Lhx6,Sst Chodl
+152736,L2/3,L2/3,L2/3 IT,L2/3 IT
+152737,L2/3,L2/3,Astrocyte,Astrocyte
+152738,L2/3,L2/3,L2/3 IT,L2/3 IT
+152739,L2/3,L1,VLMC,VLMC
+152740,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152741,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152742,L2/3,L1,Microglia-PVM,Microglia-PVM
+152743,L2/3,L2/3,OPC,OPC
+152744,L2/3,L1,VLMC,VLMC
+152745,L2/3,L2/3,Endothelial,Endothelial
+152746,L2/3,L2/3,L6 IT,L6 IT
+152747,L2/3,L2/3,L2/3 IT,L2/3 IT
+152748,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152749,L2/3,L2/3,L2/3 IT,L2/3 IT
+152750,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152751,L2/3,L2/3,Pvalb,Pvalb
+152752,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152753,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152754,L2/3,L2/3,Endothelial,Endothelial
+152755,L2/3,L6,VLMC,VLMC
+152756,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152757,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152758,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152759,L2/3,L2/3,Endothelial,Endothelial
+152760,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152761,L2/3,L2/3,Pvalb,Pvalb
+152762,L2/3,L6,Microglia-PVM,Microglia-PVM
+152763,L2/3,L2/3,Endothelial,Endothelial
+152764,L2/3,L2/3,L2/3 IT,L2/3 IT
+152765,L2/3,L2/3,Endothelial,VLMC
+152766,L2/3,L2/3,Astrocyte,Astrocyte
+152767,L2/3,L2/3,L2/3 IT,L2/3 IT
+152768,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152769,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152770,L2/3,L2/3,Astrocyte,Astrocyte
+152771,L2/3,L2/3,Pax6,Pax6
+152772,L2/3,L2/3,Pax6,Vip
+152773,L2/3,L2/3,L2/3 IT,L2/3 IT
+152774,L2/3,L2/3,Vip,Vip
+152775,L2/3,L2/3,L2/3 IT,L2/3 IT
+152776,L2/3,L2/3,L2/3 IT,L2/3 IT
+152777,L2/3,L2/3,Vip,Vip
+152778,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152779,L2/3,L1,Lamp5,Lamp5
+152780,L2/3,L2/3,L2/3 IT,L2/3 IT
+152781,L2/3,L2/3,Astrocyte,Astrocyte
+152782,L2/3,L2/3,Astrocyte,Astrocyte
+152783,L2/3,L2/3,Vip,Vip
+152784,L2/3,L2/3,L2/3 IT,L2/3 IT
+152785,L2/3,L2/3,L2/3 IT,L2/3 IT
+152786,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152787,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152788,L2/3,L2/3,L2/3 IT,L2/3 IT
+152789,L2/3,L2/3,L2/3 IT,L2/3 IT
+152790,L2/3,L2/3,Astrocyte,Astrocyte
+152791,L2/3,L1,VLMC,VLMC
+152792,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152793,L2/3,L2/3,L2/3 IT,L2/3 IT
+152794,L2/3,L2/3,Endothelial,Endothelial
+152795,L2/3,L1,Astrocyte,Astrocyte
+152796,L2/3,L2/3,L2/3 IT,L2/3 IT
+152797,L2/3,L2/3,Astrocyte,Astrocyte
+152798,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152799,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152800,L2/3,L2/3,L2/3 IT,L2/3 IT
+152801,L2/3,L2/3,L2/3 IT,L2/3 IT
+152802,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152803,L2/3,L1,Microglia-PVM,Microglia-PVM
+152804,L2/3,L2/3,L2/3 IT,L2/3 IT
+152805,L2/3,L2/3,L2/3 IT,L2/3 IT
+152806,L2/3,L1,Endothelial,Endothelial
+152807,L2/3,L2/3,Vip,Vip
+152808,L2/3,L1,Astrocyte,Astrocyte
+152809,L2/3,L2/3,L2/3 IT,L2/3 IT
+152810,L2/3,L2/3,Chandelier,Chandelier
+152811,L2/3,L2/3,L2/3 IT,L2/3 IT
+152812,L2/3,L2/3,Sst,Sst
+152813,L2/3,L2/3,L2/3 IT,L2/3 IT
+152814,L2/3,L2/3,L2/3 IT,L2/3 IT
+152815,L2/3,L2/3,L2/3 IT,L2/3 IT
+152816,L2/3,L2/3,L2/3 IT,Lamp5 Lhx6
+152817,L2/3,L2/3,Sst Chodl,Sst Chodl
+152818,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152819,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152820,L2/3,L2/3,Sst,Sst
+152821,L2/3,L2/3,L2/3 IT,L2/3 IT
+152822,L2/3,L2/3,L2/3 IT,L2/3 IT
+152823,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152824,L2/3,L2/3,Astrocyte,Astrocyte
+152825,L2/3,L2/3,L2/3 IT,L2/3 IT
+152826,L2/3,L4,L2/3 IT,L6 IT
+152827,L2/3,L2/3,L2/3 IT,L2/3 IT
+152828,L2/3,L2/3,L2/3 IT,L2/3 IT
+152829,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152830,L2/3,L2/3,L2/3 IT,L2/3 IT
+152831,L2/3,L2/3,Astrocyte,Astrocyte
+152832,L2/3,L2/3,L2/3 IT,L2/3 IT
+152833,L2/3,L2/3,Endothelial,Endothelial
+152834,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152835,L2/3,L6,Endothelial,Endothelial
+152836,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152837,L2/3,L2/3,L2/3 IT,L2/3 IT
+152838,L2/3,L2/3,Astrocyte,Astrocyte
+152839,L2/3,L2/3,Pvalb,Chandelier
+152840,L2/3,L2/3,OPC,OPC
+152841,L2/3,L2/3,Astrocyte,Astrocyte
+152842,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152843,L2/3,L1,VLMC,VLMC
+152844,L2/3,L2/3,L2/3 IT,L2/3 IT
+152845,L2/3,L1,Astrocyte,Astrocyte
+152846,L2/3,L2/3,L2/3 IT,L2/3 IT
+152847,L2/3,L4,Vip,Vip
+152848,L2/3,L2/3,L2/3 IT,L2/3 IT
+152849,L2/3,L2/3,L2/3 IT,L2/3 IT
+152850,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152851,L2/3,L1,Microglia-PVM,Microglia-PVM
+152852,L2/3,L1,Astrocyte,Astrocyte
+152853,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+152854,L2/3,L2/3,L2/3 IT,L2/3 IT
+152855,L2/3,L2/3,Sst Chodl,Sst Chodl
+152856,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152857,L2/3,L2/3,Vip,Vip
+152858,L2/3,L2/3,L2/3 IT,L2/3 IT
+152859,L2/3,L2/3,L2/3 IT,L2/3 IT
+152860,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152861,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152862,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152863,L2/3,L2/3,L2/3 IT,L2/3 IT
+152864,L2/3,L2/3,L2/3 IT,L2/3 IT
+152865,L2/3,L2/3,L2/3 IT,L2/3 IT
+152866,L2/3,L2/3,L2/3 IT,L2/3 IT
+152867,L2/3,L2/3,L2/3 IT,L5 ET
+152868,L2/3,L2/3,Pvalb,Pvalb
+152869,L2/3,L2/3,VLMC,VLMC
+152870,L2/3,L2/3,Pvalb,Pvalb
+152871,L2/3,L2/3,Sst Chodl,Sst Chodl
+152872,L2/3,L2/3,L2/3 IT,L2/3 IT
+152873,L2/3,L2/3,Pvalb,Pvalb
+152874,L2/3,L2/3,L2/3 IT,L5 ET
+152875,L2/3,L2/3,Vip,Vip
+152876,L2/3,L2/3,L2/3 IT,L2/3 IT
+152877,L2/3,L2/3,L2/3 IT,L2/3 IT
+152878,L2/3,L2/3,Vip,Vip
+152879,L2/3,L2/3,Sst Chodl,Sst Chodl
+152880,L2/3,L2/3,L2/3 IT,L2/3 IT
+152881,L2/3,L2/3,L2/3 IT,L2/3 IT
+152882,L2/3,L1,Sst Chodl,Sst Chodl
+152883,L2/3,L6,Endothelial,Endothelial
+152884,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152885,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152886,L2/3,L2/3,L2/3 IT,L2/3 IT
+152887,L2/3,L1,Astrocyte,Astrocyte
+152888,L2/3,L2/3,Vip,OPC
+152889,L2/3,L2/3,L2/3 IT,L2/3 IT
+152890,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152891,L2/3,L2/3,L2/3 IT,L2/3 IT
+152892,L2/3,L6,Astrocyte,Astrocyte
+152893,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152894,L2/3,L2/3,Lamp5,Lamp5
+152895,L2/3,L2/3,L2/3 IT,L2/3 IT
+152896,L2/3,L1,Astrocyte,Astrocyte
+152897,L2/3,L1,VLMC,VLMC
+152898,L2/3,L1,L2/3 IT,L6 IT Car3
+152899,L2/3,L1,Vip,Vip
+152900,L2/3,L2/3,Vip,Sncg
+152901,L2/3,L2/3,Astrocyte,Astrocyte
+152902,L2/3,L2/3,L2/3 IT,L2/3 IT
+152903,L2/3,L1,Endothelial,Endothelial
+152904,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152905,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152906,L2/3,L2/3,L2/3 IT,L2/3 IT
+152907,L2/3,L2/3,L2/3 IT,L2/3 IT
+152908,L2/3,L2/3,Pax6,L2/3 IT
+152909,L2/3,L2/3,L2/3 IT,L2/3 IT
+152910,L2/3,L2/3,L2/3 IT,L2/3 IT
+152911,L2/3,L2/3,L2/3 IT,L2/3 IT
+152912,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+152913,L2/3,L2/3,Vip,Vip
+152914,L2/3,L2/3,Pvalb,Pvalb
+152915,L2/3,L2/3,OPC,OPC
+152916,L2/3,L2/3,Pvalb,Pvalb
+152917,L2/3,L2/3,L2/3 IT,L2/3 IT
+152918,L2/3,L2/3,L2/3 IT,L2/3 IT
+152919,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152920,L2/3,L2/3,Astrocyte,Astrocyte
+152921,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+152922,L2/3,L1,Vip,Vip
+152923,L2/3,L2/3,L2/3 IT,L2/3 IT
+152924,L2/3,L2/3,Astrocyte,Astrocyte
+152925,L2/3,L1,Endothelial,Endothelial
+152926,L2/3,L1,Astrocyte,Astrocyte
+152927,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152928,L2/3,L2/3,Astrocyte,Astrocyte
+152929,L2/3,L2/3,L2/3 IT,L2/3 IT
+152930,L2/3,L2/3,Lamp5,Lamp5
+152931,L2/3,L2/3,L2/3 IT,L2/3 IT
+152932,L2/3,L2/3,Astrocyte,Astrocyte
+152933,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152934,L2/3,L2/3,L2/3 IT,L2/3 IT
+152935,L2/3,L2/3,L2/3 IT,L2/3 IT
+152936,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152937,L2/3,L2/3,Pvalb,Pvalb
+152938,L2/3,L2/3,L2/3 IT,L2/3 IT
+152939,L2/3,L2/3,L2/3 IT,L2/3 IT
+152940,L2/3,L1,Pvalb,Pvalb
+152941,L2/3,L2/3,L2/3 IT,L2/3 IT
+152942,L2/3,L2/3,OPC,OPC
+152943,L2/3,L2/3,Astrocyte,Astrocyte
+152944,L2/3,L2/3,Astrocyte,Astrocyte
+152945,L2/3,L2/3,OPC,OPC
+152946,L2/3,L6,L6 IT Car3,L6 IT Car3
+152947,L2/3,L5,Sst,Sst
+152948,L2/3,L2/3,Vip,Vip
+152949,L2/3,L2/3,Astrocyte,Astrocyte
+152950,L2/3,L2/3,Pvalb,Pvalb
+152951,L2/3,L2/3,L2/3 IT,L2/3 IT
+152952,L2/3,L2/3,L2/3 IT,L2/3 IT
+152953,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152954,L2/3,L1,Astrocyte,Astrocyte
+152955,L2/3,L2/3,Astrocyte,Astrocyte
+152956,L2/3,L2/3,Pvalb,Pvalb
+152957,L2/3,L2/3,Pvalb,Pvalb
+152958,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152959,L2/3,L1,Microglia-PVM,Microglia-PVM
+152960,L2/3,L5,Lamp5 Lhx6,Lamp5 Lhx6
+152961,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+152962,L2/3,L2/3,L2/3 IT,L2/3 IT
+152963,L2/3,L2/3,L2/3 IT,L2/3 IT
+152964,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+152965,L2/3,L2/3,Endothelial,Endothelial
+152966,L2/3,L2/3,L2/3 IT,L2/3 IT
+152967,L2/3,L2/3,L2/3 IT,L2/3 IT
+152968,L2/3,L2/3,L2/3 IT,L2/3 IT
+152969,L2/3,L2/3,Lamp5,Lamp5 Lhx6
+152970,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152971,L2/3,L4,Lamp5,Lamp5
+152972,L2/3,L6,Lamp5 Lhx6,Lamp5 Lhx6
+152973,L2/3,L4,Astrocyte,Astrocyte
+152974,L2/3,L1,Astrocyte,Astrocyte
+152975,L2/3,L2/3,L2/3 IT,L2/3 IT
+152976,L2/3,L2/3,L2/3 IT,L2/3 IT
+152977,L2/3,L2/3,Pvalb,Pvalb
+152978,L2/3,L1,Astrocyte,Astrocyte
+152979,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+152980,L2/3,L5,OPC,OPC
+152981,L2/3,L2/3,L2/3 IT,L2/3 IT
+152982,L2/3,L2/3,L2/3 IT,L2/3 IT
+152983,L2/3,L2/3,Astrocyte,Astrocyte
+152984,L2/3,L4,Astrocyte,Astrocyte
+152985,L2/3,L2/3,L2/3 IT,Sst
+152986,L2/3,L2/3,L2/3 IT,L2/3 IT
+152987,L2/3,L6,Astrocyte,Astrocyte
+152988,L2/3,L1,Endothelial,Endothelial
+152989,L2/3,L1,Astrocyte,Astrocyte
+152990,L2/3,L2/3,Endothelial,Endothelial
+152991,L2/3,L1,Astrocyte,Astrocyte
+152992,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152993,L2/3,L1,Microglia-PVM,Microglia-PVM
+152994,L2/3,L2/3,L2/3 IT,L2/3 IT
+152995,L2/3,L2/3,L2/3 IT,L2/3 IT
+152996,L2/3,L1,Pax6,Sncg
+152997,L2/3,L1,Astrocyte,Astrocyte
+152998,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+152999,L2/3,L1,Astrocyte,Astrocyte
+153000,L2/3,L2/3,Astrocyte,Astrocyte
+153001,L2/3,L1,Microglia-PVM,Microglia-PVM
+153002,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+153003,L2/3,L5,Microglia-PVM,Microglia-PVM
+153004,L2/3,L4,L6b,L6b
+153005,L2/3,L1,Astrocyte,Astrocyte
+153006,L2/3,L1,Microglia-PVM,Microglia-PVM
+153007,L2/3,L1,Microglia-PVM,Microglia-PVM
+153008,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+153009,L2/3,L2/3,L2/3 IT,L2/3 IT
+153010,L2/3,L2/3,Sst,Sst
+153011,L2/3,L1,Astrocyte,Astrocyte
+153012,L2/3,L2/3,L2/3 IT,L2/3 IT
+153013,L2/3,L1,Endothelial,Endothelial
+153014,L2/3,L1,Sst Chodl,Sst Chodl
+153015,L2/3,L2/3,L2/3 IT,L2/3 IT
+153016,L2/3,L2/3,L2/3 IT,L2/3 IT
+153017,L2/3,L1,Astrocyte,Astrocyte
+153018,L2/3,L1,VLMC,VLMC
+153019,L2/3,L1,Chandelier,Chandelier
+153020,L2/3,L2/3,L2/3 IT,L2/3 IT
+153021,L2/3,L2/3,L2/3 IT,L2/3 IT
+153022,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+153023,L2/3,L2/3,Endothelial,Endothelial
+153024,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+153025,L2/3,L1,Astrocyte,Astrocyte
+153026,L2/3,L2/3,L2/3 IT,L2/3 IT
+153027,L2/3,L2/3,Pvalb,Pvalb
+153028,L2/3,L2/3,Vip,Vip
+153029,L2/3,L2/3,L2/3 IT,L2/3 IT
+153030,L2/3,L2/3,L2/3 IT,L2/3 IT
+153031,L2/3,L1,VLMC,VLMC
+153032,L2/3,L1,Microglia-PVM,Microglia-PVM
+153033,L2/3,L2/3,L2/3 IT,L2/3 IT
+153034,L2/3,L1,VLMC,VLMC
+153035,L2/3,L2/3,L2/3 IT,L2/3 IT
+153036,L2/3,L1,Sst,Sst
+153037,L2/3,L2/3,Vip,Vip
+153038,L2/3,L2/3,Vip,Vip
+153039,L2/3,L2/3,L2/3 IT,L2/3 IT
+153040,L2/3,L2/3,Sst Chodl,Sst Chodl
+153041,L2/3,L1,Astrocyte,Astrocyte
+153042,L2/3,L1,Microglia-PVM,Microglia-PVM
+153043,L2/3,L2/3,Sst,Sst
+153044,L2/3,L1,Astrocyte,Astrocyte
+153045,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+153046,L2/3,L2/3,Astrocyte,Astrocyte
+153047,L2/3,L1,Microglia-PVM,Microglia-PVM
+153048,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153049,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+153050,L2/3,L5,Endothelial,Endothelial
+153051,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153052,L2/3,L1,Microglia-PVM,Microglia-PVM
+153053,L2/3,L2/3,L2/3 IT,L2/3 IT
+153054,L2/3,L2/3,L2/3 IT,L2/3 IT
+153055,L2/3,L1,Astrocyte,Astrocyte
+153056,L2/3,L2/3,L2/3 IT,L2/3 IT
+153057,L2/3,L2/3,L2/3 IT,L2/3 IT
+153058,L2/3,L1,OPC,OPC
+153059,L2/3,L2/3,Astrocyte,Astrocyte
+153060,L2/3,L2/3,L2/3 IT,L2/3 IT
+153061,L2/3,L2/3,Vip,Vip
+153062,L2/3,L1,Astrocyte,Astrocyte
+153063,L2/3,L2/3,L2/3 IT,L2/3 IT
+153064,L2/3,L2/3,Astrocyte,Astrocyte
+153065,L2/3,L2/3,L2/3 IT,L2/3 IT
+153066,L2/3,L2/3,Chandelier,Chandelier
+153067,L2/3,L2/3,L2/3 IT,L2/3 IT
+153068,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153069,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+153070,L2/3,L1,OPC,OPC
+153071,L2/3,L2/3,L2/3 IT,L2/3 IT
+153072,L2/3,L1,Astrocyte,Astrocyte
+153073,L2/3,L1,Endothelial,Endothelial
+153074,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+153075,L2/3,L2/3,Endothelial,Endothelial
+153076,L2/3,L2/3,VLMC,VLMC
+153077,L2/3,L2/3,L2/3 IT,L2/3 IT
+153078,L2/3,L2/3,L2/3 IT,L2/3 IT
+153079,L2/3,L1,Sncg,Sncg
+153080,L2/3,L5,Astrocyte,Astrocyte
+153081,L2/3,L2/3,Sst,Sst
+153082,L2/3,L2/3,Astrocyte,Astrocyte
+153083,L2/3,L2/3,L2/3 IT,L2/3 IT
+153084,L2/3,L2/3,L2/3 IT,L2/3 IT
+153085,L2/3,L2/3,L2/3 IT,L2/3 IT
+153086,L2/3,L1,Endothelial,Endothelial
+153087,L2/3,L2/3,L2/3 IT,L2/3 IT
+153088,L2/3,L2/3,L2/3 IT,L2/3 IT
+153089,L2/3,L2/3,L2/3 IT,L2/3 IT
+153090,L2/3,L2/3,L2/3 IT,L2/3 IT
+153091,L2/3,L2/3,L2/3 IT,L2/3 IT
+153092,L2/3,L2/3,L2/3 IT,L2/3 IT
+153093,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153094,L2/3,L2/3,L2/3 IT,L2/3 IT
+153095,L2/3,L1,Astrocyte,L6 IT Car3
+153096,L2/3,L2/3,L2/3 IT,L2/3 IT
+153097,L2/3,L2/3,L2/3 IT,L2/3 IT
+153098,L2/3,L2/3,Sst,Sst
+153099,L2/3,L2/3,Astrocyte,Astrocyte
+153100,L2/3,L2/3,L2/3 IT,L6 IT
+153101,L2/3,L2/3,L2/3 IT,L2/3 IT
+153102,L2/3,L2/3,L2/3 IT,L2/3 IT
+153103,L2/3,L2/3,Sst,Sst
+153104,L2/3,L1,Microglia-PVM,Microglia-PVM
+153105,L2/3,L2/3,L2/3 IT,L2/3 IT
+153106,L2/3,L2/3,Astrocyte,Astrocyte
+153107,L2/3,L2/3,Endothelial,Endothelial
+153108,L2/3,L2/3,L2/3 IT,L6 IT Car3
+153109,L2/3,L4,Endothelial,Endothelial
+153110,L2/3,L2/3,L2/3 IT,L2/3 IT
+153111,L2/3,L2/3,Vip,Vip
+153112,L2/3,L2/3,L2/3 IT,L2/3 IT
+153113,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+153114,L2/3,L1,Astrocyte,Astrocyte
+153115,L2/3,L2/3,L2/3 IT,L2/3 IT
+153116,L2/3,L2/3,Sst,Sst
+153117,L2/3,L6,Microglia-PVM,Microglia-PVM
+153118,L2/3,L2/3,L2/3 IT,L2/3 IT
+153119,L2/3,L2/3,L2/3 IT,L2/3 IT
+153120,L2/3,L1,Microglia-PVM,Microglia-PVM
+153121,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153122,L2/3,L2/3,Astrocyte,Astrocyte
+153123,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+153124,L2/3,L5,Astrocyte,Astrocyte
+153125,L2/3,L2/3,Astrocyte,Astrocyte
+153126,L2/3,L2/3,L2/3 IT,L2/3 IT
+153127,L2/3,L2/3,L2/3 IT,L2/3 IT
+153128,L2/3,L2/3,L2/3 IT,L2/3 IT
+153129,L2/3,L1,Pax6,Lamp5 Lhx6
+153130,L2/3,L2/3,L2/3 IT,L2/3 IT
+153131,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153132,L1,L1,Astrocyte,Astrocyte
+153133,L2/3,L2/3,L2/3 IT,L2/3 IT
+153134,L2/3,L6,Endothelial,Endothelial
+153135,L2/3,L6,OPC,OPC
+153136,L2/3,L2/3,L2/3 IT,L2/3 IT
+153137,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+153138,L2/3,L2/3,L2/3 IT,L2/3 IT
+153139,L2/3,L2/3,L2/3 IT,L2/3 IT
+153140,L2/3,L2/3,L2/3 IT,L2/3 IT
+153141,L1,L1,Astrocyte,Astrocyte
+153142,L2/3,L1,Vip,Vip
+153143,L2/3,L2/3,L2/3 IT,L2/3 IT
+153144,L2/3,L2/3,L2/3 IT,L2/3 IT
+153145,L1,L1,Microglia-PVM,Microglia-PVM
+153146,L2/3,L2/3,L2/3 IT,L2/3 IT
+153147,L2/3,L1,Endothelial,Endothelial
+153148,L2/3,L2/3,L2/3 IT,L2/3 IT
+153149,L2/3,L2/3,L2/3 IT,L2/3 IT
+153150,L1,L1,Endothelial,Endothelial
+153151,L2/3,L2/3,L2/3 IT,L2/3 IT
+153152,L2/3,L2/3,L2/3 IT,L2/3 IT
+153153,L2/3,L1,Endothelial,Endothelial
+153154,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+153155,L2/3,L1,VLMC,VLMC
+153156,L1,L1,Sncg,Sncg
+153157,L2/3,L1,Endothelial,Endothelial
+153158,L2/3,L2/3,Chandelier,Chandelier
+153159,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+153160,L2/3,L2/3,L2/3 IT,L2/3 IT
+153161,L2/3,L2/3,L2/3 IT,L2/3 IT
+153162,L2/3,L2/3,L2/3 IT,L2/3 IT
+153163,L2/3,L1,Endothelial,Endothelial
+153164,L2/3,L2/3,L2/3 IT,L2/3 IT
+153165,L2/3,L2/3,Vip,Vip
+153166,L2/3,L2/3,Sncg,Sncg
+153167,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+153168,L2/3,L1,Microglia-PVM,Microglia-PVM
+153169,L2/3,L2/3,L2/3 IT,L2/3 IT
+153170,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+153171,L2/3,L2/3,L2/3 IT,L2/3 IT
+153172,L2/3,L1,Sst Chodl,Sst Chodl
+153173,L2/3,L2/3,L2/3 IT,L2/3 IT
+153174,L2/3,L2/3,L2/3 IT,L2/3 IT
+153175,L2/3,L2/3,L2/3 IT,L2/3 IT
+153176,L2/3,L2/3,L2/3 IT,L2/3 IT
+153177,L2/3,L2/3,L2/3 IT,L2/3 IT
+153178,L1,L1,Endothelial,Endothelial
+153179,L2/3,L2/3,Astrocyte,Astrocyte
+153180,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+153181,L2/3,L2/3,L2/3 IT,L2/3 IT
+153182,L2/3,L1,Astrocyte,Astrocyte
+153183,L2/3,L2/3,VLMC,VLMC
+153184,L2/3,L1,Endothelial,Endothelial
+153185,L2/3,L2/3,L2/3 IT,L2/3 IT
+153186,L1,L1,Endothelial,Endothelial
+153187,L2/3,L2/3,L2/3 IT,L2/3 IT
+153188,L2/3,L1,Endothelial,Endothelial
+153189,L2/3,L2/3,L2/3 IT,L2/3 IT
+153190,L2/3,L1,Microglia-PVM,Microglia-PVM
+153191,L2/3,L2/3,OPC,OPC
+153192,L1,L1,Lamp5,Lamp5
+153193,L2/3,L1,Vip,Vip
+153194,L2/3,L6,OPC,OPC
+153195,L1,L1,Lamp5,Lamp5
+153196,L2/3,L2/3,Vip,Vip
+153197,L1,L1,Sncg,Sncg
+153198,L2/3,L2/3,L2/3 IT,L2/3 IT
+153199,L2/3,L1,Astrocyte,Astrocyte
+153200,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+153201,L2/3,L2/3,L2/3 IT,L2/3 IT
+153202,L2/3,L2/3,L2/3 IT,L2/3 IT
+153203,L2/3,L2/3,L2/3 IT,L2/3 IT
+153204,L2/3,L2/3,L2/3 IT,L2/3 IT
+153205,L2/3,L1,OPC,OPC
+153206,L2/3,L2/3,L2/3 IT,L2/3 IT
+153207,L2/3,L1,Astrocyte,Astrocyte
+155409,L4,L2/3,Astrocyte,Astrocyte
+155410,L2/3,L2/3,Lamp5,Lamp5
+155411,L2/3,L1,Astrocyte,Astrocyte
+155412,L2/3,L1,Astrocyte,Astrocyte
+155413,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155414,L2/3,L2/3,L2/3 IT,L2/3 IT
+155415,L2/3,L2/3,Endothelial,Endothelial
+155416,L2/3,L2/3,L2/3 IT,L2/3 IT
+155418,L2/3,L1,Endothelial,Endothelial
+155420,L2/3,L2/3,VLMC,VLMC
+155421,L2/3,L2/3,Astrocyte,Astrocyte
+155423,L2/3,L2/3,L2/3 IT,L4 IT
+155424,L2/3,L2/3,Lamp5,Lamp5
+155425,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+155427,L2/3,L2/3,L2/3 IT,L2/3 IT
+155429,L2/3,L4,L2/3 IT,L4 IT
+155431,L2/3,L2/3,L2/3 IT,L2/3 IT
+155432,L2/3,L4,L2/3 IT,L2/3 IT
+155434,L2/3,L2/3,VLMC,VLMC
+155435,L2/3,L2/3,Astrocyte,Astrocyte
+155438,L2/3,L2/3,VLMC,VLMC
+155443,L2/3,L2/3,L2/3 IT,L2/3 IT
+155444,L2/3,L2/3,Astrocyte,Astrocyte
+155446,L2/3,L2/3,L2/3 IT,L2/3 IT
+155448,L2/3,L2/3,L2/3 IT,L2/3 IT
+155449,L2/3,L2/3,Endothelial,Endothelial
+155450,L2/3,L2/3,Chandelier,Chandelier
+155451,L2/3,L4,L2/3 IT,L4 IT
+155452,L2/3,L2/3,Lamp5 Lhx6,L4 IT
+155455,L2/3,L2/3,L2/3 IT,L2/3 IT
+155456,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155457,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155458,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155459,L2/3,L4,Lamp5,Lamp5
+155460,L4,L2/3,Vip,Vip
+155461,L2/3,L4,L6 IT Car3,L6 IT Car3
+155463,L2/3,L4,VLMC,VLMC
+155468,L2/3,L2/3,Astrocyte,Astrocyte
+155471,L2/3,L6,Microglia-PVM,Microglia-PVM
+155473,L2/3,L4,Astrocyte,Astrocyte
+155474,L2/3,L2/3,L2/3 IT,L2/3 IT
+155475,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155476,L2/3,L1,Endothelial,Endothelial
+155478,L2/3,L2/3,L2/3 IT,L2/3 IT
+155488,L2/3,L4,Pvalb,Pvalb
+155491,L2/3,L1,Microglia-PVM,Microglia-PVM
+155492,L2/3,L1,Microglia-PVM,Microglia-PVM
+155496,L2/3,L2/3,L2/3 IT,L2/3 IT
+155497,L2/3,L4,Microglia-PVM,Microglia-PVM
+155511,L2/3,L4,Pvalb,Pvalb
+155512,L2/3,L1,Astrocyte,Astrocyte
+155515,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155520,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+155525,L2/3,L1,Vip,Sncg
+155653,L2/3,L1,Endothelial,Endothelial
+155654,L2/3,L2/3,L2/3 IT,L2/3 IT
+155655,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155656,L2/3,L1,Vip,Vip
+155657,L2/3,L2/3,Astrocyte,Astrocyte
+155658,L2/3,L2/3,Microglia-PVM,Oligodendrocyte
+155659,L2/3,L2/3,L2/3 IT,Lamp5 Lhx6
+155660,L2/3,L2/3,Vip,Vip
+155661,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155662,L2/3,L2/3,Lamp5,Lamp5
+155663,L2/3,L1,Astrocyte,Astrocyte
+155664,L2/3,L2/3,Astrocyte,Astrocyte
+155665,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155666,L2/3,L2/3,L2/3 IT,L2/3 IT
+155667,L2/3,L2/3,L2/3 IT,L2/3 IT
+155668,L2/3,L2/3,Endothelial,Endothelial
+155669,L2/3,L2/3,L2/3 IT,L2/3 IT
+155670,L2/3,L2/3,L2/3 IT,L2/3 IT
+155671,L2/3,L2/3,L2/3 IT,L2/3 IT
+155672,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155673,L2/3,L2/3,Lamp5,L4 IT
+155674,L2/3,L2/3,L2/3 IT,L2/3 IT
+155675,L2/3,L2/3,Pvalb,Pvalb
+155676,L2/3,L4,Endothelial,Endothelial
+155677,L2/3,L2/3,Astrocyte,Astrocyte
+155678,L2/3,L1,Astrocyte,Astrocyte
+155679,L2/3,L2/3,L2/3 IT,L2/3 IT
+155680,L2/3,L2/3,L2/3 IT,L2/3 IT
+155681,L2/3,L2/3,L2/3 IT,L2/3 IT
+155682,L2/3,L2/3,L2/3 IT,L2/3 IT
+155683,L2/3,L2/3,L2/3 IT,L2/3 IT
+155684,L2/3,L2/3,Sst Chodl,L6 IT Car3
+155685,L2/3,L1,Microglia-PVM,Microglia-PVM
+155686,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+155687,L2/3,L1,Astrocyte,Astrocyte
+155688,L2/3,L5,OPC,OPC
+155689,L2/3,L2/3,L2/3 IT,L2/3 IT
+155690,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+155691,L2/3,L2/3,L2/3 IT,L2/3 IT
+155692,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+155693,L2/3,L2/3,Astrocyte,Astrocyte
+155694,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155695,L2/3,L4,Endothelial,Endothelial
+155696,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155697,L2/3,L1,VLMC,VLMC
+155698,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155699,L2/3,L2/3,Astrocyte,Astrocyte
+155700,L2/3,L1,Sst Chodl,Sst Chodl
+155701,L2/3,L2/3,Vip,Vip
+155702,L2/3,L2/3,L2/3 IT,L2/3 IT
+155703,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+155704,L2/3,L1,Microglia-PVM,Microglia-PVM
+155705,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155706,L2/3,L1,Astrocyte,Astrocyte
+155707,L2/3,L1,Astrocyte,Astrocyte
+155708,L2/3,L4,Pvalb,Pvalb
+155709,L2/3,L2/3,Astrocyte,Astrocyte
+155710,L2/3,L6,OPC,OPC
+155711,L2/3,L2/3,Vip,Sncg
+155712,L2/3,L2/3,OPC,OPC
+155713,L2/3,L2/3,L2/3 IT,L2/3 IT
+155714,L2/3,L1,Lamp5,Lamp5
+155715,L2/3,L2/3,OPC,OPC
+155716,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155717,L2/3,L2/3,L2/3 IT,L2/3 IT
+155718,L2/3,L2/3,Pvalb,Pvalb
+155719,L2/3,L1,Astrocyte,Astrocyte
+155720,L2/3,L2/3,Endothelial,Endothelial
+155721,L2/3,L2/3,Vip,Vip
+155722,L2/3,L2/3,L2/3 IT,L2/3 IT
+155723,L2/3,L2/3,L2/3 IT,L2/3 IT
+155724,L2/3,L2/3,L2/3 IT,L2/3 IT
+155725,L2/3,L2/3,Astrocyte,Astrocyte
+155726,L2/3,L2/3,Sst Chodl,Sst Chodl
+155727,L2/3,L4,Astrocyte,Astrocyte
+155728,L2/3,L2/3,L2/3 IT,L2/3 IT
+155729,L2/3,L2/3,Vip,Vip
+155730,L2/3,L2/3,Astrocyte,Astrocyte
+155731,L2/3,L2/3,Astrocyte,Astrocyte
+155732,L2/3,L2/3,Sst,Sst
+155733,L2/3,L1,Astrocyte,Astrocyte
+155734,L2/3,L4,Sst Chodl,Microglia-PVM
+155735,L2/3,L2/3,L2/3 IT,L2/3 IT
+155736,L2/3,L2/3,L2/3 IT,L2/3 IT
+155737,L2/3,L1,Microglia-PVM,Microglia-PVM
+155738,L2/3,L2/3,Endothelial,Endothelial
+155739,L2/3,L2/3,L2/3 IT,L2/3 IT
+155740,L2/3,L2/3,L2/3 IT,L2/3 IT
+155741,L2/3,L2/3,Lamp5,Lamp5
+155742,L2/3,L1,Microglia-PVM,Microglia-PVM
+155743,L2/3,L2/3,L2/3 IT,L2/3 IT
+155744,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155745,L2/3,L2/3,Endothelial,Endothelial
+155746,L2/3,L2/3,L2/3 IT,L2/3 IT
+155747,L2/3,L2/3,Vip,Vip
+155748,L2/3,L6,Microglia-PVM,Microglia-PVM
+155749,L2/3,L2/3,Astrocyte,Astrocyte
+155750,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155751,L2/3,L1,Microglia-PVM,Pax6
+155752,L2/3,L2/3,Astrocyte,Astrocyte
+155753,L2/3,L2/3,Astrocyte,Astrocyte
+155754,L2/3,L1,Pax6,Pax6
+155755,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155756,L2/3,L2/3,L2/3 IT,L2/3 IT
+155757,L2/3,L1,Microglia-PVM,Microglia-PVM
+155758,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155759,L2/3,L1,L6 IT Car3,L6 IT Car3
+155760,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+155761,L2/3,L2/3,L2/3 IT,L2/3 IT
+155762,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155763,L2/3,L1,VLMC,VLMC
+155764,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+155765,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155766,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155767,L2/3,L2/3,L2/3 IT,L2/3 IT
+155768,L2/3,L2/3,L2/3 IT,L2/3 IT
+155769,L2/3,L2/3,L2/3 IT,L2/3 IT
+155770,L2/3,L2/3,Vip,Vip
+155771,L2/3,L2/3,Astrocyte,Astrocyte
+155772,L2/3,L2/3,L2/3 IT,L2/3 IT
+155773,L2/3,L2/3,Sst Chodl,Sst Chodl
+155774,L2/3,L2/3,L2/3 IT,L2/3 IT
+155775,L2/3,L2/3,Vip,Vip
+155776,L2/3,L5,Microglia-PVM,Microglia-PVM
+155777,L2/3,L2/3,Astrocyte,Astrocyte
+155779,L2/3,L2/3,Astrocyte,Astrocyte
+155780,L2/3,L2/3,Astrocyte,Astrocyte
+155781,L2/3,L1,Astrocyte,Astrocyte
+155782,L2/3,L5,Microglia-PVM,Microglia-PVM
+155783,L2/3,L2/3,L2/3 IT,L2/3 IT
+155784,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155785,L2/3,L2/3,Sst,Sst
+155786,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155787,L2/3,L2/3,L2/3 IT,L2/3 IT
+155788,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155789,L2/3,L6,OPC,OPC
+155790,L2/3,L2/3,Astrocyte,Astrocyte
+155791,L2/3,L2/3,L2/3 IT,L2/3 IT
+155792,L2/3,L2/3,L2/3 IT,L2/3 IT
+155793,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+155794,L2/3,L2/3,Endothelial,Endothelial
+155797,L2/3,L1,Sst Chodl,Sst Chodl
+155798,L2/3,L2/3,L2/3 IT,L2/3 IT
+155799,L2/3,L2/3,Astrocyte,Astrocyte
+155801,L2/3,L2/3,Pvalb,Pvalb
+155802,L2/3,L1,Astrocyte,Astrocyte
+155803,L2/3,L2/3,L2/3 IT,L2/3 IT
+155804,L2/3,L5,VLMC,VLMC
+155805,L2/3,L6,Endothelial,Endothelial
+155806,L2/3,L1,Astrocyte,Astrocyte
+155807,L2/3,L4,Pvalb,Pvalb
+155809,L2/3,L1,Astrocyte,Astrocyte
+155810,L2/3,L2/3,L2/3 IT,L2/3 IT
+155811,L2/3,L2/3,L2/3 IT,L2/3 IT
+155812,L2/3,L2/3,L2/3 IT,L2/3 IT
+155813,L2/3,L1,Endothelial,Endothelial
+155814,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155815,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155819,L2/3,L2/3,L2/3 IT,L2/3 IT
+155822,L2/3,L2/3,L2/3 IT,L2/3 IT
+155824,L2/3,L1,Microglia-PVM,Microglia-PVM
+155828,L2/3,L2/3,Astrocyte,Astrocyte
+155829,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155830,L2/3,L2/3,L2/3 IT,L2/3 IT
+155831,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155834,L2/3,L2/3,L2/3 IT,L2/3 IT
+155846,L2/3,L2/3,L2/3 IT,L2/3 IT
+155847,L2/3,L2/3,Sst,Sst
+155859,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155865,L2/3,L2/3,L2/3 IT,L2/3 IT
+155866,L2/3,L2/3,Vip,Vip
+155867,L2/3,L4,VLMC,VLMC
+155868,L2/3,L1,Astrocyte,Astrocyte
+155869,L2/3,L1,Microglia-PVM,Microglia-PVM
+155870,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155871,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155872,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155873,L2/3,L2/3,Lamp5,Lamp5
+155874,L2/3,L2/3,Sst,Sst
+155875,L2/3,L2/3,L2/3 IT,L2/3 IT
+155876,L2/3,L2/3,Pvalb,Pvalb
+155877,L2/3,L2/3,L2/3 IT,L2/3 IT
+155878,L2/3,L2/3,Vip,Vip
+155879,L2/3,L2/3,L2/3 IT,L2/3 IT
+155880,L2/3,L2/3,Astrocyte,Sst Chodl
+155881,L2/3,L2/3,L2/3 IT,L2/3 IT
+155882,L2/3,L2/3,Pvalb,Pvalb
+155883,L2/3,L2/3,L2/3 IT,L2/3 IT
+155884,L2/3,L1,Microglia-PVM,Microglia-PVM
+155885,L2/3,L1,Astrocyte,Astrocyte
+155886,L2/3,L2/3,Endothelial,Endothelial
+155887,L2/3,L2/3,L2/3 IT,L2/3 IT
+155888,L2/3,L2/3,L2/3 IT,L2/3 IT
+155889,L2/3,L1,Vip,Vip
+155890,L2/3,L2/3,Astrocyte,Astrocyte
+155891,L2/3,L2/3,L2/3 IT,L2/3 IT
+155892,L2/3,L1,Astrocyte,Astrocyte
+155893,L2/3,L6,Microglia-PVM,L6 IT Car3
+155894,L2/3,L2/3,L2/3 IT,L2/3 IT
+155895,L2/3,L2/3,L2/3 IT,L2/3 IT
+155896,L2/3,L1,Microglia-PVM,Microglia-PVM
+155897,L2/3,L2/3,L2/3 IT,L2/3 IT
+155898,L2/3,L2/3,L2/3 IT,L2/3 IT
+155899,L2/3,L2/3,Vip,Vip
+155900,L2/3,L1,Endothelial,Endothelial
+155901,L2/3,L5,Astrocyte,Astrocyte
+155902,L2/3,L6,Lamp5 Lhx6,L6 IT
+155903,L2/3,L2/3,Astrocyte,Astrocyte
+155904,L2/3,L2/3,Sst,Sst
+155905,L2/3,L2/3,Pvalb,Pvalb
+155906,L2/3,L2/3,L2/3 IT,L2/3 IT
+155907,L2/3,L1,Microglia-PVM,Astrocyte
+155908,L2/3,L2/3,Pvalb,Pvalb
+155909,L2/3,L2/3,L2/3 IT,L2/3 IT
+155910,L2/3,L2/3,Endothelial,Endothelial
+155911,L2/3,L2/3,Chandelier,Chandelier
+155912,L2/3,L2/3,L2/3 IT,L2/3 IT
+155913,L2/3,L2/3,L2/3 IT,L2/3 IT
+155914,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155915,L2/3,L2/3,L2/3 IT,L2/3 IT
+155916,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155917,L2/3,L1,Astrocyte,Astrocyte
+155918,L2/3,L4,Astrocyte,Astrocyte
+155919,L2/3,L2/3,Astrocyte,Astrocyte
+155920,L2/3,L2/3,L2/3 IT,L2/3 IT
+155921,L2/3,L2/3,VLMC,VLMC
+155922,L2/3,L1,Endothelial,Astrocyte
+155923,L2/3,L2/3,Astrocyte,Astrocyte
+155924,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+155925,L2/3,L2/3,VLMC,VLMC
+155926,L2/3,L2/3,VLMC,VLMC
+155927,L2/3,L1,Endothelial,Endothelial
+155928,L2/3,L1,Astrocyte,Astrocyte
+155929,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155930,L2/3,L1,VLMC,VLMC
+155931,L2/3,L1,Astrocyte,Astrocyte
+155932,L2/3,L2/3,L2/3 IT,L2/3 IT
+155933,L2/3,L2/3,L2/3 IT,L2/3 IT
+155934,L2/3,L2/3,L2/3 IT,L2/3 IT
+155935,L2/3,L1,Endothelial,Endothelial
+155936,L2/3,L2/3,L2/3 IT,L2/3 IT
+155937,L2/3,L2/3,VLMC,VLMC
+155938,L2/3,L1,Sst,Sst
+155939,L2/3,L1,Microglia-PVM,Microglia-PVM
+155940,L2/3,L2/3,L2/3 IT,L2/3 IT
+155941,L2/3,L2/3,OPC,OPC
+155942,L2/3,L6,Microglia-PVM,Microglia-PVM
+155943,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155944,L2/3,L2/3,VLMC,VLMC
+155945,L2/3,L1,Microglia-PVM,Microglia-PVM
+155946,L2/3,L2/3,L2/3 IT,L2/3 IT
+155947,L2/3,L2/3,Endothelial,Endothelial
+155948,L2/3,L2/3,L2/3 IT,L2/3 IT
+155949,L2/3,L1,Microglia-PVM,Microglia-PVM
+155950,L2/3,L2/3,Astrocyte,Astrocyte
+155951,L2/3,L1,OPC,OPC
+155952,L2/3,L2/3,L2/3 IT,L2/3 IT
+155953,L2/3,L2/3,L2/3 IT,L2/3 IT
+155954,L2/3,L2/3,Astrocyte,Astrocyte
+155955,L2/3,L1,Astrocyte,Astrocyte
+155956,L2/3,L2/3,L2/3 IT,L2/3 IT
+155957,L2/3,L2/3,Pax6,Pax6
+155958,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155959,L2/3,L2/3,Astrocyte,Astrocyte
+155960,L2/3,L2/3,Sst,Sst
+155961,L2/3,L1,Astrocyte,Astrocyte
+155962,L2/3,L2/3,L2/3 IT,L2/3 IT
+155963,L2/3,L2/3,L2/3 IT,L6 IT
+155964,L2/3,L2/3,Vip,Vip
+155965,L2/3,L2/3,L2/3 IT,L2/3 IT
+155966,L2/3,L2/3,L2/3 IT,L2/3 IT
+155967,L2/3,L2/3,Lamp5,Lamp5
+155968,L2/3,L2/3,Sst Chodl,Sst Chodl
+155969,L2/3,L2/3,L2/3 IT,L2/3 IT
+155970,L2/3,L2/3,Vip,Vip
+155971,L2/3,L2/3,L2/3 IT,L2/3 IT
+155972,L2/3,L2/3,Lamp5,Lamp5 Lhx6
+155973,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155974,L2/3,L2/3,L2/3 IT,L2/3 IT
+155975,L2/3,L2/3,Pvalb,Pvalb
+155976,L2/3,L1,VLMC,VLMC
+155977,L2/3,L1,Astrocyte,Astrocyte
+155978,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+155979,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+155980,L2/3,L1,Microglia-PVM,Microglia-PVM
+155981,L2/3,L5,Astrocyte,Astrocyte
+155982,L2/3,L1,Microglia-PVM,Microglia-PVM
+155983,L2/3,L1,Microglia-PVM,Microglia-PVM
+155984,L2/3,L2/3,L2/3 IT,L2/3 IT
+155985,L2/3,L2/3,OPC,OPC
+155986,L2/3,L4,Astrocyte,Astrocyte
+155987,L2/3,L6,OPC,OPC
+155988,L2/3,L2/3,Endothelial,Endothelial
+155989,L2/3,L2/3,L2/3 IT,L2/3 IT
+155990,L2/3,L2/3,OPC,OPC
+155991,L2/3,L2/3,L2/3 IT,L2/3 IT
+155992,L2/3,L2/3,Pvalb,Pvalb
+155993,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+155994,L2/3,L2/3,L2/3 IT,L2/3 IT
+155995,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+155996,L2/3,L2/3,OPC,OPC
+155997,L2/3,L2/3,L2/3 IT,L2/3 IT
+155998,L2/3,L1,Lamp5,Lamp5 Lhx6
+155999,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156000,L2/3,L1,Microglia-PVM,Microglia-PVM
+156001,L2/3,L2/3,L2/3 IT,L6 IT Car3
+156002,L2/3,L2/3,Endothelial,Endothelial
+156003,L2/3,L4,Pvalb,Pvalb
+156004,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156005,L2/3,L1,Endothelial,Endothelial
+156006,L2/3,L2/3,Astrocyte,Astrocyte
+156007,L2/3,L1,Astrocyte,Astrocyte
+156008,L2/3,L2/3,Astrocyte,Astrocyte
+156009,L2/3,L2/3,L2/3 IT,L2/3 IT
+156010,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156011,L2/3,L2/3,L2/3 IT,L4 IT
+156012,L2/3,L2/3,L2/3 IT,L2/3 IT
+156013,L2/3,L2/3,VLMC,VLMC
+156014,L2/3,L2/3,Pvalb,Pvalb
+156015,L2/3,L2/3,Endothelial,Endothelial
+156016,L2/3,L2/3,Pvalb,Pvalb
+156017,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156018,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+156019,L2/3,L2/3,L2/3 IT,L2/3 IT
+156020,L2/3,L2/3,L2/3 IT,L2/3 IT
+156021,L2/3,L2/3,Pvalb,Pvalb
+156022,L2/3,L2/3,L2/3 IT,L2/3 IT
+156023,L2/3,L2/3,Lamp5,Lamp5 Lhx6
+156024,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+156025,L2/3,L2/3,L2/3 IT,L2/3 IT
+156026,L2/3,L1,Endothelial,Endothelial
+156027,L2/3,L2/3,L2/3 IT,L2/3 IT
+156028,L2/3,L2/3,Microglia-PVM,Endothelial
+156029,L2/3,L2/3,L2/3 IT,L2/3 IT
+156030,L2/3,L2/3,Pvalb,Pvalb
+156031,L2/3,L2/3,L2/3 IT,L2/3 IT
+156032,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156033,L2/3,L2/3,L2/3 IT,L2/3 IT
+156034,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156035,L2/3,L6,Endothelial,Endothelial
+156036,L2/3,L2/3,L2/3 IT,L2/3 IT
+156037,L2/3,L1,VLMC,VLMC
+156038,L2/3,L2/3,L2/3 IT,L2/3 IT
+156039,L2/3,L2/3,Lamp5,Lamp5
+156040,L2/3,L2/3,Pvalb,Pvalb
+156041,L2/3,L2/3,Lamp5,Lamp5
+156042,L2/3,L2/3,Oligodendrocyte,Lamp5 Lhx6
+156043,L2/3,L1,Astrocyte,Astrocyte
+156044,L2/3,L2/3,Sst,Pvalb
+156045,L2/3,L2/3,OPC,OPC
+156046,L2/3,L1,Microglia-PVM,Microglia-PVM
+156047,L2/3,L2/3,L2/3 IT,L2/3 IT
+156048,L2/3,L1,Astrocyte,Astrocyte
+156049,L2/3,L2/3,L2/3 IT,L2/3 IT
+156050,L2/3,L2/3,L2/3 IT,L2/3 IT
+156051,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156052,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156053,L2/3,L2/3,L2/3 IT,L2/3 IT
+156054,L2/3,L2/3,L2/3 IT,L2/3 IT
+156055,L2/3,L2/3,Sst Chodl,Lamp5 Lhx6
+156056,L2/3,L2/3,Pvalb,Pvalb
+156057,L2/3,L2/3,L2/3 IT,L2/3 IT
+156058,L2/3,L2/3,L2/3 IT,L2/3 IT
+156059,L2/3,L2/3,L2/3 IT,L2/3 IT
+156060,L2/3,L2/3,Pvalb,Pvalb
+156061,L2/3,L2/3,L2/3 IT,L2/3 IT
+156062,L2/3,L2/3,L2/3 IT,L2/3 IT
+156063,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+156064,L2/3,L2/3,Lamp5,Lamp5
+156065,L2/3,L2/3,L2/3 IT,L2/3 IT
+156066,L2/3,L2/3,L2/3 IT,L2/3 IT
+156067,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156068,L2/3,L2/3,L2/3 IT,L2/3 IT
+156069,L2/3,L2/3,Pvalb,Pvalb
+156070,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156071,L2/3,L2/3,L2/3 IT,L2/3 IT
+156072,L2/3,L2/3,L2/3 IT,Lamp5 Lhx6
+156073,L2/3,L4,Pvalb,Pvalb
+156074,L2/3,L2/3,Pvalb,Pvalb
+156075,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156076,L2/3,L2/3,Vip,Vip
+156077,L2/3,L2/3,Astrocyte,Astrocyte
+156078,L2/3,L2/3,L2/3 IT,L2/3 IT
+156079,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+156080,L2/3,L2/3,L2/3 IT,L2/3 IT
+156081,L2/3,L2/3,Sst,Sst
+156082,L2/3,L2/3,L2/3 IT,L2/3 IT
+156083,L2/3,L2/3,L2/3 IT,L2/3 IT
+156084,L2/3,L1,Sncg,Sncg
+156085,L2/3,L2/3,Pvalb,Pvalb
+156086,L2/3,L1,Microglia-PVM,Microglia-PVM
+156087,L2/3,L2/3,Sst,Sst
+156088,L2/3,L2/3,L2/3 IT,L2/3 IT
+156089,L2/3,L2/3,Vip,Vip
+156090,L2/3,L5,OPC,OPC
+156091,L2/3,L2/3,Sst,Sst
+156092,L2/3,L2/3,L2/3 IT,L2/3 IT
+156093,L2/3,L1,Astrocyte,Astrocyte
+156094,L2/3,L2/3,Vip,Vip
+156095,L2/3,L2/3,Astrocyte,Astrocyte
+156096,L2/3,L2/3,L2/3 IT,L2/3 IT
+156097,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+156098,L2/3,L2/3,L2/3 IT,L2/3 IT
+156099,L2/3,L2/3,L2/3 IT,L2/3 IT
+156100,L2/3,L2/3,L2/3 IT,L2/3 IT
+156101,L2/3,L2/3,Chandelier,Chandelier
+156102,L2/3,L1,Astrocyte,Astrocyte
+156103,L2/3,L2/3,OPC,OPC
+156104,L2/3,L1,Endothelial,Endothelial
+156105,L2/3,L2/3,L2/3 IT,L2/3 IT
+156106,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156107,L2/3,L2/3,L2/3 IT,L2/3 IT
+156108,L2/3,L2/3,Astrocyte,Astrocyte
+156109,L2/3,L1,VLMC,VLMC
+156110,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156111,L2/3,L2/3,L2/3 IT,L2/3 IT
+156112,L2/3,L2/3,L2/3 IT,L2/3 IT
+156113,L2/3,L2/3,Vip,Vip
+156114,L2/3,L2/3,Astrocyte,Astrocyte
+156115,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156116,L2/3,L1,Endothelial,Endothelial
+156117,L2/3,L2/3,L2/3 IT,L2/3 IT
+156118,L2/3,L2/3,L2/3 IT,L2/3 IT
+156119,L2/3,L2/3,L2/3 IT,L2/3 IT
+156120,L2/3,L2/3,Astrocyte,Astrocyte
+156121,L2/3,L1,Sncg,Sncg
+156122,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156123,L2/3,L2/3,Astrocyte,Astrocyte
+156124,L2/3,L1,Astrocyte,Astrocyte
+156125,L2/3,L1,Lamp5,Lamp5
+156126,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156127,L2/3,L1,Endothelial,Endothelial
+156128,L2/3,L1,VLMC,VLMC
+156129,L2/3,L6,Astrocyte,Astrocyte
+156130,L2/3,L2/3,L2/3 IT,L2/3 IT
+156131,L2/3,L2/3,Astrocyte,Astrocyte
+156132,L2/3,L2/3,L2/3 IT,L2/3 IT
+156133,L2/3,L1,Microglia-PVM,Microglia-PVM
+156134,L2/3,L1,Endothelial,Endothelial
+156135,L2/3,L2/3,Endothelial,Endothelial
+156136,L2/3,L1,Astrocyte,Astrocyte
+156137,L2/3,L2/3,L2/3 IT,L2/3 IT
+156138,L2/3,L2/3,Vip,Vip
+156139,L2/3,L2/3,L2/3 IT,L2/3 IT
+156140,L2/3,L2/3,Pvalb,Pvalb
+156141,L2/3,L2/3,Endothelial,VLMC
+156142,L2/3,L2/3,L2/3 IT,L2/3 IT
+156143,L2/3,L6,OPC,OPC
+156144,L2/3,L2/3,Sst Chodl,Sst Chodl
+156145,L2/3,L2/3,Astrocyte,Astrocyte
+156146,L2/3,L2/3,L2/3 IT,L2/3 IT
+156147,L2/3,L2/3,L2/3 IT,L2/3 IT
+156148,L2/3,L1,Microglia-PVM,Microglia-PVM
+156149,L2/3,L2/3,L2/3 IT,L2/3 IT
+156150,L2/3,L2/3,Sst,Sst
+156151,L2/3,L2/3,VLMC,VLMC
+156152,L2/3,L2/3,Vip,Vip
+156153,L2/3,L2/3,L2/3 IT,L2/3 IT
+156154,L2/3,L1,VLMC,VLMC
+156155,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156156,L2/3,L2/3,Pvalb,Pvalb
+156157,L2/3,L2/3,L2/3 IT,L2/3 IT
+156158,L2/3,L2/3,Astrocyte,Astrocyte
+156159,L2/3,L2/3,Vip,Sncg
+156160,L2/3,L2/3,L2/3 IT,L2/3 IT
+156161,L2/3,L1,Microglia-PVM,Microglia-PVM
+156162,L2/3,L2/3,Astrocyte,Astrocyte
+156163,L2/3,L2/3,L2/3 IT,L2/3 IT
+156164,L2/3,L2/3,Pvalb,Pvalb
+156165,L2/3,L2/3,L2/3 IT,L2/3 IT
+156166,L2/3,L2/3,L2/3 IT,L2/3 IT
+156167,L2/3,L2/3,L2/3 IT,L2/3 IT
+156168,L2/3,L2/3,Vip,Sncg
+156169,L2/3,L1,Endothelial,Endothelial
+156170,L2/3,L2/3,L2/3 IT,L2/3 IT
+156171,L2/3,L2/3,L2/3 IT,L2/3 IT
+156172,L2/3,L2/3,L2/3 IT,L2/3 IT
+156173,L2/3,L1,VLMC,VLMC
+156174,L2/3,L2/3,OPC,OPC
+156175,L2/3,L2/3,L2/3 IT,L2/3 IT
+156176,L2/3,L2/3,Lamp5,Lamp5
+156177,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156178,L2/3,L2/3,Chandelier,Chandelier
+156179,L2/3,L2/3,Oligodendrocyte,L2/3 IT
+156180,L2/3,L2/3,L2/3 IT,L2/3 IT
+156181,L2/3,L2/3,L2/3 IT,L2/3 IT
+156182,L2/3,L2/3,L2/3 IT,L2/3 IT
+156183,L2/3,L2/3,L2/3 IT,L2/3 IT
+156184,L2/3,L1,Vip,Vip
+156185,L2/3,L2/3,L2/3 IT,L2/3 IT
+156186,L2/3,L2/3,Vip,Vip
+156187,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156188,L2/3,L1,Endothelial,Endothelial
+156189,L2/3,L2/3,L2/3 IT,L2/3 IT
+156190,L2/3,L2/3,L2/3 IT,L2/3 IT
+156191,L2/3,L1,Astrocyte,Astrocyte
+156192,L2/3,L1,Endothelial,Endothelial
+156193,L2/3,L1,Vip,Vip
+156194,L2/3,L1,VLMC,VLMC
+156195,L2/3,L2/3,L2/3 IT,L2/3 IT
+156196,L2/3,L2/3,L2/3 IT,L2/3 IT
+156197,L2/3,L1,Microglia-PVM,Microglia-PVM
+156198,L2/3,L1,Lamp5 Lhx6,Sst Chodl
+156199,L2/3,L2/3,L2/3 IT,L2/3 IT
+156200,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156201,L2/3,L2/3,L2/3 IT,L2/3 IT
+156202,L2/3,L2/3,L2/3 IT,L2/3 IT
+156203,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156204,L2/3,L1,Microglia-PVM,Microglia-PVM
+156205,L2/3,L2/3,Sst,Sst
+156206,L2/3,L2/3,OPC,OPC
+156207,L2/3,L2/3,L2/3 IT,L2/3 IT
+156208,L2/3,L4,Endothelial,Endothelial
+156209,L2/3,L2/3,Chandelier,Chandelier
+156210,L2/3,L2/3,VLMC,VLMC
+156211,L2/3,L2/3,L2/3 IT,L2/3 IT
+156212,L2/3,L2/3,L2/3 IT,L2/3 IT
+156213,L2/3,L2/3,L2/3 IT,L2/3 IT
+156214,L2/3,L2/3,L2/3 IT,L2/3 IT
+156215,L2/3,L1,VLMC,VLMC
+156216,L2/3,L1,Endothelial,Endothelial
+156217,L2/3,L2/3,Endothelial,Endothelial
+156218,L2/3,L2/3,Pvalb,Pvalb
+156219,L2/3,L2/3,L2/3 IT,L2/3 IT
+156220,L2/3,L2/3,Astrocyte,Astrocyte
+156221,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156222,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+156223,L2/3,L1,Microglia-PVM,Microglia-PVM
+156224,L2/3,L2/3,L2/3 IT,L2/3 IT
+156225,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+156226,L2/3,L2/3,Sst,Sst
+156227,L2/3,L1,Microglia-PVM,Microglia-PVM
+156228,L2/3,L2/3,L2/3 IT,L2/3 IT
+156229,L2/3,L2/3,L2/3 IT,L2/3 IT
+156230,L2/3,L1,Microglia-PVM,Lamp5 Lhx6
+156231,L2/3,L2/3,Vip,Vip
+156232,L2/3,L2/3,Sst,Sst
+156233,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+156234,L2/3,L1,Astrocyte,Astrocyte
+156235,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+156236,L2/3,L2/3,Astrocyte,Astrocyte
+156237,L2/3,L2/3,Astrocyte,Astrocyte
+156238,L2/3,L2/3,Endothelial,Endothelial
+156239,L2/3,L2/3,VLMC,VLMC
+156240,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+156241,L2/3,L2/3,OPC,OPC
+156242,L2/3,L1,Microglia-PVM,Microglia-PVM
+156243,L2/3,L2/3,L2/3 IT,L2/3 IT
+156244,L2/3,L2/3,L2/3 IT,L2/3 IT
+156245,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156246,L2/3,L2/3,L2/3 IT,L2/3 IT
+156247,L2/3,L2/3,Lamp5 Lhx6,Lamp5 Lhx6
+156248,L2/3,L2/3,L2/3 IT,L2/3 IT
+156249,L2/3,L2/3,L2/3 IT,L2/3 IT
+156250,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+156251,L2/3,L2/3,Sst,Sst
+156252,L2/3,L2/3,L2/3 IT,L2/3 IT
+156253,L2/3,L2/3,L2/3 IT,L2/3 IT
+156254,L2/3,L2/3,L2/3 IT,L2/3 IT
+156255,L2/3,L1,Sncg,Sncg
+156256,L2/3,L1,Endothelial,Endothelial
+156257,L2/3,L1,Endothelial,Endothelial
+156258,L2/3,L2/3,L2/3 IT,L2/3 IT
+156259,L2/3,L2/3,Vip,Vip
+156260,L2/3,L2/3,L2/3 IT,L2/3 IT
+156261,L2/3,L2/3,L2/3 IT,L2/3 IT
+156262,L2/3,L1,Microglia-PVM,Microglia-PVM
+156263,L2/3,L2/3,L2/3 IT,L2/3 IT
+156264,L2/3,L1,Sncg,Sncg
+156265,L2/3,L1,Microglia-PVM,Microglia-PVM
+156266,L2/3,L1,VLMC,VLMC
+156267,L2/3,L1,Endothelial,Endothelial
+156268,L2/3,L2/3,L2/3 IT,L2/3 IT
+156269,L2/3,L1,VLMC,VLMC
+156270,L1,L2/3,Astrocyte,Astrocyte
+156271,L2/3,L2/3,L2/3 IT,Lamp5 Lhx6
+156272,L2/3,L1,Astrocyte,Astrocyte
+156273,L2/3,L2/3,L2/3 IT,L2/3 IT
+156274,L2/3,L2/3,Sst,Sst
+156275,L2/3,L2/3,L2/3 IT,L2/3 IT
+156276,L2/3,L2/3,L2/3 IT,L2/3 IT
+156277,L2/3,L2/3,L2/3 IT,L2/3 IT
+156278,L2/3,L1,Microglia-PVM,Microglia-PVM
+156279,L2/3,L1,VLMC,VLMC
+156280,L2/3,L2/3,L2/3 IT,L2/3 IT
+156281,L2/3,L2/3,L2/3 IT,L2/3 IT
+156282,L2/3,L2/3,L2/3 IT,L2/3 IT
+156283,L2/3,L1,Microglia-PVM,Microglia-PVM
+156284,L1,L1,Microglia-PVM,Microglia-PVM
+156285,L2/3,L2/3,Lamp5,Lamp5
+156286,L1,L1,Astrocyte,Astrocyte
+156287,L1,L2/3,L2/3 IT,L2/3 IT
+156288,L2/3,L2/3,L2/3 IT,L2/3 IT
+156289,L2/3,L2/3,L2/3 IT,L2/3 IT
+156290,L2/3,L2/3,Astrocyte,Astrocyte
+156291,L2/3,L2/3,L2/3 IT,L2/3 IT
+156292,L2/3,L2/3,Astrocyte,Astrocyte
+156293,L2/3,L2/3,L2/3 IT,L2/3 IT
+156294,L2/3,L2/3,L2/3 IT,L2/3 IT
+156295,L2/3,L2/3,L2/3 IT,L2/3 IT
+156296,L2/3,L2/3,L2/3 IT,L2/3 IT
+156297,L2/3,L2/3,Vip,Vip
+156298,L2/3,L2/3,L2/3 IT,L2/3 IT
+156299,L2/3,L2/3,L2/3 IT,L2/3 IT
+156300,L2/3,L2/3,L2/3 IT,L2/3 IT
+156301,L2/3,L1,Astrocyte,Astrocyte
+156302,L2/3,L2/3,Sst,Sst
+156303,L2/3,L2/3,L2/3 IT,L2/3 IT
+156304,L2/3,L2/3,L6 IT Car3,L6 IT Car3
+156305,L2/3,L1,Endothelial,Endothelial
+156306,L2/3,L1,VLMC,VLMC
+156307,L2/3,L2/3,L2/3 IT,L2/3 IT
+156308,L2/3,L2/3,L2/3 IT,L2/3 IT
+156309,L2/3,L1,Endothelial,Endothelial
+156310,L1,L2/3,Endothelial,Endothelial
+156311,L2/3,L2/3,L2/3 IT,L2/3 IT
+156312,L1,L1,Microglia-PVM,Microglia-PVM
+156313,L2/3,L2/3,Sst,Sst
+156314,L1,L2/3,VLMC,VLMC
+156315,L2/3,L2/3,L2/3 IT,L2/3 IT
+156316,L2/3,L1,Astrocyte,Astrocyte
+156317,L2/3,L2/3,L2/3 IT,L2/3 IT
+156318,L2/3,L1,VLMC,VLMC
+156319,L2/3,L2/3,L2/3 IT,L2/3 IT
+156320,L2/3,L2/3,L2/3 IT,L2/3 IT
+156321,L2/3,L2/3,L2/3 IT,L2/3 IT
+156322,L2/3,L2/3,L2/3 IT,L2/3 IT
+156323,L2/3,L2/3,L2/3 IT,L2/3 IT
+156324,L2/3,L2/3,L2/3 IT,L2/3 IT
+156325,L2/3,L1,Sst Chodl,Astrocyte
+156326,L2/3,L2/3,Sst,Sst
+156327,L2/3,L1,Endothelial,Endothelial
+156328,L2/3,L2/3,L2/3 IT,L2/3 IT
+156329,L2/3,L2/3,L2/3 IT,L2/3 IT
+156330,L1,L2/3,OPC,OPC
+156331,L2/3,L1,Lamp5,Lamp5
+156332,L2/3,L1,VLMC,VLMC
+156333,L2/3,L2/3,L2/3 IT,L2/3 IT
+156334,L1,L1,Vip,Vip
+156335,L1,L1,Sncg,Sncg
+156336,L2/3,L1,OPC,OPC
+156337,L1,L1,Astrocyte,Microglia-PVM
+156338,L2/3,L2/3,Vip,Vip
+156339,L1,L1,Microglia-PVM,Microglia-PVM
+156340,L1,L1,Microglia-PVM,OPC
+156341,L2/3,L2/3,L2/3 IT,L2/3 IT
+156342,L2/3,L2/3,L2/3 IT,L2/3 IT
+156343,L2/3,L1,Microglia-PVM,Microglia-PVM
+156344,L1,L1,Endothelial,Endothelial
+156345,L2/3,L2/3,L2/3 IT,L2/3 IT
+156346,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+156347,L1,L1,Microglia-PVM,Microglia-PVM
+156348,L1,L1,Sncg,Sncg
+156349,L2/3,L2/3,L2/3 IT,L2/3 IT
+156350,L2/3,L2/3,L2/3 IT,L2/3 IT
+156351,L2/3,L2/3,Vip,Vip
+156352,L1,L2/3,VLMC,VLMC
+156353,L1,L1,VLMC,VLMC
+156354,L1,L1,Microglia-PVM,Sst Chodl
+156355,L2/3,L2/3,L2/3 IT,L2/3 IT
+156356,L1,L1,Astrocyte,Astrocyte
+156357,L2/3,L2/3,L2/3 IT,L2/3 IT
+156358,L2/3,L1,Microglia-PVM,Microglia-PVM
+156359,L2/3,L2/3,OPC,OPC
+156360,L2/3,L1,Astrocyte,Astrocyte
+156361,L2/3,L2/3,L2/3 IT,L2/3 IT
+156362,L2/3,L1,Endothelial,Endothelial
+156363,L2/3,L1,Astrocyte,Astrocyte
+156364,L2/3,L2/3,L2/3 IT,L2/3 IT
+156365,L2/3,L2/3,L2/3 IT,L2/3 IT
+156366,L1,L1,Astrocyte,Astrocyte
+156367,L2/3,L1,Endothelial,Endothelial
+156368,L1,L1,Microglia-PVM,Microglia-PVM
+156369,L1,L1,Microglia-PVM,Microglia-PVM
+156370,L1,L1,Microglia-PVM,Microglia-PVM
+156371,L2/3,L2/3,L2/3 IT,L2/3 IT
+156372,L1,L1,Pax6,Pax6
+156373,L1,L1,Microglia-PVM,Microglia-PVM
+156374,L1,L5,Endothelial,Endothelial
+156375,L1,L1,Sncg,Sncg
+156376,L2/3,L2/3,L2/3 IT,L2/3 IT
+156377,L1,L2/3,L2/3 IT,L2/3 IT
+156378,L2/3,L2/3,VLMC,VLMC
+156379,L1,L1,Sncg,Sncg
+156380,L1,L1,Endothelial,Endothelial
+156381,L2/3,L2/3,VLMC,VLMC
+156382,L1,L1,Endothelial,Endothelial
+156383,L2/3,L1,Endothelial,Endothelial
+156384,L2/3,L1,Microglia-PVM,Microglia-PVM
+156385,L1,L2/3,L2/3 IT,L2/3 IT
+156386,L1,L1,Astrocyte,Astrocyte
+156387,L1,L1,Sncg,Sncg
+156388,L1,L2/3,Sncg,Microglia-PVM
+156389,L1,L1,Microglia-PVM,Microglia-PVM
+156390,L1,L1,Microglia-PVM,Microglia-PVM
+156391,L1,L1,Astrocyte,Astrocyte
+156392,L1,L2/3,Microglia-PVM,Microglia-PVM
+156393,L1,L1,Sncg,Sncg
+156394,L1,L1,Endothelial,Endothelial
+156395,L1,L2/3,Microglia-PVM,Microglia-PVM
+156396,L1,L6,Endothelial,Endothelial
+158645,L2/3,L5,Astrocyte,Astrocyte
+158646,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+158647,L2/3,L2/3,L2/3 IT,L2/3 IT
+158648,L2/3,L6,Oligodendrocyte,Oligodendrocyte
+158649,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+158650,L2/3,L2/3,L2/3 IT,L2/3 IT
+158651,L2/3,L6,OPC,OPC
+158652,L2/3,L2/3,OPC,OPC
+158653,L2/3,L2/3,L2/3 IT,L2/3 IT
+158654,L2/3,L2/3,L2/3 IT,L2/3 IT
+158655,L2/3,L2/3,Pvalb,Pvalb
+158656,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+158657,L2/3,L2/3,L2/3 IT,L2/3 IT
+158658,L2/3,L1,Microglia-PVM,Microglia-PVM
+158659,L2/3,L1,Microglia-PVM,Microglia-PVM
+158660,L2/3,L2/3,L2/3 IT,L2/3 IT
+158661,L2/3,L2/3,L2/3 IT,L2/3 IT
+158662,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+158663,L2/3,L1,Vip,Vip
+158664,L2/3,L1,Astrocyte,Astrocyte
+158665,L2/3,L2/3,L2/3 IT,L2/3 IT
+158667,L2/3,L1,Sst Chodl,Sst Chodl
+158668,L2/3,L2/3,Lamp5,Lamp5
+158669,L2/3,L2/3,L2/3 IT,L2/3 IT
+158670,L2/3,L2/3,L2/3 IT,L2/3 IT
+158671,L2/3,L4,Astrocyte,Astrocyte
+158672,L2/3,L2/3,L2/3 IT,L2/3 IT
+158673,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+158675,L2/3,L2/3,Endothelial,Endothelial
+158676,L2/3,L2/3,Sst Chodl,Sst Chodl
+158677,L2/3,L2/3,L2/3 IT,L2/3 IT
+158678,L2/3,L1,Astrocyte,Astrocyte
+158679,L2/3,L1,Astrocyte,Astrocyte
+158681,L2/3,L2/3,Vip,Vip
+158685,L2/3,L1,Astrocyte,Astrocyte
+158687,L2/3,L1,VLMC,VLMC
+158689,L2/3,L2/3,L2/3 IT,L2/3 IT
+158691,L2/3,L2/3,Vip,Vip
+158693,L2/3,L2/3,L2/3 IT,L2/3 IT
+158694,L2/3,L2/3,Vip,Vip
+158697,L2/3,L2/3,L2/3 IT,L2/3 IT
+158698,L2/3,L2/3,Astrocyte,Astrocyte
+158699,L2/3,L2/3,L2/3 IT,L2/3 IT
+158700,L2/3,L2/3,Pvalb,Pvalb
+158701,L2/3,L2/3,Astrocyte,Astrocyte
+158702,L2/3,L2/3,L2/3 IT,L2/3 IT
+158703,L2/3,L2/3,Sst,Sst
+158704,L2/3,L2/3,Endothelial,Endothelial
+158705,L2/3,L2/3,Astrocyte,Astrocyte
+158706,L2/3,L2/3,L2/3 IT,L2/3 IT
+158707,L2/3,L2/3,Vip,Sncg
+158715,L2/3,L2/3,L2/3 IT,L2/3 IT
+158721,L2/3,L2/3,L2/3 IT,L2/3 IT
+158724,L2/3,L2/3,Sst Chodl,Sst
+158727,L2/3,L1,Astrocyte,Astrocyte
+158728,L2/3,L2/3,Sst,Sst
+158732,L2/3,L1,Microglia-PVM,Microglia-PVM
+158739,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+158745,L2/3,L2/3,Vip,Vip
+158823,L2/3,L2/3,L2/3 IT,L2/3 IT
+158824,L2/3,L1,Vip,Vip
+158825,L2/3,L1,Astrocyte,Astrocyte
+158826,L2/3,L1,Microglia-PVM,Microglia-PVM
+158827,L2/3,L2/3,L2/3 IT,L2/3 IT
+158828,L2/3,L2/3,Sst,Sst
+158829,L2/3,L1,Microglia-PVM,Oligodendrocyte
+158830,L2/3,L2/3,L2/3 IT,L2/3 IT
+158831,L2/3,L1,Lamp5 Lhx6,Lamp5 Lhx6
+158832,L2/3,L2/3,L2/3 IT,L2/3 IT
+158833,L2/3,L2/3,L2/3 IT,L2/3 IT
+158834,L2/3,L2/3,Vip,Vip
+158835,L2/3,L2/3,L2/3 IT,L2/3 IT
+158836,L2/3,L2/3,L2/3 IT,L2/3 IT
+158837,L2/3,L1,Endothelial,Endothelial
+158838,L2/3,L2/3,L2/3 IT,L2/3 IT
+158839,L1,L1,OPC,OPC
+158840,L2/3,L2/3,L2/3 IT,L2/3 IT
+158841,L2/3,L1,Microglia-PVM,Microglia-PVM
+158842,L2/3,L1,Astrocyte,Astrocyte
+158843,L2/3,L1,VLMC,VLMC
+158844,L1,L1,VLMC,VLMC
+158845,L2/3,L2/3,L2/3 IT,L2/3 IT
+158846,L2/3,L2/3,L2/3 IT,L2/3 IT
+158847,L1,L1,Microglia-PVM,Microglia-PVM
+158848,L2/3,L2/3,L2/3 IT,L2/3 IT
+158849,L1,L1,Lamp5,Lamp5
+158850,L1,L1,Astrocyte,Astrocyte
+158851,L1,L1,Oligodendrocyte,Oligodendrocyte
+158852,L1,L1,Astrocyte,Astrocyte
+158853,L2/3,L2/3,L2/3 IT,L2/3 IT
+158854,L2/3,L1,VLMC,VLMC
+158855,L2/3,L2/3,L2/3 IT,L2/3 IT
+158856,L2/3,L2/3,L2/3 IT,L2/3 IT
+158857,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+158858,L2/3,L2/3,L2/3 IT,L2/3 IT
+158859,L2/3,L2/3,Astrocyte,Astrocyte
+158860,L2/3,L1,Endothelial,Endothelial
+158861,L2/3,L2/3,Endothelial,Endothelial
+158862,L2/3,L1,Vip,Vip
+158863,L2/3,L2/3,L2/3 IT,L2/3 IT
+158864,L2/3,L2/3,L2/3 IT,L2/3 IT
+158865,L1,L1,Lamp5,Lamp5
+158866,L2/3,L1,Sncg,Sncg
+158867,L2/3,L1,Astrocyte,Astrocyte
+158868,L2/3,L2/3,L2/3 IT,L2/3 IT
+158869,L1,L1,Microglia-PVM,Microglia-PVM
+158870,L2/3,L1,VLMC,VLMC
+158871,L2/3,L1,Astrocyte,Astrocyte
+158872,L2/3,L2/3,L2/3 IT,L2/3 IT
+158873,L2/3,L1,Astrocyte,Astrocyte
+158874,L2/3,L1,Sst,Sst
+158875,L2/3,L2/3,L2/3 IT,L2/3 IT
+158876,L1,L1,Endothelial,Endothelial
+158877,L1,L1,Lamp5,Lamp5
+158878,L2/3,L2/3,L2/3 IT,L2/3 IT
+158879,L2/3,L2/3,L2/3 IT,L2/3 IT
+158880,L2/3,L2/3,L2/3 IT,L2/3 IT
+158881,L2/3,L1,Lamp5,Lamp5
+158882,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+158883,L2/3,L1,Microglia-PVM,Microglia-PVM
+158884,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+158885,L2/3,L2/3,L2/3 IT,L2/3 IT
+158886,L2/3,L2/3,Sst Chodl,Lamp5 Lhx6
+158887,L2/3,L2/3,L2/3 IT,L2/3 IT
+158888,L2/3,L2/3,L2/3 IT,L2/3 IT
+158889,L1,L1,Microglia-PVM,Microglia-PVM
+158890,L2/3,L1,Endothelial,Endothelial
+158891,L2/3,L1,Microglia-PVM,Microglia-PVM
+158892,L1,L1,Microglia-PVM,Microglia-PVM
+158893,L1,L5,Endothelial,Endothelial
+158894,L1,L1,Oligodendrocyte,Oligodendrocyte
+158895,L1,L2/3,Endothelial,Endothelial
+158896,L2/3,L5,Microglia-PVM,Microglia-PVM
+158897,L2/3,L5,Endothelial,Endothelial
+158898,L1,L1,Endothelial,Endothelial
+158899,L1,L5,Endothelial,Endothelial
+158901,L1,L5,VLMC,VLMC
+158902,L1,L4,Endothelial,Endothelial
+158903,L1,L6,Microglia-PVM,Microglia-PVM
+158905,L1,L1,Microglia-PVM,Microglia-PVM
+158906,L1,L5,Endothelial,Endothelial
+158907,L1,L5,Microglia-PVM,Microglia-PVM
+158908,L1,L6,Microglia-PVM,Microglia-PVM
+158909,L2/3,L5,VLMC,VLMC
+158910,L1,L2/3,VLMC,VLMC
+158911,L1,L2/3,VLMC,VLMC
+158912,L1,L2/3,Microglia-PVM,Microglia-PVM
+158913,L1,L5,Sst Chodl,Microglia-PVM
+158914,L1,L4,Microglia-PVM,Microglia-PVM
+158915,L1,L4,Microglia-PVM,Microglia-PVM
+158916,L1,L1,Microglia-PVM,Microglia-PVM
+158917,L1,L1,Microglia-PVM,Astrocyte
+158918,L1,L1,Microglia-PVM,Microglia-PVM
+158919,L1,L1,Oligodendrocyte,Oligodendrocyte
+158920,L1,L1,Microglia-PVM,Microglia-PVM
+160986,L6,L6,Microglia-PVM,Microglia-PVM
+160987,L6,L6,Microglia-PVM,Microglia-PVM
+160988,L6,L6,Oligodendrocyte,Oligodendrocyte
+160989,L6,L6,L6b,L6b
+160990,L6,L6,Oligodendrocyte,Oligodendrocyte
+160991,L6,L5,L5 ET,L5 ET
+160992,L6,L6,Oligodendrocyte,Oligodendrocyte
+160993,L6,L6,L6 IT,L6 IT
+160996,L4,L6,Oligodendrocyte,Oligodendrocyte
+160997,L4,L4,L4 IT,L4 IT
+161042,L6,L1,Microglia-PVM,Microglia-PVM
+161043,L6,L6,Microglia-PVM,Microglia-PVM
+161044,L6,L6,L6 IT Car3,L6 IT Car3
+161045,L6,L6,Microglia-PVM,Microglia-PVM
+161046,L6,L6,L6 IT Car3,L6 IT Car3
+161047,L6,L6,Oligodendrocyte,Oligodendrocyte
+161048,L6,L6,Endothelial,Endothelial
+161049,L6,L6,L6 CT,L6 CT
+161050,L5,L5,L5 ET,L5 ET
+161051,L5,L5,Endothelial,Endothelial
+161052,L5,L4,VLMC,VLMC
+161054,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+161055,L2/3,L4,L4 IT,L4 IT
+161056,L4,L2/3,VLMC,VLMC
+161103,L6,L6,L6b,L6b
+161104,L6,L6,Oligodendrocyte,Oligodendrocyte
+161105,L6,L6,Oligodendrocyte,Oligodendrocyte
+161106,L6,L6,Oligodendrocyte,Oligodendrocyte
+161109,L5,L2/3,Endothelial,VLMC
+161110,L6,L6,Pax6,Sst Chodl
+161111,L6,L1,Microglia-PVM,Microglia-PVM
+161112,L5,L4,Lamp5 Lhx6,Lamp5 Lhx6
+161113,L6,L1,Oligodendrocyte,Oligodendrocyte
+161114,L5,L6,Oligodendrocyte,Oligodendrocyte
+161115,L5,L6,Oligodendrocyte,Oligodendrocyte
+161116,L5,L4,VLMC,VLMC
+161117,L5,L6,Endothelial,Endothelial
+161118,L2/3,L4,VLMC,VLMC
+161119,L4,L6,OPC,OPC
+161120,L4,L4,L4 IT,L4 IT
+161121,L4,L5,Sst,Sst
+161122,L4,L4,Oligodendrocyte,Oligodendrocyte
+161123,L4,L4,Microglia-PVM,Microglia-PVM
+161124,L2/3,L2/3,OPC,OPC
+161125,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+161126,L2/3,L1,Microglia-PVM,Microglia-PVM
+161130,L2/3,L1,Pax6,Pax6
+161131,L2/3,L4,Lamp5 Lhx6,Lamp5 Lhx6
+161132,L2/3,L2/3,Astrocyte,Astrocyte
+161133,L2/3,L2/3,Endothelial,Endothelial
+161134,L2/3,L2/3,OPC,OPC
+161135,L2/3,L4,Microglia-PVM,Microglia-PVM
+161160,L4,L4,L4 IT,L4 IT
+161161,L4,L6,OPC,OPC
+161162,L4,L4,L4 IT,L4 IT
+161168,L2/3,L5,Oligodendrocyte,Oligodendrocyte
+161169,L4,L2/3,Oligodendrocyte,Oligodendrocyte
+161170,L2/3,L4,VLMC,VLMC
+161171,L2/3,L2/3,VLMC,VLMC
+161172,L2/3,L2/3,VLMC,VLMC
+161173,L2/3,L6,VLMC,VLMC
+161174,L2/3,L2/3,VLMC,VLMC
+161175,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+161176,L2/3,L5,Astrocyte,Astrocyte
+161177,L2/3,L2/3,L2/3 IT,L2/3 IT
+161178,L2/3,L2/3,L2/3 IT,L2/3 IT
+161179,L2/3,L2/3,L2/3 IT,L2/3 IT
+161180,L2/3,L2/3,Astrocyte,Astrocyte
+161181,L2/3,L1,Astrocyte,Astrocyte
+161182,L2/3,L2/3,Endothelial,Endothelial
+161183,L2/3,L1,VLMC,VLMC
+161184,L2/3,L2/3,L2/3 IT,L2/3 IT
+161185,L2/3,L2/3,OPC,OPC
+161234,L2/3,L4,Oligodendrocyte,Oligodendrocyte
+161235,L2/3,L2/3,Oligodendrocyte,Oligodendrocyte
+161236,L2/3,L2/3,Sst,Sst
+161240,L2/3,L6,Endothelial,Endothelial
+161241,L2/3,L2/3,Endothelial,Endothelial
+161242,L2/3,L2/3,Vip,Vip
+161243,L2/3,L2/3,L2/3 IT,L2/3 IT
+161244,L2/3,L2/3,OPC,OPC
+161245,L2/3,L2/3,Microglia-PVM,Microglia-PVM
+161246,L2/3,L2/3,Vip,Vip
+161247,L2/3,L2/3,Vip,Vip
+161248,L2/3,L1,Microglia-PVM,Astrocyte
+161249,L2/3,L1,Oligodendrocyte,Oligodendrocyte
+161250,L1,L1,VLMC,VLMC
+161251,L1,L5,Endothelial,Endothelial
+161281,L2/3,L2/3,Vip,Vip
+161282,L2/3,L2/3,L2/3 IT,L2/3 IT
+161283,L2/3,L1,Microglia-PVM,Microglia-PVM
+161284,L2/3,L2/3,Astrocyte,Astrocyte
+161288,L1,L1,Microglia-PVM,Microglia-PVM
+161289,L1,L1,Endothelial,Endothelial
+161290,L1,L1,VLMC,VLMC
+161292,L1,L1,Astrocyte,Astrocyte

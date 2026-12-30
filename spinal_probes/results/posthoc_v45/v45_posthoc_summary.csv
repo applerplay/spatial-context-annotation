@@ -1,0 +1,15 @@
+subset,n_mice,n_array_samples,contrast,mean_delta,positive,negative,zero,rho_logistic_to_85_gain
+all_original,67,345,85_real_minus_within_array,0.17392542354458604,62,5,0,0.5067842605156039
+all_original,67,345,87_context_minus_self,0.12512650297786002,63,4,0,
+all_original,67,345,87_smooth_minus_self,-0.030350636384558843,12,55,0,
+all_original,67,345,87_context_minus_smooth,0.15547713936241883,63,4,0,
+all_original,67,345,93_real_minus_within_tissue_section,0.14729209596880327,64,3,0,
+no_flagged_arrays_in_mouse,56,290,85_real_minus_within_array,0.1982891436705238,56,0,0,0.2761449077238551
+no_flagged_arrays_in_mouse,56,290,87_context_minus_self,0.14310480732785638,56,0,0,
+no_flagged_arrays_in_mouse,56,290,87_smooth_minus_self,-0.03349773314301444,9,47,0,
+no_flagged_arrays_in_mouse,56,290,87_context_minus_smooth,0.17660254047087084,56,0,0,
+no_flagged_arrays_in_mouse,56,290,93_real_minus_within_tissue_section,0.16754121775891398,56,0,0,
+retained_arrays_only,61,315,85_real_minus_within_array,0.19615817078628645,61,0,0,0.2959809624537282
+retained_arrays_only,61,315,87_context_minus_self,0.1416971512606948,61,0,0,
+retained_arrays_only,61,315,87_smooth_minus_self,-0.03330379243704471,10,51,0,
+retained_arrays_only,61,315,87_context_minus_smooth,0.17500094369773947,61,0,0,

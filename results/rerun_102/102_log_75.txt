@@ -1,0 +1,56 @@
+[102] {"script": "75_significance.py", "script_md5": "6053588c345326f6170f22b51c1dd951", "dlpfc_common_md5": "7fc77eb714ac0bec3e43e6d419cec6ec", "wrapper_md5": "120764973866d6e7d4effd9476427cb3", "conda_env": "spatial_diff", "python": "3.10.12", "start": "2026-12-01 23:44:16", "rerun_dir": "/mnt/e/whole_body/outputs/rerun_102", "argv_env": {}, "torch": "2.4.0+cu121", "cuda": true, "gpu": "NVIDIA GeForce RTX 4090"}
+[23:44:17] ======================================================================
+[23:44:17] A. DLPFC 逐切片重跑 (leave-one-individual-out)
+[23:44:17] ======================================================================
+[23:44:23] 载入 12 张切片, 共同基因 33538
+[23:45:22]   留 subj1 完成
+[23:46:19]   留 subj2 完成
+[23:47:16]   留 subj3 完成
+[102] 写入 /mnt/e/whole_body/outputs/rerun_102/75_dlpfc_persection.csv (原路径 /mnt/e/whole_body/outputs/75_dlpfc_persection.csv)
+
+======================================================================
+核对: 每折合并 bAcc 均值 (应与 Table S2 / S6 / Fig4D 一致)
+======================================================================
+  nograph          0.374 ± 0.039   (论文值 0.374)
+  agg_logistic     0.501 ± 0.024   (论文值 0.501)
+  real             0.529 ± 0.028   (论文值 0.531)
+  degpres          0.343 ± 0.020   (论文值 0.341)
+  rand             0.332 ± 0.022   (论文值 0.335)
+  mm_sage          0.424 ± 0.050   (论文值 0.425)
+  deindiv_legit    0.538 ± 0.102   (论文值 0.535)
+  deindiv_oracle   0.453 ± 0.048   (论文值 0.450)
+[23:47:17] 
+B. 心脏 (67_kuppe_paired.csv)
+[23:47:18] C. 全身 (12_results.csv)
+[23:47:18]   12_results 中的模型: ['coordmlp', 'gat', 'gate_feat', 'gcn', 'knn_coordexpr', 'knn_expr', 'mlp', 'sage', 'sage_shuf']; 折: ['CTRL_1', 'CTRL_2', 'LPS_1', 'LPS_2']
+[102] 写入 /mnt/e/whole_body/outputs/rerun_102/75_significance.csv (原路径 /mnt/e/whole_body/outputs/75_significance.csv)
+[23:47:18] D. 切片级 标签一致性 → 空间增益 (23 张切片)
+[23:47:18]   心脏匹配到 7/7 张切片
+[102] 写入 /mnt/e/whole_body/outputs/rerun_102/75_consistency_vs_gain.csv (原路径 /mnt/e/whole_body/outputs/75_consistency_vs_gain.csv)
+
+====================================================================================================
+显著性汇总 (统计单位 = 切片; DLPFC 已 Holm 校正)
+====================================================================================================
+[DLPFC     ] C1 real − degree-preserving        Δ=+0.193 95%CI[+0.148,+0.236] dz=+3.59 正向 12/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 3/3 (个体均值 +0.240;+0.159;+0.181)
+[DLPFC     ] C2 real − fully random             Δ=+0.203 95%CI[+0.167,+0.244] dz=+4.33 正向 12/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 3/3 (个体均值 +0.246;+0.182;+0.180)
+[DLPFC     ] C3 degree-preserving − random      Δ=+0.009 95%CI[-0.001,+0.023] dz=+0.72 正向 7/12  Wilcoxon p=0.0640 Holm p=0.1279 sign-flip p=0.0234 | 个体方向一致 2/3 (个体均值 +0.006;+0.023;-0.001)
+[DLPFC     ] C4 real − no graph                 Δ=+0.156 95%CI[+0.129,+0.188] dz=+4.01 正向 12/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 3/3 (个体均值 +0.156;+0.184;+0.130)
+[DLPFC     ] C5 mm-SAGE − expr-SAGE (UNI)       Δ=-0.107 95%CI[-0.161,-0.049] dz=-1.56 正向 0/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 0/3 (个体均值 -0.159;-0.114;-0.047)
+[DLPFC     ] C6 aggregated − raw (logistic)     Δ=+0.126 95%CI[+0.088,+0.162] dz=+3.05 正向 12/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 3/3 (个体均值 +0.131;+0.161;+0.086)
+[DLPFC     ] C7 de-indiv legit − real           Δ=+0.012 95%CI[-0.085,+0.102] dz=+0.14 正向 7/12  Wilcoxon p=0.6221 Holm p=0.6221 sign-flip p=0.6299 | 个体方向一致 2/3 (个体均值 +0.104;-0.088;+0.020)
+[DLPFC     ] C8 de-indiv oracle − real          Δ=-0.077 95%CI[-0.123,-0.037] dz=-1.63 正向 0/12  Wilcoxon p=0.0005 Holm p=0.0039 sign-flip p=0.0005 | 个体方向一致 0/3 (个体均值 -0.041;-0.063;-0.127)
+[Heart     ] real − shuffled                    Δ=-0.005 95%CI[-0.026,+0.016] dz=-0.17 正向 3/7  Wilcoxon p=0.6875 sign-flip p=0.6719
+[Whole-body] real − shuffled                    Δ=+0.032 95%CI[+0.018,+0.047] dz=+1.85 正向 4/4  Wilcoxon p=0.1250 sign-flip p=0.1250
+[Whole-body] real graph − MLP                   Δ=+0.029 95%CI[+0.018,+0.045] dz=+1.72 正向 4/4  Wilcoxon p=0.1250 sign-flip p=0.1250
+
+切片级 一致性→增益: 全部 23 张切片 Spearman ρ=+0.82, 置换 p=0.0000
+   DLPFC      n=12  一致性 0.89 [0.85–0.93]  增益 +0.203
+   Heart      n= 7  一致性 0.62 [0.33–0.80]  增益 -0.005
+   Whole-body n= 4  一致性 0.85 [0.84–0.85]  增益 +0.032
+   DLPFC 内部 (n=12, 一致性范围窄, 仅作探索) ρ=+0.20, 置换 p=0.5439
+
+[已存] 75_dlpfc_persection.csv / 75_significance.csv / 75_consistency_vs_gain.csv
+读法: C1/C2/C4/C6 应显著为正; C5 应显著为负; C3、C7 应不显著; C8 为负则支持 'even oracle hurts'。
+      心脏 real−shuffled 应不显著且 95% CI 覆盖 0 (支持'在低一致性组织中消失')。
+      全身 n=4 时双侧精确检验最小可达 p=0.125, 只能报告方向一致性(4/4)与效应量, 不能声称显著。
+[102] 完成 75_significance.py: 3.1 分钟; 结果在 /mnt/e/whole_body/outputs/rerun_102
